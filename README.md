@@ -1,8 +1,10 @@
-# Clinical Data Pipeline
+# EHR Clinical Data Pipeline
 
 A production-style EHR data pipeline built with **dbt + DuckDB + Streamlit** that transforms synthetic FHIR R4-style clinical data through a medallion architecture into a population health analytics dashboard.
 
-> **Note:** All patient data is fully synthetic — generated with a fixed random seed for reproducibility. No real PHI is used or stored.
+**[Live Dashboard →](https://ehr-data-pipeline.streamlit.app/)**
+
+> All patient data is fully synthetic — generated with a fixed random seed for reproducibility. No real PHI is used or stored.
 
 ---
 
