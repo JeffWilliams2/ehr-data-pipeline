@@ -1,0 +1,30 @@
+name: 'clinical_data'
+version: '1.0.0'
+config-version: 2
+
+profile: 'clinical_data'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  clinical_data:
+    bronze:
+      +materialized: view
+      +schema: bronze
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold
+
+seeds:
+  clinical_data:
+    +schema: raw

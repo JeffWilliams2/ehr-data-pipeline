@@ -1,0 +1,1525 @@
+condition_id,patient_id,encounter_id,icd10_code,description,onset_date,resolved_date,clinical_status,verification_status
+COND000001,PAT00002,ENC000004,I10,Essential hypertension,2020-11-30,,active,confirmed
+COND000002,PAT00002,ENC000004,E11.9,Type 2 diabetes mellitus,2022-12-19,,active,confirmed
+COND000003,PAT00002,ENC000004,E78.5,"Hyperlipidemia, unspecified",05/18/2020,,active,confirmed
+COND000004,PAT00002,ENC000004,F41.1,Generalized anxiety disorder,20220710,,active,confirmed
+COND000005,PAT00003,ENC000016,I10,Essential hypertension,05/05/2024,,active,confirmed
+COND000006,PAT00003,ENC000016,E78.5,"Hyperlipidemia, unspecified",20191008,,active,confirmed
+COND000007,PAT00004,ENC000019,E66.9,"Obesity, unspecified",2023-10-15,20240315,resolved,confirmed
+COND000008,PAT00004,ENC000019,N18.3,"Chronic kidney disease, stage 3",2019-09-29,,active,confirmed
+COND000009,PAT00005,ENC000021,I10,Essential hypertension,07/10/2020,,active,confirmed
+COND000010,PAT00005,ENC000021,E66.9,"Obesity, unspecified",2020-08-26,,active,confirmed
+COND000011,PAT00005,ENC000021,F32.9,"Major depressive disorder, single episode",20210929,,active,confirmed
+COND000012,PAT00005,ENC000021,M54.5,Low back pain,2020-06-22,,active,confirmed
+COND000013,PAT00006,ENC000034,I10,Essential hypertension,20200916,,active,confirmed
+COND000014,PAT00006,ENC000034,K21.0,Gastro-esophageal reflux disease,20220221,,active,confirmed
+COND000015,PAT00007,ENC000039,I10,Essential hypertension,2024-07-02,2024-12-21,resolved,confirmed
+COND000016,PAT00007,ENC000039,E78.5,"Hyperlipidemia, unspecified",05/11/2023,,active,confirmed
+COND000017,PAT00008,ENC000040,I10,Essential hypertension,2019-11-07,,active,confirmed
+COND000018,PAT00008,ENC000040,J45.909,"Unspecified asthma, uncomplicated",02/21/2020,,active,confirmed
+COND000019,PAT00008,ENC000040,F41.1,Generalized anxiety disorder,2020-08-12,,active,confirmed
+COND000020,PAT00008,ENC000040,E03.9,"Hypothyroidism, unspecified",09/01/2020,,active,confirmed
+COND000021,PAT00008,ENC000040,K21.0,Gastro-esophageal reflux disease,2022-10-13,2024-01-25,resolved,confirmed
+COND000022,PAT00009,ENC000043,N18.3,"Chronic kidney disease, stage 3",2020-11-30,,active,confirmed
+COND000023,PAT00010,ENC000046,E11.9,Type 2 diabetes mellitus,2021-04-30,,active,confirmed
+COND000024,PAT00010,ENC000046,E78.5,"Hyperlipidemia, unspecified",20220521,,active,confirmed
+COND000025,PAT00011,ENC000063,E03.9,"Hypothyroidism, unspecified",06/06/2020,,active,confirmed
+COND000026,PAT00012,ENC000073,I10,Essential hypertension,2023-07-19,,active,confirmed
+COND000027,PAT00012,ENC000073,E66.9,"Obesity, unspecified",05/05/2022,,active,confirmed
+COND000028,PAT00013,ENC000081,E66.9,"Obesity, unspecified",2023-02-25,,active,confirmed
+COND000029,PAT00013,ENC000081,I48.91,Unspecified atrial fibrillation,11/22/2021,,active,confirmed
+COND000030,PAT00014,ENC000086,E78.5,"Hyperlipidemia, unspecified",2019-10-05,2024-11-30,resolved,confirmed
+COND000031,PAT00015,ENC000100,F32.9,"Major depressive disorder, single episode",02/25/2021,,active,confirmed
+COND000032,PAT00015,ENC000100,F41.1,Generalized anxiety disorder,10/21/2019,,active,confirmed
+COND000033,PAT00015,ENC000100,M54.5,Low back pain,20210410,,active,confirmed
+COND000034,PAT00016,ENC000106,E11.9,Type 2 diabetes mellitus,20210201,,active,confirmed
+COND000035,PAT00016,ENC000106,F32.9,"Major depressive disorder, single episode",2023-11-08,2024-01-26,resolved,confirmed
+COND000036,PAT00016,ENC000106,N18.3,"Chronic kidney disease, stage 3",03/01/2021,,active,confirmed
+COND000037,PAT00017,ENC000114,E78.5,"Hyperlipidemia, unspecified",2020-07-07,,active,confirmed
+COND000038,PAT00017,ENC000114,K21.0,Gastro-esophageal reflux disease,04/27/2022,,active,confirmed
+COND000039,PAT00018,ENC000118,I10,Essential hypertension,2020-02-01,,active,confirmed
+COND000040,PAT00018,ENC000118,E11.9,Type 2 diabetes mellitus,08/18/2023,11/27/2023,resolved,confirmed
+COND000041,PAT00018,ENC000118,E78.5,"Hyperlipidemia, unspecified",11/18/2023,,active,confirmed
+COND000042,PAT00018,ENC000118,E66.9,"Obesity, unspecified",2019-11-12,,active,confirmed
+COND000043,PAT00018,ENC000118,J45.909,"Unspecified asthma, uncomplicated",2019-03-17,,active,confirmed
+COND000044,PAT00019,ENC000123,F41.1,Generalized anxiety disorder,2022-05-17,06/30/2023,resolved,confirmed
+COND000045,PAT00020,ENC000130,E78.5,"Hyperlipidemia, unspecified",2024-06-24,,active,confirmed
+COND000046,PAT00022,ENC000140,I10,Essential hypertension,20190620,,active,confirmed
+COND000047,PAT00022,ENC000140,J44.1,COPD with acute exacerbation,2020-12-13,,active,confirmed
+COND000048,PAT00023,ENC000150,E78.5,"Hyperlipidemia, unspecified",20230228,,active,confirmed
+COND000049,PAT00023,ENC000150,F41.1,Generalized anxiety disorder,2019-02-16,,active,confirmed
+COND000050,PAT00023,ENC000150,E03.9,"Hypothyroidism, unspecified",12/10/2021,,active,confirmed
+COND000051,PAT00025,ENC000159,I10,Essential hypertension,20201216,,active,confirmed
+COND000052,PAT00025,ENC000159,E66.9,"Obesity, unspecified",2023-04-24,,active,confirmed
+COND000053,PAT00026,ENC000163,I25.10,"Atherosclerotic heart disease, native coronary",2021-11-13,20241202,resolved,confirmed
+COND000054,PAT00026,ENC000163,K21.0,Gastro-esophageal reflux disease,09/29/2023,,active,confirmed
+COND000055,PAT00027,ENC000170,I10,Essential hypertension,20240129,,active,confirmed
+COND000056,PAT00027,ENC000170,E78.5,"Hyperlipidemia, unspecified",01/02/2023,,active,confirmed
+COND000057,PAT00027,ENC000170,E66.9,"Obesity, unspecified",2020-11-19,,active,confirmed
+COND000058,PAT00027,ENC000170,K21.0,Gastro-esophageal reflux disease,2023-04-19,,active,confirmed
+COND000059,PAT00028,ENC000172,E66.9,"Obesity, unspecified",2023-01-11,,active,confirmed
+COND000060,PAT00028,ENC000172,F32.9,"Major depressive disorder, single episode",2020-08-13,,active,confirmed
+COND000061,PAT00029,ENC000178,I10,Essential hypertension,20211006,,active,confirmed
+COND000062,PAT00029,ENC000178,K21.0,Gastro-esophageal reflux disease,2020-05-23,,active,confirmed
+COND000063,PAT00030,ENC000183,E11.9,Type 2 diabetes mellitus,2020-06-25,,active,confirmed
+COND000064,PAT00030,ENC000183,E78.5,"Hyperlipidemia, unspecified",08/10/2021,,active,confirmed
+COND000065,PAT00030,ENC000183,F32.9,"Major depressive disorder, single episode",05/02/2021,,active,confirmed
+COND000066,PAT00030,ENC000183,E03.9,"Hypothyroidism, unspecified",03/30/2019,20231022,resolved,confirmed
+COND000067,PAT00030,ENC000183,K21.0,Gastro-esophageal reflux disease,2022-05-02,,active,confirmed
+COND000068,PAT00031,ENC000190,E11.9,Type 2 diabetes mellitus,07/13/2022,,active,confirmed
+COND000069,PAT00031,ENC000190,F41.1,Generalized anxiety disorder,2024-02-08,,active,confirmed
+COND000070,PAT00031,ENC000190,I48.91,Unspecified atrial fibrillation,2019-05-08,,active,confirmed
+COND000071,PAT00031,ENC000190,M54.5,Low back pain,20221209,,active,confirmed
+COND000072,PAT00032,ENC000196,E11.9,Type 2 diabetes mellitus,2019-07-16,,active,confirmed
+COND000073,PAT00033,ENC000205,E66.9,"Obesity, unspecified",2023-09-14,,active,confirmed
+COND000074,PAT00033,ENC000205,F32.9,"Major depressive disorder, single episode",20230704,,active,confirmed
+COND000075,PAT00034,ENC000207,F41.1,Generalized anxiety disorder,20231126,,active,confirmed
+COND000076,PAT00034,ENC000207,K21.0,Gastro-esophageal reflux disease,20191118,,active,confirmed
+COND000077,PAT00035,ENC000219,I10,Essential hypertension,01/06/2023,07/19/2024,resolved,confirmed
+COND000078,PAT00035,ENC000219,M54.5,Low back pain,2020-05-30,,active,confirmed
+COND000079,PAT00036,ENC000232,E11.9,Type 2 diabetes mellitus,08/25/2019,,active,confirmed
+COND000080,PAT00036,ENC000232,K21.0,Gastro-esophageal reflux disease,2019-08-05,,active,confirmed
+COND000081,PAT00037,ENC000239,I48.91,Unspecified atrial fibrillation,2024-02-11,,active,confirmed
+COND000082,PAT00038,ENC000245,F41.1,Generalized anxiety disorder,11/17/2019,,active,confirmed
+COND000083,PAT00038,ENC000245,K21.0,Gastro-esophageal reflux disease,2023-06-11,,active,confirmed
+COND000084,PAT00040,ENC000251,E78.5,"Hyperlipidemia, unspecified",2020-02-09,,active,confirmed
+COND000085,PAT00042,ENC000266,E78.5,"Hyperlipidemia, unspecified",2019-07-25,,active,confirmed
+COND000086,PAT00043,ENC000274,I10,Essential hypertension,2024-05-12,,active,confirmed
+COND000087,PAT00044,ENC000278,I10,Essential hypertension,20190111,,active,confirmed
+COND000088,PAT00044,ENC000278,E66.9,"Obesity, unspecified",02/18/2020,,active,confirmed
+COND000089,PAT00044,ENC000278,F32.9,"Major depressive disorder, single episode",06/06/2022,2023-07-15,resolved,confirmed
+COND000090,PAT00044,ENC000278,F41.1,Generalized anxiety disorder,2024-02-16,,active,confirmed
+COND000091,PAT00044,ENC000278,K21.0,Gastro-esophageal reflux disease,2020-05-13,,active,confirmed
+COND000092,PAT00045,ENC000298,I10,Essential hypertension,20210103,,active,confirmed
+COND000093,PAT00045,ENC000298,J45.909,"Unspecified asthma, uncomplicated",2020-02-18,,active,confirmed
+COND000094,PAT00045,ENC000298,F41.1,Generalized anxiety disorder,12/22/2023,,active,confirmed
+COND000095,PAT00046,ENC000306,E11.9,Type 2 diabetes mellitus,2022-08-12,,active,confirmed
+COND000096,PAT00046,ENC000306,E78.5,"Hyperlipidemia, unspecified",2019-03-14,10/02/2024,resolved,confirmed
+COND000097,PAT00047,ENC000310,I10,Essential hypertension,2021-03-17,,active,confirmed
+COND000098,PAT00047,ENC000310,E66.9,"Obesity, unspecified",2020-05-19,2020-10-21,resolved,confirmed
+COND000099,PAT00048,ENC000316,I10,Essential hypertension,03/28/2020,20220606,resolved,confirmed
+COND000100,PAT00048,ENC000316,M54.5,Low back pain,20220111,,active,confirmed
+COND000101,PAT00050,ENC000323,N18.3,"Chronic kidney disease, stage 3",2022-08-26,,active,confirmed
+COND000102,PAT00050,ENC000323,E03.9,"Hypothyroidism, unspecified",08/19/2019,,active,confirmed
+COND000103,PAT00050,ENC000323,M54.5,Low back pain,2023-08-27,,active,confirmed
+COND000104,PAT00051,ENC000330,I10,Essential hypertension,20200303,,active,confirmed
+COND000105,PAT00051,ENC000330,E11.9,Type 2 diabetes mellitus,12/10/2020,,active,confirmed
+COND000106,PAT00051,ENC000330,K21.0,Gastro-esophageal reflux disease,2022-10-07,,active,confirmed
+COND000107,PAT00052,ENC000335,I10,Essential hypertension,12/20/2020,,active,confirmed
+COND000108,PAT00052,ENC000335,E78.5,"Hyperlipidemia, unspecified",08/02/2022,,active,confirmed
+COND000109,PAT00053,ENC000342,E78.5,"Hyperlipidemia, unspecified",2021-06-30,,active,confirmed
+COND000110,PAT00054,ENC000350,J45.909,"Unspecified asthma, uncomplicated",20201024,,active,confirmed
+COND000111,PAT00054,ENC000350,E03.9,"Hypothyroidism, unspecified",2020-12-17,,active,confirmed
+COND000112,PAT00055,ENC000356,E03.9,"Hypothyroidism, unspecified",20220512,,active,confirmed
+COND000113,PAT00056,ENC000366,K21.0,Gastro-esophageal reflux disease,02/25/2021,,active,confirmed
+COND000114,PAT00058,ENC000378,I10,Essential hypertension,10/17/2020,,active,confirmed
+COND000115,PAT00058,ENC000378,E66.9,"Obesity, unspecified",2021-03-03,,active,confirmed
+COND000116,PAT00059,ENC000384,E78.5,"Hyperlipidemia, unspecified",2022-09-11,2023-10-08,resolved,confirmed
+COND000117,PAT00060,ENC000396,I10,Essential hypertension,2023-11-17,,active,confirmed
+COND000118,PAT00061,ENC000407,I10,Essential hypertension,2019-07-25,,active,confirmed
+COND000119,PAT00062,ENC000416,E78.5,"Hyperlipidemia, unspecified",2023-08-22,,active,confirmed
+COND000120,PAT00062,ENC000416,F41.1,Generalized anxiety disorder,03/02/2021,,active,confirmed
+COND000121,PAT00062,ENC000416,I25.10,"Atherosclerotic heart disease, native coronary",2024-04-01,,active,confirmed
+COND000122,PAT00062,ENC000416,N18.3,"Chronic kidney disease, stage 3",2021-11-16,,active,confirmed
+COND000123,PAT00062,ENC000416,M54.5,Low back pain,2023-04-13,,active,confirmed
+COND000124,PAT00063,ENC000423,E78.5,"Hyperlipidemia, unspecified",20200711,2024-10-29,resolved,confirmed
+COND000125,PAT00063,ENC000423,N18.3,"Chronic kidney disease, stage 3",12/12/2023,2024-12-13,resolved,confirmed
+COND000126,PAT00065,ENC000439,E11.9,Type 2 diabetes mellitus,20201111,2023-11-20,resolved,confirmed
+COND000127,PAT00065,ENC000439,J45.909,"Unspecified asthma, uncomplicated",2021-11-13,2024-11-11,resolved,confirmed
+COND000128,PAT00065,ENC000439,E03.9,"Hypothyroidism, unspecified",09/21/2019,,active,confirmed
+COND000129,PAT00065,ENC000439,M54.5,Low back pain,2023-06-19,,active,confirmed
+COND000130,PAT00066,ENC000440,E11.9,Type 2 diabetes mellitus,2024-04-25,,active,confirmed
+COND000131,PAT00066,ENC000440,E78.5,"Hyperlipidemia, unspecified",2022-06-12,,active,confirmed
+COND000132,PAT00067,ENC000448,I10,Essential hypertension,2021-10-04,,active,confirmed
+COND000133,PAT00067,ENC000448,E11.9,Type 2 diabetes mellitus,2021-11-28,,active,confirmed
+COND000134,PAT00067,ENC000448,F32.9,"Major depressive disorder, single episode",2020-03-15,,active,confirmed
+COND000135,PAT00068,ENC000457,I10,Essential hypertension,2019-09-06,,active,confirmed
+COND000136,PAT00068,ENC000457,E11.9,Type 2 diabetes mellitus,08/03/2020,,active,confirmed
+COND000137,PAT00070,ENC000470,E78.5,"Hyperlipidemia, unspecified",2019-05-14,,active,confirmed
+COND000138,PAT00070,ENC000470,F32.9,"Major depressive disorder, single episode",2022-12-14,,active,confirmed
+COND000139,PAT00071,ENC000476,I10,Essential hypertension,09/22/2020,09/17/2022,resolved,confirmed
+COND000140,PAT00071,ENC000476,I25.10,"Atherosclerotic heart disease, native coronary",20210124,,active,confirmed
+COND000141,PAT00073,ENC000499,I10,Essential hypertension,20190714,09/27/2023,resolved,confirmed
+COND000142,PAT00073,ENC000499,N18.3,"Chronic kidney disease, stage 3",2022-10-06,,active,confirmed
+COND000143,PAT00075,ENC000508,I10,Essential hypertension,2024-04-21,,active,confirmed
+COND000144,PAT00076,ENC000514,E78.5,"Hyperlipidemia, unspecified",2023-11-25,,active,confirmed
+COND000145,PAT00077,ENC000521,E11.9,Type 2 diabetes mellitus,20220108,,active,confirmed
+COND000146,PAT00078,ENC000524,I10,Essential hypertension,20190206,20210413,resolved,confirmed
+COND000147,PAT00078,ENC000524,N18.3,"Chronic kidney disease, stage 3",2021-06-26,,active,confirmed
+COND000148,PAT00079,ENC000535,E66.9,"Obesity, unspecified",12/29/2022,,active,confirmed
+COND000149,PAT00080,ENC000543,I10,Essential hypertension,20201011,,active,confirmed
+COND000150,PAT00080,ENC000543,E66.9,"Obesity, unspecified",2023-03-19,,active,confirmed
+COND000151,PAT00080,ENC000543,F32.9,"Major depressive disorder, single episode",2022-07-27,,active,confirmed
+COND000152,PAT00080,ENC000543,M54.5,Low back pain,02/26/2023,,active,confirmed
+COND000153,PAT00081,ENC000544,I10,Essential hypertension,20231207,,active,confirmed
+COND000154,PAT00081,ENC000544,F41.1,Generalized anxiety disorder,2023-11-18,,active,confirmed
+COND000155,PAT00081,ENC000544,M54.5,Low back pain,20191226,,active,confirmed
+COND000156,PAT00082,ENC000552,I10,Essential hypertension,20230107,,active,confirmed
+COND000157,PAT00082,ENC000552,I25.10,"Atherosclerotic heart disease, native coronary",2023-12-17,,active,confirmed
+COND000158,PAT00083,ENC000554,E03.9,"Hypothyroidism, unspecified",2019-08-01,,active,confirmed
+COND000159,PAT00083,ENC000554,K21.0,Gastro-esophageal reflux disease,20201128,,active,confirmed
+COND000160,PAT00085,ENC000569,E66.9,"Obesity, unspecified",2021-03-22,,active,confirmed
+COND000161,PAT00087,ENC000585,I10,Essential hypertension,2021-02-16,,active,confirmed
+COND000162,PAT00087,ENC000585,J45.909,"Unspecified asthma, uncomplicated",2019-09-18,,active,confirmed
+COND000163,PAT00087,ENC000585,K21.0,Gastro-esophageal reflux disease,06/08/2024,12/10/2024,resolved,confirmed
+COND000164,PAT00089,ENC000591,M54.5,Low back pain,2022-11-03,,active,confirmed
+COND000165,PAT00090,ENC000598,K21.0,Gastro-esophageal reflux disease,2021-10-31,2022-08-21,resolved,confirmed
+COND000166,PAT00091,ENC000606,E11.9,Type 2 diabetes mellitus,2019-06-05,11/14/2021,resolved,confirmed
+COND000167,PAT00092,ENC000614,E78.5,"Hyperlipidemia, unspecified",2022-09-08,,active,confirmed
+COND000168,PAT00092,ENC000614,E66.9,"Obesity, unspecified",20240630,,active,confirmed
+COND000169,PAT00092,ENC000614,F32.9,"Major depressive disorder, single episode",2024-05-23,2024-07-04,resolved,confirmed
+COND000170,PAT00095,ENC000634,I10,Essential hypertension,2019-10-18,,active,confirmed
+COND000171,PAT00095,ENC000634,M54.5,Low back pain,20240413,,active,confirmed
+COND000172,PAT00096,ENC000647,I10,Essential hypertension,20200208,,active,confirmed
+COND000173,PAT00096,ENC000647,E11.9,Type 2 diabetes mellitus,02/05/2024,,active,confirmed
+COND000174,PAT00097,ENC000654,E03.9,"Hypothyroidism, unspecified",2022-08-28,,active,confirmed
+COND000175,PAT00098,ENC000663,N18.3,"Chronic kidney disease, stage 3",2020-04-27,,active,confirmed
+COND000176,PAT00099,ENC000670,F41.1,Generalized anxiety disorder,2019-10-17,,active,confirmed
+COND000177,PAT00100,ENC000674,E11.9,Type 2 diabetes mellitus,03/23/2021,,active,confirmed
+COND000178,PAT00100,ENC000674,E78.5,"Hyperlipidemia, unspecified",20210810,05/14/2023,resolved,confirmed
+COND000179,PAT00100,ENC000674,I25.10,"Atherosclerotic heart disease, native coronary",20220627,,active,confirmed
+COND000180,PAT00101,ENC000678,E66.9,"Obesity, unspecified",10/31/2020,2022-05-31,resolved,confirmed
+COND000181,PAT00102,ENC000693,I10,Essential hypertension,03/03/2022,,active,confirmed
+COND000182,PAT00103,ENC000705,I10,Essential hypertension,2024-04-29,2024-07-05,resolved,confirmed
+COND000183,PAT00104,ENC000709,E11.9,Type 2 diabetes mellitus,01/03/2021,,active,confirmed
+COND000184,PAT00104,ENC000709,M54.5,Low back pain,04/04/2021,,active,confirmed
+COND000185,PAT00105,ENC000719,I10,Essential hypertension,20201213,,active,confirmed
+COND000186,PAT00105,ENC000719,M54.5,Low back pain,09/13/2020,,active,confirmed
+COND000187,PAT00106,ENC000724,I10,Essential hypertension,20190621,,active,confirmed
+COND000188,PAT00106,ENC000724,E66.9,"Obesity, unspecified",07/04/2021,,active,confirmed
+COND000189,PAT00106,ENC000724,F32.9,"Major depressive disorder, single episode",02/03/2022,08/09/2024,resolved,confirmed
+COND000190,PAT00106,ENC000724,F41.1,Generalized anxiety disorder,01/28/2019,,active,confirmed
+COND000191,PAT00106,ENC000724,E03.9,"Hypothyroidism, unspecified",2021-06-02,,active,confirmed
+COND000192,PAT00106,ENC000724,K21.0,Gastro-esophageal reflux disease,2019-10-15,,active,confirmed
+COND000193,PAT00107,ENC000730,I10,Essential hypertension,2023-07-11,,active,confirmed
+COND000194,PAT00107,ENC000730,E78.5,"Hyperlipidemia, unspecified",02/20/2019,,active,confirmed
+COND000195,PAT00108,ENC000734,I10,Essential hypertension,2022-03-26,,active,confirmed
+COND000196,PAT00108,ENC000734,E78.5,"Hyperlipidemia, unspecified",2020-08-10,2021-07-01,resolved,confirmed
+COND000197,PAT00108,ENC000734,E03.9,"Hypothyroidism, unspecified",2022-12-08,,active,confirmed
+COND000198,PAT00110,ENC000751,M54.5,Low back pain,2021-01-30,,active,confirmed
+COND000199,PAT00111,ENC000758,I10,Essential hypertension,2022-07-06,,active,confirmed
+COND000200,PAT00111,ENC000758,E11.9,Type 2 diabetes mellitus,20190719,08/12/2024,resolved,confirmed
+COND000201,PAT00111,ENC000758,J45.909,"Unspecified asthma, uncomplicated",20210319,,active,confirmed
+COND000202,PAT00111,ENC000758,F41.1,Generalized anxiety disorder,20230827,,active,confirmed
+COND000203,PAT00112,ENC000762,M54.5,Low back pain,2020-01-26,,active,confirmed
+COND000204,PAT00113,ENC000768,F41.1,Generalized anxiety disorder,07/22/2021,,active,confirmed
+COND000205,PAT00114,ENC000779,I10,Essential hypertension,2023-07-24,,active,confirmed
+COND000206,PAT00115,ENC000783,I10,Essential hypertension,2020-06-22,,active,confirmed
+COND000207,PAT00116,ENC000786,I25.10,"Atherosclerotic heart disease, native coronary",20190412,,active,confirmed
+COND000208,PAT00117,ENC000798,E78.5,"Hyperlipidemia, unspecified",2019-07-09,,active,confirmed
+COND000209,PAT00118,ENC000803,I10,Essential hypertension,2024-03-12,,active,confirmed
+COND000210,PAT00118,ENC000803,M54.5,Low back pain,2022-05-06,,active,confirmed
+COND000211,PAT00119,ENC000810,I10,Essential hypertension,2019-01-08,,active,confirmed
+COND000212,PAT00121,ENC000830,I10,Essential hypertension,2021-02-19,,active,confirmed
+COND000213,PAT00121,ENC000830,E66.9,"Obesity, unspecified",2022-08-20,,active,confirmed
+COND000214,PAT00122,ENC000837,I10,Essential hypertension,2020-02-13,2021-04-21,resolved,confirmed
+COND000215,PAT00122,ENC000837,E11.9,Type 2 diabetes mellitus,2021-06-28,,active,confirmed
+COND000216,PAT00123,ENC000846,E11.9,Type 2 diabetes mellitus,2022-12-02,,active,confirmed
+COND000217,PAT00123,ENC000846,E78.5,"Hyperlipidemia, unspecified",12/15/2019,,active,confirmed
+COND000218,PAT00124,ENC000852,E78.5,"Hyperlipidemia, unspecified",11/08/2023,,active,confirmed
+COND000219,PAT00124,ENC000852,E66.9,"Obesity, unspecified",07/11/2022,,active,confirmed
+COND000220,PAT00125,ENC000857,I10,Essential hypertension,2021-11-02,2023-09-10,resolved,confirmed
+COND000221,PAT00125,ENC000857,E66.9,"Obesity, unspecified",2019-08-02,,active,confirmed
+COND000222,PAT00125,ENC000857,I25.10,"Atherosclerotic heart disease, native coronary",05/25/2024,,active,confirmed
+COND000223,PAT00125,ENC000857,N18.3,"Chronic kidney disease, stage 3",2023-08-31,,active,confirmed
+COND000224,PAT00126,ENC000863,I10,Essential hypertension,20221112,,active,confirmed
+COND000225,PAT00126,ENC000863,E11.9,Type 2 diabetes mellitus,08/05/2023,,active,confirmed
+COND000226,PAT00126,ENC000863,E78.5,"Hyperlipidemia, unspecified",2024-04-10,,active,confirmed
+COND000227,PAT00126,ENC000863,M54.5,Low back pain,07/01/2020,2023-05-03,resolved,confirmed
+COND000228,PAT00126,ENC000863,K21.0,Gastro-esophageal reflux disease,2019-08-16,,active,confirmed
+COND000229,PAT00127,ENC000867,I10,Essential hypertension,2024-05-14,,active,confirmed
+COND000230,PAT00127,ENC000867,J44.1,COPD with acute exacerbation,11/21/2023,,active,confirmed
+COND000231,PAT00127,ENC000867,K21.0,Gastro-esophageal reflux disease,11/15/2023,,active,confirmed
+COND000232,PAT00128,ENC000879,I10,Essential hypertension,2021-12-01,,active,confirmed
+COND000233,PAT00128,ENC000879,E66.9,"Obesity, unspecified",20210817,,active,confirmed
+COND000234,PAT00128,ENC000879,F32.9,"Major depressive disorder, single episode",2022-05-02,,active,confirmed
+COND000235,PAT00128,ENC000879,F41.1,Generalized anxiety disorder,2020-09-30,,active,confirmed
+COND000236,PAT00128,ENC000879,I48.91,Unspecified atrial fibrillation,2019-02-14,,active,confirmed
+COND000237,PAT00128,ENC000879,N18.3,"Chronic kidney disease, stage 3",2021-01-02,,active,confirmed
+COND000238,PAT00128,ENC000879,J44.1,COPD with acute exacerbation,2019-06-21,,active,confirmed
+COND000239,PAT00128,ENC000879,K21.0,Gastro-esophageal reflux disease,2021-10-06,,active,confirmed
+COND000240,PAT00129,ENC000888,E11.9,Type 2 diabetes mellitus,2021-07-24,,active,confirmed
+COND000241,PAT00129,ENC000888,E03.9,"Hypothyroidism, unspecified",2022-04-13,2023-08-31,resolved,confirmed
+COND000242,PAT00130,ENC000898,E66.9,"Obesity, unspecified",2023-06-14,,active,confirmed
+COND000243,PAT00131,ENC000899,I10,Essential hypertension,20210511,07/27/2023,resolved,confirmed
+COND000244,PAT00131,ENC000899,M54.5,Low back pain,20190522,,active,confirmed
+COND000245,PAT00132,ENC000903,E03.9,"Hypothyroidism, unspecified",09/18/2019,,active,confirmed
+COND000246,PAT00133,ENC000905,I10,Essential hypertension,20231009,,active,confirmed
+COND000247,PAT00133,ENC000905,E11.9,Type 2 diabetes mellitus,20220816,,active,confirmed
+COND000248,PAT00134,ENC000910,E11.9,Type 2 diabetes mellitus,20211120,,active,confirmed
+COND000249,PAT00134,ENC000910,K21.0,Gastro-esophageal reflux disease,2019-09-19,,active,confirmed
+COND000250,PAT00137,ENC000929,E11.9,Type 2 diabetes mellitus,20201130,,active,confirmed
+COND000251,PAT00137,ENC000929,E03.9,"Hypothyroidism, unspecified",05/30/2023,,active,confirmed
+COND000252,PAT00138,ENC000932,E78.5,"Hyperlipidemia, unspecified",2019-07-28,,active,confirmed
+COND000253,PAT00138,ENC000932,F32.9,"Major depressive disorder, single episode",2019-04-06,,active,confirmed
+COND000254,PAT00139,ENC000933,I10,Essential hypertension,10/28/2023,,active,confirmed
+COND000255,PAT00139,ENC000933,E78.5,"Hyperlipidemia, unspecified",2022-02-11,,active,confirmed
+COND000256,PAT00140,ENC000937,I10,Essential hypertension,2022-08-16,08/10/2023,resolved,confirmed
+COND000257,PAT00140,ENC000937,F32.9,"Major depressive disorder, single episode",08/27/2023,,active,confirmed
+COND000258,PAT00141,ENC000941,E03.9,"Hypothyroidism, unspecified",2023-12-05,,active,confirmed
+COND000259,PAT00142,ENC000950,E66.9,"Obesity, unspecified",06/03/2024,,active,confirmed
+COND000260,PAT00143,ENC000956,I10,Essential hypertension,06/07/2022,,active,confirmed
+COND000261,PAT00144,ENC000967,E78.5,"Hyperlipidemia, unspecified",2024-01-07,,active,confirmed
+COND000262,PAT00144,ENC000967,J44.1,COPD with acute exacerbation,2019-10-18,,active,confirmed
+COND000263,PAT00144,ENC000967,M54.5,Low back pain,10/03/2023,,active,confirmed
+COND000264,PAT00145,ENC000969,I10,Essential hypertension,2024-03-03,,active,confirmed
+COND000265,PAT00145,ENC000969,E78.5,"Hyperlipidemia, unspecified",08/27/2021,07/25/2024,resolved,confirmed
+COND000266,PAT00145,ENC000969,M54.5,Low back pain,2019-11-27,,active,confirmed
+COND000267,PAT00146,ENC000988,M54.5,Low back pain,2020-11-27,,active,confirmed
+COND000268,PAT00147,ENC000989,F41.1,Generalized anxiety disorder,20240229,,active,confirmed
+COND000269,PAT00148,ENC001003,I10,Essential hypertension,2019-11-26,,active,confirmed
+COND000270,PAT00148,ENC001003,J44.1,COPD with acute exacerbation,2022-07-03,,active,confirmed
+COND000271,PAT00148,ENC001003,M54.5,Low back pain,20200712,10/31/2023,resolved,confirmed
+COND000272,PAT00149,ENC001013,E11.9,Type 2 diabetes mellitus,2019-09-12,,active,confirmed
+COND000273,PAT00149,ENC001013,E78.5,"Hyperlipidemia, unspecified",2019-01-05,,active,confirmed
+COND000274,PAT00150,ENC001023,I10,Essential hypertension,2020-01-10,,active,confirmed
+COND000275,PAT00150,ENC001023,M54.5,Low back pain,2019-02-23,,active,confirmed
+COND000276,PAT00151,ENC001031,E11.9,Type 2 diabetes mellitus,10/09/2022,,active,confirmed
+COND000277,PAT00152,ENC001038,E78.5,"Hyperlipidemia, unspecified",09/20/2020,,active,confirmed
+COND000278,PAT00153,ENC001046,I10,Essential hypertension,2021-06-10,,active,confirmed
+COND000279,PAT00153,ENC001046,F32.9,"Major depressive disorder, single episode",2020-11-30,,active,confirmed
+COND000280,PAT00153,ENC001046,M54.5,Low back pain,2021-03-08,11/22/2024,resolved,confirmed
+COND000281,PAT00154,ENC001049,E11.9,Type 2 diabetes mellitus,2021-01-23,,active,confirmed
+COND000282,PAT00154,ENC001049,E78.5,"Hyperlipidemia, unspecified",2022-11-03,2023-07-26,resolved,confirmed
+COND000283,PAT00155,ENC001054,I10,Essential hypertension,07/25/2019,,active,confirmed
+COND000284,PAT00156,ENC001069,I10,Essential hypertension,02/27/2020,,active,confirmed
+COND000285,PAT00156,ENC001069,E03.9,"Hypothyroidism, unspecified",20210401,,active,confirmed
+COND000286,PAT00157,ENC001078,I10,Essential hypertension,12/12/2019,,active,confirmed
+COND000287,PAT00157,ENC001078,E11.9,Type 2 diabetes mellitus,10/13/2019,,active,confirmed
+COND000288,PAT00158,ENC001087,I10,Essential hypertension,2020-05-06,,active,confirmed
+COND000289,PAT00158,ENC001087,E11.9,Type 2 diabetes mellitus,2022-10-02,,active,confirmed
+COND000290,PAT00158,ENC001087,E03.9,"Hypothyroidism, unspecified",2020-07-29,2022-05-21,resolved,confirmed
+COND000291,PAT00159,ENC001096,I10,Essential hypertension,2019-08-08,,active,confirmed
+COND000292,PAT00160,ENC001104,I10,Essential hypertension,2024-03-24,,active,confirmed
+COND000293,PAT00161,ENC001115,E78.5,"Hyperlipidemia, unspecified",05/05/2022,,active,confirmed
+COND000294,PAT00161,ENC001115,E66.9,"Obesity, unspecified",2023-06-02,2024-02-25,resolved,confirmed
+COND000295,PAT00161,ENC001115,J44.1,COPD with acute exacerbation,08/05/2022,,active,confirmed
+COND000296,PAT00162,ENC001121,J44.1,COPD with acute exacerbation,03/03/2020,,active,confirmed
+COND000297,PAT00163,ENC001129,K21.0,Gastro-esophageal reflux disease,2024-03-31,,active,confirmed
+COND000298,PAT00164,ENC001132,E11.9,Type 2 diabetes mellitus,2020-11-21,,active,confirmed
+COND000299,PAT00164,ENC001132,F41.1,Generalized anxiety disorder,20220310,20220604,resolved,confirmed
+COND000300,PAT00165,ENC001137,I10,Essential hypertension,2019-04-11,20210927,resolved,confirmed
+COND000301,PAT00165,ENC001137,E11.9,Type 2 diabetes mellitus,04/24/2020,,active,confirmed
+COND000302,PAT00165,ENC001137,J44.1,COPD with acute exacerbation,11/09/2019,2020-03-11,resolved,confirmed
+COND000303,PAT00166,ENC001150,I10,Essential hypertension,2022-01-12,,active,confirmed
+COND000304,PAT00166,ENC001150,E11.9,Type 2 diabetes mellitus,09/03/2019,,active,confirmed
+COND000305,PAT00167,ENC001158,E11.9,Type 2 diabetes mellitus,03/12/2021,2024-05-14,resolved,confirmed
+COND000306,PAT00167,ENC001158,K21.0,Gastro-esophageal reflux disease,2021-04-05,,active,confirmed
+COND000307,PAT00168,ENC001160,E03.9,"Hypothyroidism, unspecified",2023-09-23,,active,confirmed
+COND000308,PAT00169,ENC001174,I10,Essential hypertension,2022-08-17,,active,confirmed
+COND000309,PAT00169,ENC001174,E78.5,"Hyperlipidemia, unspecified",12/15/2022,,active,confirmed
+COND000310,PAT00169,ENC001174,E66.9,"Obesity, unspecified",05/20/2024,,active,confirmed
+COND000311,PAT00169,ENC001174,M54.5,Low back pain,20200801,,active,confirmed
+COND000312,PAT00170,ENC001176,I10,Essential hypertension,09/18/2023,,active,confirmed
+COND000313,PAT00170,ENC001176,E66.9,"Obesity, unspecified",20211201,,active,confirmed
+COND000314,PAT00171,ENC001186,I10,Essential hypertension,2023-02-26,,active,confirmed
+COND000315,PAT00171,ENC001186,I48.91,Unspecified atrial fibrillation,2024-01-18,,active,confirmed
+COND000316,PAT00171,ENC001186,E03.9,"Hypothyroidism, unspecified",20200512,,active,confirmed
+COND000317,PAT00172,ENC001195,I10,Essential hypertension,2023-01-11,,active,confirmed
+COND000318,PAT00173,ENC001199,E78.5,"Hyperlipidemia, unspecified",20200125,,active,confirmed
+COND000319,PAT00173,ENC001199,E66.9,"Obesity, unspecified",20240121,20240321,resolved,confirmed
+COND000320,PAT00174,ENC001214,E78.5,"Hyperlipidemia, unspecified",2020-08-07,,active,confirmed
+COND000321,PAT00174,ENC001214,K21.0,Gastro-esophageal reflux disease,08/21/2019,,active,confirmed
+COND000322,PAT00175,ENC001217,I10,Essential hypertension,2020-04-11,,active,confirmed
+COND000323,PAT00175,ENC001217,E66.9,"Obesity, unspecified",07/14/2019,,active,confirmed
+COND000324,PAT00176,ENC001224,I10,Essential hypertension,2024-05-08,,active,confirmed
+COND000325,PAT00176,ENC001224,E66.9,"Obesity, unspecified",20240619,12/31/2024,resolved,confirmed
+COND000326,PAT00176,ENC001224,F41.1,Generalized anxiety disorder,2022-07-08,,active,confirmed
+COND000327,PAT00178,ENC001251,E78.5,"Hyperlipidemia, unspecified",02/13/2019,,active,confirmed
+COND000328,PAT00178,ENC001251,K21.0,Gastro-esophageal reflux disease,2019-02-23,,active,confirmed
+COND000329,PAT00180,ENC001267,E78.5,"Hyperlipidemia, unspecified",20200925,,active,confirmed
+COND000330,PAT00181,ENC001271,E66.9,"Obesity, unspecified",2020-03-31,,active,confirmed
+COND000331,PAT00182,ENC001279,J45.909,"Unspecified asthma, uncomplicated",2022-07-02,20231024,resolved,confirmed
+COND000332,PAT00183,ENC001287,I10,Essential hypertension,2020-12-09,,active,confirmed
+COND000333,PAT00183,ENC001287,E66.9,"Obesity, unspecified",2023-07-05,,active,confirmed
+COND000334,PAT00184,ENC001301,I10,Essential hypertension,2022-10-25,,active,confirmed
+COND000335,PAT00184,ENC001301,E78.5,"Hyperlipidemia, unspecified",20210727,,active,confirmed
+COND000336,PAT00184,ENC001301,I25.10,"Atherosclerotic heart disease, native coronary",2021-12-05,,active,confirmed
+COND000337,PAT00185,ENC001308,E11.9,Type 2 diabetes mellitus,2024-04-25,,active,confirmed
+COND000338,PAT00186,ENC001323,E78.5,"Hyperlipidemia, unspecified",11/22/2021,,active,confirmed
+COND000339,PAT00186,ENC001323,I48.91,Unspecified atrial fibrillation,20200601,,active,confirmed
+COND000340,PAT00187,ENC001329,I10,Essential hypertension,2023-11-13,11/30/2024,resolved,confirmed
+COND000341,PAT00187,ENC001329,I25.10,"Atherosclerotic heart disease, native coronary",20210930,,active,confirmed
+COND000342,PAT00188,ENC001332,I10,Essential hypertension,2020-09-14,09/08/2022,resolved,confirmed
+COND000343,PAT00188,ENC001332,E11.9,Type 2 diabetes mellitus,2020-12-21,,active,confirmed
+COND000344,PAT00189,ENC001339,I10,Essential hypertension,20220503,,active,confirmed
+COND000345,PAT00189,ENC001339,E78.5,"Hyperlipidemia, unspecified",2021-12-04,,active,confirmed
+COND000346,PAT00191,ENC001355,E66.9,"Obesity, unspecified",07/27/2022,,active,confirmed
+COND000347,PAT00192,ENC001363,I10,Essential hypertension,2021-05-30,,active,confirmed
+COND000348,PAT00192,ENC001363,E78.5,"Hyperlipidemia, unspecified",20230302,,active,confirmed
+COND000349,PAT00192,ENC001363,J44.1,COPD with acute exacerbation,2020-04-07,,active,confirmed
+COND000350,PAT00193,ENC001366,I10,Essential hypertension,03/01/2024,,active,confirmed
+COND000351,PAT00193,ENC001366,E78.5,"Hyperlipidemia, unspecified",20190727,,active,confirmed
+COND000352,PAT00193,ENC001366,K21.0,Gastro-esophageal reflux disease,2021-03-10,,active,confirmed
+COND000353,PAT00195,ENC001376,I10,Essential hypertension,2021-03-23,,active,confirmed
+COND000354,PAT00195,ENC001376,E66.9,"Obesity, unspecified",20190509,,active,confirmed
+COND000355,PAT00195,ENC001376,J45.909,"Unspecified asthma, uncomplicated",2024-02-18,,active,confirmed
+COND000356,PAT00196,ENC001389,E11.9,Type 2 diabetes mellitus,11/18/2023,,active,confirmed
+COND000357,PAT00197,ENC001396,I10,Essential hypertension,20190323,,active,confirmed
+COND000358,PAT00197,ENC001396,F41.1,Generalized anxiety disorder,2023-01-27,,active,confirmed
+COND000359,PAT00197,ENC001396,K21.0,Gastro-esophageal reflux disease,2023-07-05,2024-04-22,resolved,confirmed
+COND000360,PAT00198,ENC001411,J45.909,"Unspecified asthma, uncomplicated",2024-02-02,,active,confirmed
+COND000361,PAT00198,ENC001411,E03.9,"Hypothyroidism, unspecified",08/21/2019,,active,confirmed
+COND000362,PAT00199,ENC001413,E66.9,"Obesity, unspecified",04/09/2020,,active,confirmed
+COND000363,PAT00199,ENC001413,F32.9,"Major depressive disorder, single episode",2024-04-14,,active,confirmed
+COND000364,PAT00201,ENC001422,I10,Essential hypertension,08/23/2022,,active,confirmed
+COND000365,PAT00204,ENC001444,E78.5,"Hyperlipidemia, unspecified",2021-07-01,,active,confirmed
+COND000366,PAT00204,ENC001444,J45.909,"Unspecified asthma, uncomplicated",2019-05-18,,active,confirmed
+COND000367,PAT00205,ENC001450,I25.10,"Atherosclerotic heart disease, native coronary",11/06/2022,,active,confirmed
+COND000368,PAT00205,ENC001450,M54.5,Low back pain,2019-05-23,,active,confirmed
+COND000369,PAT00206,ENC001457,I10,Essential hypertension,2023-01-17,,active,confirmed
+COND000370,PAT00206,ENC001457,E11.9,Type 2 diabetes mellitus,2020-04-21,2020-09-28,resolved,confirmed
+COND000371,PAT00207,ENC001470,F32.9,"Major depressive disorder, single episode",01/29/2019,,active,confirmed
+COND000372,PAT00208,ENC001473,I10,Essential hypertension,2020-09-23,2021-07-23,resolved,confirmed
+COND000373,PAT00209,ENC001478,I10,Essential hypertension,07/30/2023,,active,confirmed
+COND000374,PAT00209,ENC001478,E78.5,"Hyperlipidemia, unspecified",03/14/2020,,active,confirmed
+COND000375,PAT00209,ENC001478,E66.9,"Obesity, unspecified",06/18/2019,,active,confirmed
+COND000376,PAT00209,ENC001478,J45.909,"Unspecified asthma, uncomplicated",01/14/2023,,active,confirmed
+COND000377,PAT00210,ENC001484,I10,Essential hypertension,2023-12-15,,active,confirmed
+COND000378,PAT00210,ENC001484,E66.9,"Obesity, unspecified",2023-06-11,,active,confirmed
+COND000379,PAT00211,ENC001486,M54.5,Low back pain,20240217,,active,confirmed
+COND000380,PAT00212,ENC001495,I10,Essential hypertension,01/14/2022,,active,confirmed
+COND000381,PAT00212,ENC001495,J45.909,"Unspecified asthma, uncomplicated",2020-08-31,,active,confirmed
+COND000382,PAT00212,ENC001495,F32.9,"Major depressive disorder, single episode",2021-05-03,10/21/2023,resolved,confirmed
+COND000383,PAT00213,ENC001509,E78.5,"Hyperlipidemia, unspecified",2023-01-30,,active,confirmed
+COND000384,PAT00213,ENC001509,E66.9,"Obesity, unspecified",2024-03-17,07/13/2024,resolved,confirmed
+COND000385,PAT00213,ENC001509,K21.0,Gastro-esophageal reflux disease,10/11/2019,,active,confirmed
+COND000386,PAT00214,ENC001516,I10,Essential hypertension,2021-02-23,,active,confirmed
+COND000387,PAT00214,ENC001516,E78.5,"Hyperlipidemia, unspecified",2021-03-05,,active,confirmed
+COND000388,PAT00214,ENC001516,J45.909,"Unspecified asthma, uncomplicated",20230419,,active,confirmed
+COND000389,PAT00214,ENC001516,M54.5,Low back pain,20200510,,active,confirmed
+COND000390,PAT00215,ENC001524,I10,Essential hypertension,20191126,,active,confirmed
+COND000391,PAT00215,ENC001524,F32.9,"Major depressive disorder, single episode",20190507,,active,confirmed
+COND000392,PAT00216,ENC001527,F32.9,"Major depressive disorder, single episode",2021-05-15,,active,confirmed
+COND000393,PAT00216,ENC001527,M54.5,Low back pain,2022-09-24,,active,confirmed
+COND000394,PAT00217,ENC001535,F41.1,Generalized anxiety disorder,2022-01-17,10/01/2022,resolved,confirmed
+COND000395,PAT00217,ENC001535,I48.91,Unspecified atrial fibrillation,2021-04-24,,active,confirmed
+COND000396,PAT00218,ENC001542,E03.9,"Hypothyroidism, unspecified",2020-04-17,,active,confirmed
+COND000397,PAT00219,ENC001556,E66.9,"Obesity, unspecified",2019-11-19,,active,confirmed
+COND000398,PAT00220,ENC001562,E11.9,Type 2 diabetes mellitus,10/21/2023,,active,confirmed
+COND000399,PAT00220,ENC001562,I48.91,Unspecified atrial fibrillation,2020-01-19,,active,confirmed
+COND000400,PAT00220,ENC001562,M54.5,Low back pain,2020-04-26,,active,confirmed
+COND000401,PAT00222,ENC001568,E11.9,Type 2 diabetes mellitus,2023-02-12,,active,confirmed
+COND000402,PAT00223,ENC001583,F41.1,Generalized anxiety disorder,20231121,2024-02-24,resolved,confirmed
+COND000403,PAT00224,ENC001585,F32.9,"Major depressive disorder, single episode",2023-10-06,20231222,resolved,confirmed
+COND000404,PAT00224,ENC001585,M54.5,Low back pain,2021-09-24,,active,confirmed
+COND000405,PAT00225,ENC001602,I10,Essential hypertension,02/16/2023,,active,confirmed
+COND000406,PAT00226,ENC001607,I10,Essential hypertension,20210317,,active,confirmed
+COND000407,PAT00226,ENC001607,E11.9,Type 2 diabetes mellitus,20210806,,active,confirmed
+COND000408,PAT00227,ENC001609,K21.0,Gastro-esophageal reflux disease,2024-03-28,,active,confirmed
+COND000409,PAT00229,ENC001629,M54.5,Low back pain,2020-12-02,,active,confirmed
+COND000410,PAT00230,ENC001638,J45.909,"Unspecified asthma, uncomplicated",20220827,10/15/2022,resolved,confirmed
+COND000411,PAT00231,ENC001646,I10,Essential hypertension,09/09/2020,,active,confirmed
+COND000412,PAT00231,ENC001646,E78.5,"Hyperlipidemia, unspecified",06/10/2024,,active,confirmed
+COND000413,PAT00231,ENC001646,F32.9,"Major depressive disorder, single episode",2020-10-17,,active,confirmed
+COND000414,PAT00231,ENC001646,K21.0,Gastro-esophageal reflux disease,11/13/2022,,active,confirmed
+COND000415,PAT00233,ENC001667,I10,Essential hypertension,20210121,,active,confirmed
+COND000416,PAT00233,ENC001667,E78.5,"Hyperlipidemia, unspecified",04/11/2024,,active,confirmed
+COND000417,PAT00233,ENC001667,E66.9,"Obesity, unspecified",20210405,,active,confirmed
+COND000418,PAT00233,ENC001667,F32.9,"Major depressive disorder, single episode",20231031,,active,confirmed
+COND000419,PAT00233,ENC001667,E03.9,"Hypothyroidism, unspecified",2021-05-14,,active,confirmed
+COND000420,PAT00234,ENC001672,E11.9,Type 2 diabetes mellitus,03/28/2022,,active,confirmed
+COND000421,PAT00234,ENC001672,M54.5,Low back pain,11/24/2022,04/21/2023,resolved,confirmed
+COND000422,PAT00235,ENC001677,E03.9,"Hypothyroidism, unspecified",2021-09-11,,active,confirmed
+COND000423,PAT00238,ENC001687,F41.1,Generalized anxiety disorder,2020-02-10,,active,confirmed
+COND000424,PAT00238,ENC001687,I25.10,"Atherosclerotic heart disease, native coronary",12/10/2022,,active,confirmed
+COND000425,PAT00238,ENC001687,K21.0,Gastro-esophageal reflux disease,10/21/2023,,active,confirmed
+COND000426,PAT00239,ENC001695,I10,Essential hypertension,04/21/2020,,active,confirmed
+COND000427,PAT00240,ENC001697,M54.5,Low back pain,2019-01-14,,active,confirmed
+COND000428,PAT00240,ENC001697,K21.0,Gastro-esophageal reflux disease,2024-02-20,,active,confirmed
+COND000429,PAT00241,ENC001706,I10,Essential hypertension,09/28/2020,,active,confirmed
+COND000430,PAT00241,ENC001706,F41.1,Generalized anxiety disorder,20230611,2023-07-26,resolved,confirmed
+COND000431,PAT00242,ENC001720,I10,Essential hypertension,20190117,11/24/2021,resolved,confirmed
+COND000432,PAT00242,ENC001720,E78.5,"Hyperlipidemia, unspecified",20220914,,active,confirmed
+COND000433,PAT00242,ENC001720,K21.0,Gastro-esophageal reflux disease,20230206,,active,confirmed
+COND000434,PAT00243,ENC001722,I10,Essential hypertension,2022-02-22,,active,confirmed
+COND000435,PAT00243,ENC001722,E03.9,"Hypothyroidism, unspecified",2022-07-13,,active,confirmed
+COND000436,PAT00244,ENC001726,E66.9,"Obesity, unspecified",2021-11-12,,active,confirmed
+COND000437,PAT00245,ENC001733,I10,Essential hypertension,04/05/2021,,active,confirmed
+COND000438,PAT00245,ENC001733,E11.9,Type 2 diabetes mellitus,20230203,,active,confirmed
+COND000439,PAT00246,ENC001740,I10,Essential hypertension,2022-01-08,,active,confirmed
+COND000440,PAT00246,ENC001740,J44.1,COPD with acute exacerbation,2024-01-23,,active,confirmed
+COND000441,PAT00247,ENC001747,I10,Essential hypertension,2023-02-06,,active,confirmed
+COND000442,PAT00247,ENC001747,E78.5,"Hyperlipidemia, unspecified",05/04/2020,,active,confirmed
+COND000443,PAT00247,ENC001747,E03.9,"Hypothyroidism, unspecified",05/18/2020,,active,confirmed
+COND000444,PAT00248,ENC001754,E78.5,"Hyperlipidemia, unspecified",20240615,,active,confirmed
+COND000445,PAT00248,ENC001754,J45.909,"Unspecified asthma, uncomplicated",03/22/2020,2022-03-02,resolved,confirmed
+COND000446,PAT00248,ENC001754,N18.3,"Chronic kidney disease, stage 3",12/03/2019,,active,confirmed
+COND000447,PAT00249,ENC001757,J45.909,"Unspecified asthma, uncomplicated",2021-12-06,,active,confirmed
+COND000448,PAT00249,ENC001757,M54.5,Low back pain,09/18/2019,,active,confirmed
+COND000449,PAT00249,ENC001757,K21.0,Gastro-esophageal reflux disease,02/26/2023,,active,confirmed
+COND000450,PAT00250,ENC001762,I10,Essential hypertension,2019-06-11,,active,confirmed
+COND000451,PAT00251,ENC001771,E78.5,"Hyperlipidemia, unspecified",20210204,,active,confirmed
+COND000452,PAT00252,ENC001781,E66.9,"Obesity, unspecified",20221231,,active,confirmed
+COND000453,PAT00252,ENC001781,I25.10,"Atherosclerotic heart disease, native coronary",2022-10-18,,active,confirmed
+COND000454,PAT00252,ENC001781,E03.9,"Hypothyroidism, unspecified",05/29/2023,,active,confirmed
+COND000455,PAT00253,ENC001784,E11.9,Type 2 diabetes mellitus,11/22/2021,,active,confirmed
+COND000456,PAT00253,ENC001784,E66.9,"Obesity, unspecified",20191220,08/20/2020,resolved,confirmed
+COND000457,PAT00253,ENC001784,E03.9,"Hypothyroidism, unspecified",20200502,,active,confirmed
+COND000458,PAT00254,ENC001797,I10,Essential hypertension,2023-09-07,,active,confirmed
+COND000459,PAT00254,ENC001797,M54.5,Low back pain,2022-09-05,,active,confirmed
+COND000460,PAT00255,ENC001801,F32.9,"Major depressive disorder, single episode",2021-07-03,,active,confirmed
+COND000461,PAT00255,ENC001801,E03.9,"Hypothyroidism, unspecified",2022-03-06,2023-04-14,resolved,confirmed
+COND000462,PAT00255,ENC001801,J44.1,COPD with acute exacerbation,03/15/2021,,active,confirmed
+COND000463,PAT00256,ENC001821,F32.9,"Major depressive disorder, single episode",2023-06-20,,active,confirmed
+COND000464,PAT00256,ENC001821,E03.9,"Hypothyroidism, unspecified",2023-08-08,,active,confirmed
+COND000465,PAT00256,ENC001821,J44.1,COPD with acute exacerbation,2019-02-05,,active,confirmed
+COND000466,PAT00257,ENC001823,K21.0,Gastro-esophageal reflux disease,09/04/2020,,active,confirmed
+COND000467,PAT00258,ENC001828,N18.3,"Chronic kidney disease, stage 3",06/03/2022,,active,confirmed
+COND000468,PAT00258,ENC001828,J44.1,COPD with acute exacerbation,2019-04-10,,active,confirmed
+COND000469,PAT00259,ENC001834,E78.5,"Hyperlipidemia, unspecified",20200514,,active,confirmed
+COND000470,PAT00259,ENC001834,E66.9,"Obesity, unspecified",2022-04-08,,active,confirmed
+COND000471,PAT00260,ENC001842,I10,Essential hypertension,04/25/2023,,active,confirmed
+COND000472,PAT00260,ENC001842,E11.9,Type 2 diabetes mellitus,20190224,,active,confirmed
+COND000473,PAT00260,ENC001842,E66.9,"Obesity, unspecified",20200309,,active,confirmed
+COND000474,PAT00261,ENC001843,E11.9,Type 2 diabetes mellitus,20191016,,active,confirmed
+COND000475,PAT00261,ENC001843,E78.5,"Hyperlipidemia, unspecified",04/12/2020,,active,confirmed
+COND000476,PAT00262,ENC001849,I10,Essential hypertension,12/26/2020,,active,confirmed
+COND000477,PAT00263,ENC001850,I10,Essential hypertension,2022-01-03,,active,confirmed
+COND000478,PAT00263,ENC001850,E78.5,"Hyperlipidemia, unspecified",2024-02-22,06/30/2024,resolved,confirmed
+COND000479,PAT00263,ENC001850,E66.9,"Obesity, unspecified",12/07/2021,,active,confirmed
+COND000480,PAT00264,ENC001854,I10,Essential hypertension,2019-11-22,,active,confirmed
+COND000481,PAT00264,ENC001854,F32.9,"Major depressive disorder, single episode",2020-11-28,,active,confirmed
+COND000482,PAT00265,ENC001864,F32.9,"Major depressive disorder, single episode",2020-12-05,,active,confirmed
+COND000483,PAT00266,ENC001866,I48.91,Unspecified atrial fibrillation,01/31/2022,,active,confirmed
+COND000484,PAT00266,ENC001866,M54.5,Low back pain,01/18/2022,,active,confirmed
+COND000485,PAT00267,ENC001868,I10,Essential hypertension,2021-05-26,,active,confirmed
+COND000486,PAT00267,ENC001868,E78.5,"Hyperlipidemia, unspecified",2021-05-28,,active,confirmed
+COND000487,PAT00268,ENC001878,F41.1,Generalized anxiety disorder,2023-03-20,,active,confirmed
+COND000488,PAT00268,ENC001878,I25.10,"Atherosclerotic heart disease, native coronary",2024-07-02,,active,confirmed
+COND000489,PAT00269,ENC001887,I10,Essential hypertension,2019-03-15,,active,confirmed
+COND000490,PAT00269,ENC001887,E11.9,Type 2 diabetes mellitus,20190824,2023-09-02,resolved,confirmed
+COND000491,PAT00269,ENC001887,E78.5,"Hyperlipidemia, unspecified",2022-07-24,,active,confirmed
+COND000492,PAT00269,ENC001887,M54.5,Low back pain,20190201,,active,confirmed
+COND000493,PAT00270,ENC001890,E78.5,"Hyperlipidemia, unspecified",01/09/2021,,active,confirmed
+COND000494,PAT00270,ENC001890,K21.0,Gastro-esophageal reflux disease,2019-12-31,,active,confirmed
+COND000495,PAT00271,ENC001897,J45.909,"Unspecified asthma, uncomplicated",2021-09-12,,active,confirmed
+COND000496,PAT00271,ENC001897,F32.9,"Major depressive disorder, single episode",12/11/2020,2023-02-26,resolved,confirmed
+COND000497,PAT00272,ENC001913,E11.9,Type 2 diabetes mellitus,2021-01-03,20220219,resolved,confirmed
+COND000498,PAT00272,ENC001913,J45.909,"Unspecified asthma, uncomplicated",05/27/2024,,active,confirmed
+COND000499,PAT00272,ENC001913,K21.0,Gastro-esophageal reflux disease,20210410,,active,confirmed
+COND000500,PAT00273,ENC001918,E78.5,"Hyperlipidemia, unspecified",20201205,,active,confirmed
+COND000501,PAT00273,ENC001918,M54.5,Low back pain,03/01/2022,,active,confirmed
+COND000502,PAT00274,ENC001921,E78.5,"Hyperlipidemia, unspecified",20201001,,active,confirmed
+COND000503,PAT00275,ENC001929,J45.909,"Unspecified asthma, uncomplicated",08/15/2021,,active,confirmed
+COND000504,PAT00275,ENC001929,F32.9,"Major depressive disorder, single episode",20220812,,active,confirmed
+COND000505,PAT00276,ENC001933,I10,Essential hypertension,01/23/2019,,active,confirmed
+COND000506,PAT00276,ENC001933,E11.9,Type 2 diabetes mellitus,10/18/2020,,active,confirmed
+COND000507,PAT00276,ENC001933,M54.5,Low back pain,2020-09-14,20210608,resolved,confirmed
+COND000508,PAT00278,ENC001952,E78.5,"Hyperlipidemia, unspecified",2023-06-04,,active,confirmed
+COND000509,PAT00278,ENC001952,I25.10,"Atherosclerotic heart disease, native coronary",2019-08-28,,active,confirmed
+COND000510,PAT00281,ENC001972,I10,Essential hypertension,07/12/2020,2020-11-14,resolved,confirmed
+COND000511,PAT00281,ENC001972,F32.9,"Major depressive disorder, single episode",2022-01-02,,active,confirmed
+COND000512,PAT00282,ENC001988,E78.5,"Hyperlipidemia, unspecified",2019-04-09,,active,confirmed
+COND000513,PAT00282,ENC001988,F32.9,"Major depressive disorder, single episode",2024-04-22,,active,confirmed
+COND000514,PAT00282,ENC001988,M54.5,Low back pain,2023-07-06,,active,confirmed
+COND000515,PAT00285,ENC002003,F41.1,Generalized anxiety disorder,05/10/2022,,active,confirmed
+COND000516,PAT00285,ENC002003,M54.5,Low back pain,2024-05-29,,active,confirmed
+COND000517,PAT00286,ENC002009,E11.9,Type 2 diabetes mellitus,02/25/2023,,active,confirmed
+COND000518,PAT00286,ENC002009,E78.5,"Hyperlipidemia, unspecified",2023-02-19,,active,confirmed
+COND000519,PAT00287,ENC002015,I10,Essential hypertension,2023-11-17,,active,confirmed
+COND000520,PAT00287,ENC002015,F32.9,"Major depressive disorder, single episode",20201124,,active,confirmed
+COND000521,PAT00288,ENC002029,E66.9,"Obesity, unspecified",2023-08-27,,active,confirmed
+COND000522,PAT00288,ENC002029,F41.1,Generalized anxiety disorder,2020-09-13,,active,confirmed
+COND000523,PAT00288,ENC002029,M54.5,Low back pain,20201216,,active,confirmed
+COND000524,PAT00290,ENC002041,I10,Essential hypertension,2024-06-04,,active,confirmed
+COND000525,PAT00291,ENC002043,I10,Essential hypertension,04/03/2020,,active,confirmed
+COND000526,PAT00291,ENC002043,E66.9,"Obesity, unspecified",20190730,,active,confirmed
+COND000527,PAT00291,ENC002043,K21.0,Gastro-esophageal reflux disease,2022-07-12,,active,confirmed
+COND000528,PAT00292,ENC002047,E78.5,"Hyperlipidemia, unspecified",01/12/2024,,active,confirmed
+COND000529,PAT00292,ENC002047,E03.9,"Hypothyroidism, unspecified",20221007,,active,confirmed
+COND000530,PAT00293,ENC002064,E66.9,"Obesity, unspecified",10/26/2020,,active,confirmed
+COND000531,PAT00293,ENC002064,J45.909,"Unspecified asthma, uncomplicated",08/27/2023,,active,confirmed
+COND000532,PAT00294,ENC002068,I10,Essential hypertension,04/06/2021,,active,confirmed
+COND000533,PAT00295,ENC002080,E11.9,Type 2 diabetes mellitus,20191104,,active,confirmed
+COND000534,PAT00295,ENC002080,F41.1,Generalized anxiety disorder,02/25/2021,,active,confirmed
+COND000535,PAT00296,ENC002089,I10,Essential hypertension,20190107,2020-11-05,resolved,confirmed
+COND000536,PAT00296,ENC002089,M54.5,Low back pain,20220123,,active,confirmed
+COND000537,PAT00297,ENC002095,I10,Essential hypertension,08/27/2022,05/06/2024,resolved,confirmed
+COND000538,PAT00298,ENC002105,I10,Essential hypertension,2019-09-09,,active,confirmed
+COND000539,PAT00299,ENC002120,I10,Essential hypertension,20190925,,active,confirmed
+COND000540,PAT00299,ENC002120,E11.9,Type 2 diabetes mellitus,2024-06-05,,active,confirmed
+COND000541,PAT00299,ENC002120,E03.9,"Hypothyroidism, unspecified",2022-05-12,,active,confirmed
+COND000542,PAT00299,ENC002120,K21.0,Gastro-esophageal reflux disease,2020-10-10,04/18/2024,resolved,confirmed
+COND000543,PAT00300,ENC002128,I10,Essential hypertension,20230614,,active,confirmed
+COND000544,PAT00301,ENC002134,E78.5,"Hyperlipidemia, unspecified",2019-03-24,,active,confirmed
+COND000545,PAT00301,ENC002134,F41.1,Generalized anxiety disorder,20201110,,active,confirmed
+COND000546,PAT00301,ENC002134,K21.0,Gastro-esophageal reflux disease,02/15/2020,,active,confirmed
+COND000547,PAT00302,ENC002142,I10,Essential hypertension,2022-11-05,,active,confirmed
+COND000548,PAT00302,ENC002142,K21.0,Gastro-esophageal reflux disease,05/03/2023,,active,confirmed
+COND000549,PAT00303,ENC002144,M54.5,Low back pain,2023-11-25,,active,confirmed
+COND000550,PAT00304,ENC002157,I10,Essential hypertension,06/19/2020,,active,confirmed
+COND000551,PAT00304,ENC002157,E78.5,"Hyperlipidemia, unspecified",06/06/2019,,active,confirmed
+COND000552,PAT00305,ENC002165,I10,Essential hypertension,06/04/2023,,active,confirmed
+COND000553,PAT00306,ENC002169,E11.9,Type 2 diabetes mellitus,2019-09-29,,active,confirmed
+COND000554,PAT00306,ENC002169,E78.5,"Hyperlipidemia, unspecified",2020-02-20,,active,confirmed
+COND000555,PAT00307,ENC002181,E78.5,"Hyperlipidemia, unspecified",11/17/2020,,active,confirmed
+COND000556,PAT00307,ENC002181,F41.1,Generalized anxiety disorder,2021-04-26,,active,confirmed
+COND000557,PAT00307,ENC002181,M54.5,Low back pain,10/13/2023,,active,confirmed
+COND000558,PAT00308,ENC002184,E11.9,Type 2 diabetes mellitus,20230103,,active,confirmed
+COND000559,PAT00308,ENC002184,F32.9,"Major depressive disorder, single episode",09/12/2022,,active,confirmed
+COND000560,PAT00309,ENC002195,E11.9,Type 2 diabetes mellitus,2020-04-28,,active,confirmed
+COND000561,PAT00309,ENC002195,J45.909,"Unspecified asthma, uncomplicated",2019-03-17,,active,confirmed
+COND000562,PAT00309,ENC002195,F32.9,"Major depressive disorder, single episode",2019-06-27,,active,confirmed
+COND000563,PAT00310,ENC002210,E66.9,"Obesity, unspecified",20200416,,active,confirmed
+COND000564,PAT00311,ENC002214,I10,Essential hypertension,2019-03-13,2022-03-10,resolved,confirmed
+COND000565,PAT00311,ENC002214,F32.9,"Major depressive disorder, single episode",20220904,20221218,resolved,confirmed
+COND000566,PAT00311,ENC002214,M54.5,Low back pain,2021-01-02,,active,confirmed
+COND000567,PAT00312,ENC002223,E78.5,"Hyperlipidemia, unspecified",03/04/2022,,active,confirmed
+COND000568,PAT00313,ENC002241,E03.9,"Hypothyroidism, unspecified",20190115,,active,confirmed
+COND000569,PAT00314,ENC002245,I10,Essential hypertension,2022-09-10,,active,confirmed
+COND000570,PAT00314,ENC002245,E66.9,"Obesity, unspecified",2019-08-25,20201212,resolved,confirmed
+COND000571,PAT00314,ENC002245,J45.909,"Unspecified asthma, uncomplicated",2019-11-28,,active,confirmed
+COND000572,PAT00314,ENC002245,E03.9,"Hypothyroidism, unspecified",20210831,,active,confirmed
+COND000573,PAT00314,ENC002245,M54.5,Low back pain,2022-07-13,2024-01-21,resolved,confirmed
+COND000574,PAT00315,ENC002247,I10,Essential hypertension,20230701,,active,confirmed
+COND000575,PAT00315,ENC002247,E78.5,"Hyperlipidemia, unspecified",2023-12-28,,active,confirmed
+COND000576,PAT00316,ENC002256,I10,Essential hypertension,03/04/2021,,active,confirmed
+COND000577,PAT00316,ENC002256,E78.5,"Hyperlipidemia, unspecified",2024-06-03,,active,confirmed
+COND000578,PAT00317,ENC002262,F41.1,Generalized anxiety disorder,2021-03-30,,active,confirmed
+COND000579,PAT00317,ENC002262,K21.0,Gastro-esophageal reflux disease,12/24/2019,,active,confirmed
+COND000580,PAT00318,ENC002276,I48.91,Unspecified atrial fibrillation,20220730,,active,confirmed
+COND000581,PAT00318,ENC002276,J44.1,COPD with acute exacerbation,20240628,,active,confirmed
+COND000582,PAT00318,ENC002276,K21.0,Gastro-esophageal reflux disease,20220823,,active,confirmed
+COND000583,PAT00319,ENC002280,I10,Essential hypertension,04/18/2024,,active,confirmed
+COND000584,PAT00319,ENC002280,F41.1,Generalized anxiety disorder,06/21/2020,,active,confirmed
+COND000585,PAT00319,ENC002280,N18.3,"Chronic kidney disease, stage 3",2021-01-04,,active,confirmed
+COND000586,PAT00320,ENC002281,I10,Essential hypertension,2019-08-03,,active,confirmed
+COND000587,PAT00320,ENC002281,E11.9,Type 2 diabetes mellitus,20190113,,active,confirmed
+COND000588,PAT00320,ENC002281,M54.5,Low back pain,2019-08-23,,active,confirmed
+COND000589,PAT00321,ENC002298,N18.3,"Chronic kidney disease, stage 3",20220630,,active,confirmed
+COND000590,PAT00323,ENC002310,K21.0,Gastro-esophageal reflux disease,2021-04-09,,active,confirmed
+COND000591,PAT00324,ENC002320,E78.5,"Hyperlipidemia, unspecified",2019-05-26,,active,confirmed
+COND000592,PAT00324,ENC002320,M54.5,Low back pain,20190617,20230325,resolved,confirmed
+COND000593,PAT00325,ENC002327,F32.9,"Major depressive disorder, single episode",2019-07-03,,active,confirmed
+COND000594,PAT00325,ENC002327,F41.1,Generalized anxiety disorder,2021-07-17,,active,confirmed
+COND000595,PAT00326,ENC002331,I10,Essential hypertension,09/23/2019,,active,confirmed
+COND000596,PAT00326,ENC002331,E11.9,Type 2 diabetes mellitus,2019-05-19,,active,confirmed
+COND000597,PAT00326,ENC002331,E66.9,"Obesity, unspecified",10/19/2023,,active,confirmed
+COND000598,PAT00326,ENC002331,F32.9,"Major depressive disorder, single episode",2021-10-17,11/20/2022,resolved,confirmed
+COND000599,PAT00327,ENC002342,I10,Essential hypertension,20191219,,active,confirmed
+COND000600,PAT00327,ENC002342,I48.91,Unspecified atrial fibrillation,05/07/2023,,active,confirmed
+COND000601,PAT00328,ENC002347,E78.5,"Hyperlipidemia, unspecified",12/07/2023,,active,confirmed
+COND000602,PAT00329,ENC002363,F41.1,Generalized anxiety disorder,2019-10-11,,active,confirmed
+COND000603,PAT00330,ENC002370,E66.9,"Obesity, unspecified",2023-11-28,,active,confirmed
+COND000604,PAT00331,ENC002377,I25.10,"Atherosclerotic heart disease, native coronary",10/30/2022,10/27/2024,resolved,confirmed
+COND000605,PAT00331,ENC002377,M54.5,Low back pain,07/03/2020,,active,confirmed
+COND000606,PAT00332,ENC002386,E11.9,Type 2 diabetes mellitus,2024-05-04,,active,confirmed
+COND000607,PAT00332,ENC002386,J45.909,"Unspecified asthma, uncomplicated",20230616,,active,confirmed
+COND000608,PAT00333,ENC002393,I10,Essential hypertension,20230425,,active,confirmed
+COND000609,PAT00334,ENC002406,I10,Essential hypertension,2021-10-25,,active,confirmed
+COND000610,PAT00334,ENC002406,E66.9,"Obesity, unspecified",2022-04-10,,active,confirmed
+COND000611,PAT00334,ENC002406,F32.9,"Major depressive disorder, single episode",2021-11-08,,active,confirmed
+COND000612,PAT00335,ENC002414,I10,Essential hypertension,2020-06-16,,active,confirmed
+COND000613,PAT00335,ENC002414,E66.9,"Obesity, unspecified",20190227,,active,confirmed
+COND000614,PAT00336,ENC002421,E78.5,"Hyperlipidemia, unspecified",20211003,,active,confirmed
+COND000615,PAT00336,ENC002421,J45.909,"Unspecified asthma, uncomplicated",2020-03-10,,active,confirmed
+COND000616,PAT00336,ENC002421,M54.5,Low back pain,2022-08-20,,active,confirmed
+COND000617,PAT00338,ENC002426,I10,Essential hypertension,2020-04-21,,active,confirmed
+COND000618,PAT00338,ENC002426,J45.909,"Unspecified asthma, uncomplicated",20200520,,active,confirmed
+COND000619,PAT00339,ENC002433,I10,Essential hypertension,20220607,,active,confirmed
+COND000620,PAT00339,ENC002433,E78.5,"Hyperlipidemia, unspecified",2023-03-02,,active,confirmed
+COND000621,PAT00339,ENC002433,F41.1,Generalized anxiety disorder,2022-03-22,,active,confirmed
+COND000622,PAT00340,ENC002436,E11.9,Type 2 diabetes mellitus,06/11/2019,,active,confirmed
+COND000623,PAT00340,ENC002436,E66.9,"Obesity, unspecified",08/19/2019,,active,confirmed
+COND000624,PAT00341,ENC002446,J45.909,"Unspecified asthma, uncomplicated",2022-12-23,,active,confirmed
+COND000625,PAT00341,ENC002446,E03.9,"Hypothyroidism, unspecified",20190207,,active,confirmed
+COND000626,PAT00342,ENC002452,E66.9,"Obesity, unspecified",2020-03-15,,active,confirmed
+COND000627,PAT00342,ENC002452,K21.0,Gastro-esophageal reflux disease,20230917,,active,confirmed
+COND000628,PAT00343,ENC002462,E11.9,Type 2 diabetes mellitus,2021-01-26,,active,confirmed
+COND000629,PAT00344,ENC002471,E11.9,Type 2 diabetes mellitus,06/16/2022,,active,confirmed
+COND000630,PAT00344,ENC002471,E03.9,"Hypothyroidism, unspecified",2022-04-24,20231109,resolved,confirmed
+COND000631,PAT00345,ENC002478,E11.9,Type 2 diabetes mellitus,2019-03-21,,active,confirmed
+COND000632,PAT00346,ENC002489,M54.5,Low back pain,2020-12-03,,active,confirmed
+COND000633,PAT00347,ENC002499,I10,Essential hypertension,2020-11-15,,active,confirmed
+COND000634,PAT00348,ENC002507,E66.9,"Obesity, unspecified",2020-12-05,,active,confirmed
+COND000635,PAT00348,ENC002507,M54.5,Low back pain,20210301,,active,confirmed
+COND000636,PAT00350,ENC002519,K21.0,Gastro-esophageal reflux disease,20221124,,active,confirmed
+COND000637,PAT00351,ENC002521,K21.0,Gastro-esophageal reflux disease,20190127,2024-07-23,resolved,confirmed
+COND000638,PAT00352,ENC002540,I10,Essential hypertension,20231202,2024-09-22,resolved,confirmed
+COND000639,PAT00353,ENC002541,I10,Essential hypertension,2021-08-30,,active,confirmed
+COND000640,PAT00354,ENC002549,F41.1,Generalized anxiety disorder,2024-03-10,,active,confirmed
+COND000641,PAT00356,ENC002558,E66.9,"Obesity, unspecified",2019-06-07,,active,confirmed
+COND000642,PAT00356,ENC002558,M54.5,Low back pain,2024-05-20,,active,confirmed
+COND000643,PAT00358,ENC002571,I10,Essential hypertension,2024-01-07,05/01/2024,resolved,confirmed
+COND000644,PAT00358,ENC002571,E11.9,Type 2 diabetes mellitus,2020-06-27,,active,confirmed
+COND000645,PAT00359,ENC002575,I10,Essential hypertension,07/19/2019,,active,confirmed
+COND000646,PAT00360,ENC002581,F32.9,"Major depressive disorder, single episode",2020-08-18,,active,confirmed
+COND000647,PAT00361,ENC002590,E03.9,"Hypothyroidism, unspecified",2023-12-06,2024-08-28,resolved,confirmed
+COND000648,PAT00362,ENC002595,E11.9,Type 2 diabetes mellitus,2024-05-31,,active,confirmed
+COND000649,PAT00362,ENC002595,J45.909,"Unspecified asthma, uncomplicated",02/06/2024,,active,confirmed
+COND000650,PAT00363,ENC002604,E66.9,"Obesity, unspecified",2022-10-26,2024-07-07,resolved,confirmed
+COND000651,PAT00363,ENC002604,M54.5,Low back pain,2021-06-27,,active,confirmed
+COND000652,PAT00364,ENC002610,I10,Essential hypertension,05/22/2021,,active,confirmed
+COND000653,PAT00364,ENC002610,F41.1,Generalized anxiety disorder,2020-03-03,,active,confirmed
+COND000654,PAT00364,ENC002610,J44.1,COPD with acute exacerbation,03/30/2021,2024-11-18,resolved,confirmed
+COND000655,PAT00365,ENC002615,I10,Essential hypertension,06/13/2019,,active,confirmed
+COND000656,PAT00365,ENC002615,E78.5,"Hyperlipidemia, unspecified",08/25/2023,,active,confirmed
+COND000657,PAT00365,ENC002615,J45.909,"Unspecified asthma, uncomplicated",2022-08-02,,active,confirmed
+COND000658,PAT00366,ENC002623,I10,Essential hypertension,20210925,,active,confirmed
+COND000659,PAT00367,ENC002630,I10,Essential hypertension,11/30/2022,2024-01-17,resolved,confirmed
+COND000660,PAT00367,ENC002630,E11.9,Type 2 diabetes mellitus,20240318,,active,confirmed
+COND000661,PAT00367,ENC002630,E78.5,"Hyperlipidemia, unspecified",2022-10-11,,active,confirmed
+COND000662,PAT00368,ENC002631,E03.9,"Hypothyroidism, unspecified",12/27/2022,,active,confirmed
+COND000663,PAT00368,ENC002631,K21.0,Gastro-esophageal reflux disease,20220129,,active,confirmed
+COND000664,PAT00369,ENC002645,F32.9,"Major depressive disorder, single episode",08/04/2022,,active,confirmed
+COND000665,PAT00369,ENC002645,J44.1,COPD with acute exacerbation,03/23/2019,,active,confirmed
+COND000666,PAT00371,ENC002654,I10,Essential hypertension,2021-01-15,,active,confirmed
+COND000667,PAT00371,ENC002654,M54.5,Low back pain,2023-07-13,,active,confirmed
+COND000668,PAT00372,ENC002662,I10,Essential hypertension,2020-05-02,,active,confirmed
+COND000669,PAT00372,ENC002662,E78.5,"Hyperlipidemia, unspecified",2022-12-31,,active,confirmed
+COND000670,PAT00373,ENC002666,E78.5,"Hyperlipidemia, unspecified",2022-04-05,,active,confirmed
+COND000671,PAT00374,ENC002672,I10,Essential hypertension,2020-06-13,,active,confirmed
+COND000672,PAT00374,ENC002672,E78.5,"Hyperlipidemia, unspecified",20220308,20220909,resolved,confirmed
+COND000673,PAT00374,ENC002672,E66.9,"Obesity, unspecified",2019-02-10,,active,confirmed
+COND000674,PAT00374,ENC002672,F41.1,Generalized anxiety disorder,02/22/2022,2024-03-27,resolved,confirmed
+COND000675,PAT00375,ENC002676,E66.9,"Obesity, unspecified",11/04/2023,,active,confirmed
+COND000676,PAT00375,ENC002676,F41.1,Generalized anxiety disorder,20190624,,active,confirmed
+COND000677,PAT00376,ENC002682,E11.9,Type 2 diabetes mellitus,2022-04-28,,active,confirmed
+COND000678,PAT00376,ENC002682,E66.9,"Obesity, unspecified",12/09/2019,,active,confirmed
+COND000679,PAT00376,ENC002682,F41.1,Generalized anxiety disorder,08/07/2023,,active,confirmed
+COND000680,PAT00378,ENC002690,I10,Essential hypertension,10/29/2022,,active,confirmed
+COND000681,PAT00378,ENC002690,E78.5,"Hyperlipidemia, unspecified",09/30/2021,,active,confirmed
+COND000682,PAT00379,ENC002697,I10,Essential hypertension,05/02/2024,,active,confirmed
+COND000683,PAT00379,ENC002697,F41.1,Generalized anxiety disorder,07/22/2023,,active,confirmed
+COND000684,PAT00380,ENC002707,I10,Essential hypertension,10/17/2019,03/29/2023,resolved,confirmed
+COND000685,PAT00380,ENC002707,E11.9,Type 2 diabetes mellitus,03/08/2024,,active,confirmed
+COND000686,PAT00381,ENC002712,N18.3,"Chronic kidney disease, stage 3",2019-03-18,,active,confirmed
+COND000687,PAT00381,ENC002712,K21.0,Gastro-esophageal reflux disease,2023-09-11,,active,confirmed
+COND000688,PAT00382,ENC002713,E78.5,"Hyperlipidemia, unspecified",20240512,,active,confirmed
+COND000689,PAT00382,ENC002713,E66.9,"Obesity, unspecified",2020-08-09,,active,confirmed
+COND000690,PAT00382,ENC002713,F41.1,Generalized anxiety disorder,05/04/2019,,active,confirmed
+COND000691,PAT00383,ENC002718,I10,Essential hypertension,20191205,,active,confirmed
+COND000692,PAT00383,ENC002718,F32.9,"Major depressive disorder, single episode",2020-12-12,,active,confirmed
+COND000693,PAT00383,ENC002718,K21.0,Gastro-esophageal reflux disease,2019-01-19,,active,confirmed
+COND000694,PAT00384,ENC002725,K21.0,Gastro-esophageal reflux disease,2023-12-01,,active,confirmed
+COND000695,PAT00385,ENC002728,I10,Essential hypertension,09/16/2021,07/05/2023,resolved,confirmed
+COND000696,PAT00385,ENC002728,E66.9,"Obesity, unspecified",2023-11-28,,active,confirmed
+COND000697,PAT00386,ENC002732,I10,Essential hypertension,2021-05-21,,active,confirmed
+COND000698,PAT00387,ENC002741,I10,Essential hypertension,12/21/2021,20231120,resolved,confirmed
+COND000699,PAT00387,ENC002741,E11.9,Type 2 diabetes mellitus,2020-10-07,,active,confirmed
+COND000700,PAT00387,ENC002741,E66.9,"Obesity, unspecified",2019-03-31,,active,confirmed
+COND000701,PAT00387,ENC002741,N18.3,"Chronic kidney disease, stage 3",20220109,2023-06-17,resolved,confirmed
+COND000702,PAT00387,ENC002741,M54.5,Low back pain,2023-02-02,,active,confirmed
+COND000703,PAT00389,ENC002752,I10,Essential hypertension,2024-06-07,2024-08-20,resolved,confirmed
+COND000704,PAT00389,ENC002752,E11.9,Type 2 diabetes mellitus,2020-03-06,2022-04-11,resolved,confirmed
+COND000705,PAT00389,ENC002752,K21.0,Gastro-esophageal reflux disease,2020-07-16,,active,confirmed
+COND000706,PAT00390,ENC002758,E11.9,Type 2 diabetes mellitus,02/14/2019,,active,confirmed
+COND000707,PAT00392,ENC002766,E78.5,"Hyperlipidemia, unspecified",20231213,,active,confirmed
+COND000708,PAT00393,ENC002773,I10,Essential hypertension,05/16/2020,,active,confirmed
+COND000709,PAT00394,ENC002782,E11.9,Type 2 diabetes mellitus,2019-02-13,,active,confirmed
+COND000710,PAT00394,ENC002782,E66.9,"Obesity, unspecified",01/07/2023,,active,confirmed
+COND000711,PAT00394,ENC002782,F32.9,"Major depressive disorder, single episode",20211008,,active,confirmed
+COND000712,PAT00394,ENC002782,M54.5,Low back pain,02/01/2021,,active,confirmed
+COND000713,PAT00394,ENC002782,K21.0,Gastro-esophageal reflux disease,2019-05-28,,active,confirmed
+COND000714,PAT00395,ENC002791,I10,Essential hypertension,20210723,,active,confirmed
+COND000715,PAT00395,ENC002791,E03.9,"Hypothyroidism, unspecified",2022-08-01,,active,confirmed
+COND000716,PAT00396,ENC002805,E11.9,Type 2 diabetes mellitus,06/28/2020,,active,confirmed
+COND000717,PAT00396,ENC002805,E03.9,"Hypothyroidism, unspecified",02/12/2023,2023-07-26,resolved,confirmed
+COND000718,PAT00396,ENC002805,M54.5,Low back pain,07/29/2023,,active,confirmed
+COND000719,PAT00397,ENC002807,E66.9,"Obesity, unspecified",2020-01-06,,active,confirmed
+COND000720,PAT00398,ENC002816,E66.9,"Obesity, unspecified",2019-04-28,,active,confirmed
+COND000721,PAT00398,ENC002816,M54.5,Low back pain,2019-05-17,,active,confirmed
+COND000722,PAT00399,ENC002823,I10,Essential hypertension,2019-02-10,,active,confirmed
+COND000723,PAT00399,ENC002823,E66.9,"Obesity, unspecified",2019-08-07,,active,confirmed
+COND000724,PAT00399,ENC002823,F41.1,Generalized anxiety disorder,2024-03-21,,active,confirmed
+COND000725,PAT00399,ENC002823,J44.1,COPD with acute exacerbation,2020-12-01,,active,confirmed
+COND000726,PAT00400,ENC002834,E03.9,"Hypothyroidism, unspecified",20231203,,active,confirmed
+COND000727,PAT00401,ENC002844,I10,Essential hypertension,08/17/2021,,active,confirmed
+COND000728,PAT00402,ENC002846,E11.9,Type 2 diabetes mellitus,2022-02-08,,active,confirmed
+COND000729,PAT00402,ENC002846,M54.5,Low back pain,2023-07-06,,active,confirmed
+COND000730,PAT00403,ENC002852,E11.9,Type 2 diabetes mellitus,20230905,2024-10-27,resolved,confirmed
+COND000731,PAT00403,ENC002852,I25.10,"Atherosclerotic heart disease, native coronary",2022-10-04,,active,confirmed
+COND000732,PAT00404,ENC002862,I10,Essential hypertension,03/07/2020,,active,confirmed
+COND000733,PAT00405,ENC002866,E78.5,"Hyperlipidemia, unspecified",20240616,,active,confirmed
+COND000734,PAT00406,ENC002880,E66.9,"Obesity, unspecified",20200109,,active,confirmed
+COND000735,PAT00406,ENC002880,I48.91,Unspecified atrial fibrillation,2020-09-17,20210820,resolved,confirmed
+COND000736,PAT00406,ENC002880,J44.1,COPD with acute exacerbation,04/08/2020,,active,confirmed
+COND000737,PAT00407,ENC002887,E78.5,"Hyperlipidemia, unspecified",2023-09-08,2023-11-04,resolved,confirmed
+COND000738,PAT00409,ENC002897,E11.9,Type 2 diabetes mellitus,2023-10-14,,active,confirmed
+COND000739,PAT00410,ENC002903,I10,Essential hypertension,06/17/2019,2020-12-29,resolved,confirmed
+COND000740,PAT00410,ENC002903,E11.9,Type 2 diabetes mellitus,2022-05-25,,active,confirmed
+COND000741,PAT00410,ENC002903,F41.1,Generalized anxiety disorder,2022-10-13,,active,confirmed
+COND000742,PAT00410,ENC002903,I25.10,"Atherosclerotic heart disease, native coronary",11/20/2023,,active,confirmed
+COND000743,PAT00411,ENC002907,E78.5,"Hyperlipidemia, unspecified",2022-05-07,,active,confirmed
+COND000744,PAT00412,ENC002908,I10,Essential hypertension,2020-11-16,,active,confirmed
+COND000745,PAT00412,ENC002908,I25.10,"Atherosclerotic heart disease, native coronary",2022-03-08,,active,confirmed
+COND000746,PAT00414,ENC002933,I10,Essential hypertension,2020-08-09,,active,confirmed
+COND000747,PAT00414,ENC002933,E78.5,"Hyperlipidemia, unspecified",11/24/2020,,active,confirmed
+COND000748,PAT00416,ENC002948,K21.0,Gastro-esophageal reflux disease,03/20/2023,,active,confirmed
+COND000749,PAT00417,ENC002952,M54.5,Low back pain,2019-09-26,2022-04-22,resolved,confirmed
+COND000750,PAT00417,ENC002952,K21.0,Gastro-esophageal reflux disease,12/10/2019,,active,confirmed
+COND000751,PAT00418,ENC002961,I10,Essential hypertension,09/22/2023,,active,confirmed
+COND000752,PAT00418,ENC002961,J45.909,"Unspecified asthma, uncomplicated",2019-08-25,01/19/2021,resolved,confirmed
+COND000753,PAT00418,ENC002961,F41.1,Generalized anxiety disorder,2022-03-06,,active,confirmed
+COND000754,PAT00418,ENC002961,J44.1,COPD with acute exacerbation,04/02/2023,2023-10-03,resolved,confirmed
+COND000755,PAT00419,ENC002971,E66.9,"Obesity, unspecified",2023-05-06,,active,confirmed
+COND000756,PAT00419,ENC002971,F41.1,Generalized anxiety disorder,20210609,,active,confirmed
+COND000757,PAT00419,ENC002971,K21.0,Gastro-esophageal reflux disease,03/12/2020,,active,confirmed
+COND000758,PAT00420,ENC002975,E78.5,"Hyperlipidemia, unspecified",2022-08-30,,active,confirmed
+COND000759,PAT00420,ENC002975,E03.9,"Hypothyroidism, unspecified",2023-01-10,,active,confirmed
+COND000760,PAT00421,ENC002978,I10,Essential hypertension,2019-12-26,2021-05-26,resolved,confirmed
+COND000761,PAT00422,ENC002980,J45.909,"Unspecified asthma, uncomplicated",20201018,,active,confirmed
+COND000762,PAT00422,ENC002980,M54.5,Low back pain,2023-06-29,2024-10-11,resolved,confirmed
+COND000763,PAT00423,ENC002988,I25.10,"Atherosclerotic heart disease, native coronary",06/09/2021,,active,confirmed
+COND000764,PAT00426,ENC003010,I10,Essential hypertension,02/17/2023,,active,confirmed
+COND000765,PAT00426,ENC003010,F41.1,Generalized anxiety disorder,08/06/2020,,active,confirmed
+COND000766,PAT00426,ENC003010,I48.91,Unspecified atrial fibrillation,2023-09-10,,active,confirmed
+COND000767,PAT00427,ENC003020,E03.9,"Hypothyroidism, unspecified",2020-08-04,,active,confirmed
+COND000768,PAT00428,ENC003027,E78.5,"Hyperlipidemia, unspecified",03/04/2019,,active,confirmed
+COND000769,PAT00429,ENC003030,F32.9,"Major depressive disorder, single episode",01/02/2020,,active,confirmed
+COND000770,PAT00429,ENC003030,N18.3,"Chronic kidney disease, stage 3",2020-04-24,,active,confirmed
+COND000771,PAT00430,ENC003041,E78.5,"Hyperlipidemia, unspecified",01/22/2023,,active,confirmed
+COND000772,PAT00430,ENC003041,J45.909,"Unspecified asthma, uncomplicated",06/06/2024,09/01/2024,resolved,confirmed
+COND000773,PAT00431,ENC003051,I10,Essential hypertension,01/29/2019,,active,confirmed
+COND000774,PAT00431,ENC003051,E78.5,"Hyperlipidemia, unspecified",20200209,,active,confirmed
+COND000775,PAT00431,ENC003051,E03.9,"Hypothyroidism, unspecified",2021-10-18,,active,confirmed
+COND000776,PAT00432,ENC003056,I10,Essential hypertension,10/03/2022,,active,confirmed
+COND000777,PAT00432,ENC003056,E66.9,"Obesity, unspecified",12/03/2022,,active,confirmed
+COND000778,PAT00432,ENC003056,E03.9,"Hypothyroidism, unspecified",06/24/2022,,active,confirmed
+COND000779,PAT00433,ENC003061,E66.9,"Obesity, unspecified",2019-05-12,,active,confirmed
+COND000780,PAT00433,ENC003061,I48.91,Unspecified atrial fibrillation,11/21/2019,,active,confirmed
+COND000781,PAT00434,ENC003071,E78.5,"Hyperlipidemia, unspecified",2019-03-12,2022-09-27,resolved,confirmed
+COND000782,PAT00434,ENC003071,M54.5,Low back pain,10/12/2021,,active,confirmed
+COND000783,PAT00435,ENC003072,E11.9,Type 2 diabetes mellitus,04/10/2022,2024-03-26,resolved,confirmed
+COND000784,PAT00435,ENC003072,F41.1,Generalized anxiety disorder,08/21/2020,,active,confirmed
+COND000785,PAT00435,ENC003072,K21.0,Gastro-esophageal reflux disease,2022-10-03,,active,confirmed
+COND000786,PAT00436,ENC003088,E11.9,Type 2 diabetes mellitus,04/05/2019,,active,confirmed
+COND000787,PAT00436,ENC003088,E78.5,"Hyperlipidemia, unspecified",04/25/2019,,active,confirmed
+COND000788,PAT00436,ENC003088,F41.1,Generalized anxiety disorder,01/27/2022,,active,confirmed
+COND000789,PAT00437,ENC003095,F32.9,"Major depressive disorder, single episode",2019-12-15,,active,confirmed
+COND000790,PAT00437,ENC003095,M54.5,Low back pain,2023-01-19,07/21/2023,resolved,confirmed
+COND000791,PAT00438,ENC003098,I10,Essential hypertension,2020-12-06,2023-09-12,resolved,confirmed
+COND000792,PAT00438,ENC003098,I25.10,"Atherosclerotic heart disease, native coronary",20190328,,active,confirmed
+COND000793,PAT00438,ENC003098,K21.0,Gastro-esophageal reflux disease,09/07/2020,,active,confirmed
+COND000794,PAT00439,ENC003102,I10,Essential hypertension,20190628,,active,confirmed
+COND000795,PAT00439,ENC003102,E78.5,"Hyperlipidemia, unspecified",2019-04-12,,active,confirmed
+COND000796,PAT00440,ENC003111,I10,Essential hypertension,2020-04-22,,active,confirmed
+COND000797,PAT00440,ENC003111,E78.5,"Hyperlipidemia, unspecified",2019-12-25,,active,confirmed
+COND000798,PAT00440,ENC003111,F32.9,"Major depressive disorder, single episode",2019-10-18,,active,confirmed
+COND000799,PAT00442,ENC003120,I10,Essential hypertension,07/15/2023,,active,confirmed
+COND000800,PAT00442,ENC003120,E11.9,Type 2 diabetes mellitus,03/21/2023,,active,confirmed
+COND000801,PAT00442,ENC003120,E78.5,"Hyperlipidemia, unspecified",09/21/2020,,active,confirmed
+COND000802,PAT00442,ENC003120,N18.3,"Chronic kidney disease, stage 3",20230731,12/03/2024,resolved,confirmed
+COND000803,PAT00442,ENC003120,K21.0,Gastro-esophageal reflux disease,08/31/2019,,active,confirmed
+COND000804,PAT00443,ENC003125,I10,Essential hypertension,2020-12-03,2023-06-01,resolved,confirmed
+COND000805,PAT00443,ENC003125,E66.9,"Obesity, unspecified",03/15/2023,,active,confirmed
+COND000806,PAT00444,ENC003132,J44.1,COPD with acute exacerbation,12/24/2021,2023-02-16,resolved,confirmed
+COND000807,PAT00445,ENC003135,E78.5,"Hyperlipidemia, unspecified",2022-05-01,,active,confirmed
+COND000808,PAT00445,ENC003135,M54.5,Low back pain,2019-12-09,02/11/2024,resolved,confirmed
+COND000809,PAT00446,ENC003140,E78.5,"Hyperlipidemia, unspecified",07/10/2021,,active,confirmed
+COND000810,PAT00446,ENC003140,F41.1,Generalized anxiety disorder,20190305,,active,confirmed
+COND000811,PAT00447,ENC003153,I10,Essential hypertension,2019-07-15,,active,confirmed
+COND000812,PAT00448,ENC003157,I10,Essential hypertension,02/17/2019,,active,confirmed
+COND000813,PAT00448,ENC003157,E11.9,Type 2 diabetes mellitus,2019-10-03,,active,confirmed
+COND000814,PAT00449,ENC003166,E03.9,"Hypothyroidism, unspecified",2023-09-05,,active,confirmed
+COND000815,PAT00452,ENC003202,I10,Essential hypertension,2023-02-24,,active,confirmed
+COND000816,PAT00452,ENC003202,E78.5,"Hyperlipidemia, unspecified",08/17/2019,,active,confirmed
+COND000817,PAT00453,ENC003208,I10,Essential hypertension,2022-06-01,2022-07-21,resolved,confirmed
+COND000818,PAT00453,ENC003208,E78.5,"Hyperlipidemia, unspecified",05/28/2022,2022-10-23,resolved,confirmed
+COND000819,PAT00454,ENC003212,I48.91,Unspecified atrial fibrillation,11/20/2021,04/03/2023,resolved,confirmed
+COND000820,PAT00455,ENC003216,I10,Essential hypertension,12/17/2023,,active,confirmed
+COND000821,PAT00455,ENC003216,E78.5,"Hyperlipidemia, unspecified",20200407,,active,confirmed
+COND000822,PAT00456,ENC003223,E66.9,"Obesity, unspecified",2024-05-14,,active,confirmed
+COND000823,PAT00456,ENC003223,I25.10,"Atherosclerotic heart disease, native coronary",20220602,,active,confirmed
+COND000824,PAT00457,ENC003225,E66.9,"Obesity, unspecified",2020-04-27,,active,confirmed
+COND000825,PAT00457,ENC003225,J45.909,"Unspecified asthma, uncomplicated",07/23/2019,,active,confirmed
+COND000826,PAT00458,ENC003232,I10,Essential hypertension,2022-07-26,,active,confirmed
+COND000827,PAT00459,ENC003239,F32.9,"Major depressive disorder, single episode",2020-03-19,,active,confirmed
+COND000828,PAT00460,ENC003245,I10,Essential hypertension,20220714,,active,confirmed
+COND000829,PAT00460,ENC003245,E11.9,Type 2 diabetes mellitus,2023-12-05,,active,confirmed
+COND000830,PAT00460,ENC003245,E66.9,"Obesity, unspecified",20220217,06/22/2023,resolved,confirmed
+COND000831,PAT00460,ENC003245,K21.0,Gastro-esophageal reflux disease,06/14/2020,20200714,resolved,confirmed
+COND000832,PAT00461,ENC003247,I10,Essential hypertension,2024-06-28,,active,confirmed
+COND000833,PAT00461,ENC003247,I48.91,Unspecified atrial fibrillation,20210529,,active,confirmed
+COND000834,PAT00463,ENC003252,E66.9,"Obesity, unspecified",2019-05-16,2021-09-18,resolved,confirmed
+COND000835,PAT00463,ENC003252,M54.5,Low back pain,2019-02-02,,active,confirmed
+COND000836,PAT00465,ENC003266,K21.0,Gastro-esophageal reflux disease,20211212,,active,confirmed
+COND000837,PAT00466,ENC003269,E66.9,"Obesity, unspecified",03/03/2020,,active,confirmed
+COND000838,PAT00467,ENC003271,J45.909,"Unspecified asthma, uncomplicated",20200727,,active,confirmed
+COND000839,PAT00467,ENC003271,M54.5,Low back pain,20210327,,active,confirmed
+COND000840,PAT00468,ENC003274,J45.909,"Unspecified asthma, uncomplicated",20210811,,active,confirmed
+COND000841,PAT00469,ENC003282,E78.5,"Hyperlipidemia, unspecified",20200115,12/11/2022,resolved,confirmed
+COND000842,PAT00470,ENC003286,I48.91,Unspecified atrial fibrillation,06/24/2022,,active,confirmed
+COND000843,PAT00471,ENC003290,E03.9,"Hypothyroidism, unspecified",20210630,,active,confirmed
+COND000844,PAT00472,ENC003294,I10,Essential hypertension,07/10/2023,,active,confirmed
+COND000845,PAT00472,ENC003294,N18.3,"Chronic kidney disease, stage 3",2023-07-01,,active,confirmed
+COND000846,PAT00473,ENC003304,E66.9,"Obesity, unspecified",20190516,,active,confirmed
+COND000847,PAT00473,ENC003304,F41.1,Generalized anxiety disorder,01/04/2024,,active,confirmed
+COND000848,PAT00474,ENC003310,I10,Essential hypertension,2021-11-23,,active,confirmed
+COND000849,PAT00474,ENC003310,E11.9,Type 2 diabetes mellitus,20210523,,active,confirmed
+COND000850,PAT00474,ENC003310,E66.9,"Obesity, unspecified",2023-12-29,,active,confirmed
+COND000851,PAT00475,ENC003313,F41.1,Generalized anxiety disorder,20240201,,active,confirmed
+COND000852,PAT00475,ENC003313,K21.0,Gastro-esophageal reflux disease,2022-03-29,,active,confirmed
+COND000853,PAT00476,ENC003320,K21.0,Gastro-esophageal reflux disease,20221028,,active,confirmed
+COND000854,PAT00477,ENC003325,I10,Essential hypertension,2023-07-23,,active,confirmed
+COND000855,PAT00477,ENC003325,E11.9,Type 2 diabetes mellitus,2023-03-22,,active,confirmed
+COND000856,PAT00477,ENC003325,K21.0,Gastro-esophageal reflux disease,2021-05-29,,active,confirmed
+COND000857,PAT00478,ENC003332,I10,Essential hypertension,2023-01-03,2023-03-21,resolved,confirmed
+COND000858,PAT00478,ENC003332,F32.9,"Major depressive disorder, single episode",2020-01-02,,active,confirmed
+COND000859,PAT00479,ENC003343,I10,Essential hypertension,2022-05-18,,active,confirmed
+COND000860,PAT00479,ENC003343,I48.91,Unspecified atrial fibrillation,20210109,,active,confirmed
+COND000861,PAT00480,ENC003352,E78.5,"Hyperlipidemia, unspecified",2022-11-23,,active,confirmed
+COND000862,PAT00481,ENC003355,J44.1,COPD with acute exacerbation,20190727,,active,confirmed
+COND000863,PAT00482,ENC003365,E66.9,"Obesity, unspecified",20220911,,active,confirmed
+COND000864,PAT00483,ENC003371,E78.5,"Hyperlipidemia, unspecified",05/14/2021,,active,confirmed
+COND000865,PAT00483,ENC003371,E03.9,"Hypothyroidism, unspecified",20220511,03/30/2024,resolved,confirmed
+COND000866,PAT00484,ENC003373,E66.9,"Obesity, unspecified",20221119,,active,confirmed
+COND000867,PAT00485,ENC003380,E78.5,"Hyperlipidemia, unspecified",2021-11-18,2022-02-18,resolved,confirmed
+COND000868,PAT00486,ENC003391,I10,Essential hypertension,20200624,,active,confirmed
+COND000869,PAT00486,ENC003391,E66.9,"Obesity, unspecified",06/08/2024,,active,confirmed
+COND000870,PAT00486,ENC003391,M54.5,Low back pain,2020-04-14,,active,confirmed
+COND000871,PAT00486,ENC003391,K21.0,Gastro-esophageal reflux disease,01/16/2024,,active,confirmed
+COND000872,PAT00487,ENC003401,F32.9,"Major depressive disorder, single episode",2022-07-10,,active,confirmed
+COND000873,PAT00488,ENC003409,F32.9,"Major depressive disorder, single episode",07/14/2020,2022-06-14,resolved,confirmed
+COND000874,PAT00488,ENC003409,F41.1,Generalized anxiety disorder,2023-04-24,,active,confirmed
+COND000875,PAT00489,ENC003415,E78.5,"Hyperlipidemia, unspecified",2023-05-04,,active,confirmed
+COND000876,PAT00490,ENC003421,I10,Essential hypertension,10/29/2021,,active,confirmed
+COND000877,PAT00490,ENC003421,E11.9,Type 2 diabetes mellitus,20230416,,active,confirmed
+COND000878,PAT00490,ENC003421,E78.5,"Hyperlipidemia, unspecified",09/29/2022,,active,confirmed
+COND000879,PAT00490,ENC003421,F41.1,Generalized anxiety disorder,2019-12-03,,active,confirmed
+COND000880,PAT00491,ENC003426,E03.9,"Hypothyroidism, unspecified",04/18/2024,,active,confirmed
+COND000881,PAT00492,ENC003442,F41.1,Generalized anxiety disorder,20211221,,active,confirmed
+COND000882,PAT00493,ENC003445,I10,Essential hypertension,2023-08-13,,active,confirmed
+COND000883,PAT00493,ENC003445,E11.9,Type 2 diabetes mellitus,20231021,2024-06-02,resolved,confirmed
+COND000884,PAT00493,ENC003445,F32.9,"Major depressive disorder, single episode",07/03/2020,04/26/2021,resolved,confirmed
+COND000885,PAT00493,ENC003445,I48.91,Unspecified atrial fibrillation,12/12/2019,,active,confirmed
+COND000886,PAT00494,ENC003454,K21.0,Gastro-esophageal reflux disease,03/21/2022,12/22/2022,resolved,confirmed
+COND000887,PAT00495,ENC003457,N18.3,"Chronic kidney disease, stage 3",03/21/2019,20230826,resolved,confirmed
+COND000888,PAT00496,ENC003462,E11.9,Type 2 diabetes mellitus,03/04/2022,,active,confirmed
+COND000889,PAT00496,ENC003462,E78.5,"Hyperlipidemia, unspecified",2019-01-02,,active,confirmed
+COND000890,PAT00496,ENC003462,J45.909,"Unspecified asthma, uncomplicated",20240511,,active,confirmed
+COND000891,PAT00496,ENC003462,F41.1,Generalized anxiety disorder,2024-06-08,,active,confirmed
+COND000892,PAT00496,ENC003462,E03.9,"Hypothyroidism, unspecified",10/16/2019,,active,confirmed
+COND000893,PAT00496,ENC003462,K21.0,Gastro-esophageal reflux disease,05/13/2023,2024-09-13,resolved,confirmed
+COND000894,PAT00497,ENC003475,I10,Essential hypertension,2021-02-04,,active,confirmed
+COND000895,PAT00497,ENC003475,M54.5,Low back pain,2019-09-21,,active,confirmed
+COND000896,PAT00498,ENC003477,E03.9,"Hypothyroidism, unspecified",2022-10-21,,active,confirmed
+COND000897,PAT00499,ENC003480,I10,Essential hypertension,09/14/2021,,active,confirmed
+COND000898,PAT00499,ENC003480,E78.5,"Hyperlipidemia, unspecified",04/09/2024,,active,confirmed
+COND000899,PAT00499,ENC003480,I25.10,"Atherosclerotic heart disease, native coronary",2020-01-25,,active,confirmed
+COND000900,PAT00500,ENC003481,E11.9,Type 2 diabetes mellitus,2019-06-04,,active,confirmed
+COND000901,PAT00500,ENC003481,M54.5,Low back pain,2022-05-13,2023-02-11,resolved,confirmed
+COND000902,PAT00502,ENC003498,E11.9,Type 2 diabetes mellitus,2021-11-05,,active,confirmed
+COND000903,PAT00502,ENC003498,F32.9,"Major depressive disorder, single episode",20211211,,active,confirmed
+COND000904,PAT00502,ENC003498,F41.1,Generalized anxiety disorder,2023-03-29,,active,confirmed
+COND000905,PAT00502,ENC003498,N18.3,"Chronic kidney disease, stage 3",2022-07-10,,active,confirmed
+COND000906,PAT00502,ENC003498,M54.5,Low back pain,06/25/2023,,active,confirmed
+COND000907,PAT00503,ENC003508,I10,Essential hypertension,2022-11-13,,active,confirmed
+COND000908,PAT00503,ENC003508,E78.5,"Hyperlipidemia, unspecified",2023-07-17,,active,confirmed
+COND000909,PAT00503,ENC003508,E66.9,"Obesity, unspecified",06/26/2020,,active,confirmed
+COND000910,PAT00503,ENC003508,M54.5,Low back pain,20211004,,active,confirmed
+COND000911,PAT00504,ENC003514,J44.1,COPD with acute exacerbation,20210322,,active,confirmed
+COND000912,PAT00506,ENC003531,E11.9,Type 2 diabetes mellitus,20230416,,active,confirmed
+COND000913,PAT00506,ENC003531,E78.5,"Hyperlipidemia, unspecified",2023-11-06,,active,confirmed
+COND000914,PAT00506,ENC003531,F32.9,"Major depressive disorder, single episode",2023-02-09,,active,confirmed
+COND000915,PAT00506,ENC003531,K21.0,Gastro-esophageal reflux disease,2021-04-07,,active,confirmed
+COND000916,PAT00507,ENC003543,F41.1,Generalized anxiety disorder,02/22/2024,,active,confirmed
+COND000917,PAT00508,ENC003546,E78.5,"Hyperlipidemia, unspecified",20210825,,active,confirmed
+COND000918,PAT00509,ENC003557,E78.5,"Hyperlipidemia, unspecified",2023-02-16,,active,confirmed
+COND000919,PAT00509,ENC003557,E66.9,"Obesity, unspecified",07/26/2020,,active,confirmed
+COND000920,PAT00510,ENC003568,I10,Essential hypertension,2022-12-18,,active,confirmed
+COND000921,PAT00510,ENC003568,E66.9,"Obesity, unspecified",2019-01-22,,active,confirmed
+COND000922,PAT00510,ENC003568,M54.5,Low back pain,2023-10-09,,active,confirmed
+COND000923,PAT00511,ENC003574,E03.9,"Hypothyroidism, unspecified",2020-06-22,2024-12-29,resolved,confirmed
+COND000924,PAT00512,ENC003578,E78.5,"Hyperlipidemia, unspecified",20240421,,active,confirmed
+COND000925,PAT00512,ENC003578,N18.3,"Chronic kidney disease, stage 3",01/30/2021,,active,confirmed
+COND000926,PAT00512,ENC003578,E03.9,"Hypothyroidism, unspecified",07/22/2023,,active,confirmed
+COND000927,PAT00513,ENC003581,I10,Essential hypertension,11/02/2023,,active,confirmed
+COND000928,PAT00513,ENC003581,E11.9,Type 2 diabetes mellitus,2022-04-20,,active,confirmed
+COND000929,PAT00513,ENC003581,M54.5,Low back pain,07/22/2020,,active,confirmed
+COND000930,PAT00514,ENC003586,J45.909,"Unspecified asthma, uncomplicated",02/13/2022,,active,confirmed
+COND000931,PAT00514,ENC003586,E03.9,"Hypothyroidism, unspecified",2021-12-14,,active,confirmed
+COND000932,PAT00515,ENC003589,I10,Essential hypertension,08/08/2019,,active,confirmed
+COND000933,PAT00515,ENC003589,E66.9,"Obesity, unspecified",08/03/2023,,active,confirmed
+COND000934,PAT00516,ENC003596,I10,Essential hypertension,2023-01-01,,active,confirmed
+COND000935,PAT00516,ENC003596,E03.9,"Hypothyroidism, unspecified",2020-05-09,,active,confirmed
+COND000936,PAT00517,ENC003599,I10,Essential hypertension,2022-04-23,,active,confirmed
+COND000937,PAT00517,ENC003599,E78.5,"Hyperlipidemia, unspecified",2020-08-26,,active,confirmed
+COND000938,PAT00517,ENC003599,E03.9,"Hypothyroidism, unspecified",2023-04-21,,active,confirmed
+COND000939,PAT00517,ENC003599,M54.5,Low back pain,04/17/2021,,active,confirmed
+COND000940,PAT00518,ENC003607,M54.5,Low back pain,10/21/2023,,active,confirmed
+COND000941,PAT00519,ENC003611,E66.9,"Obesity, unspecified",05/10/2022,,active,confirmed
+COND000942,PAT00519,ENC003611,I25.10,"Atherosclerotic heart disease, native coronary",08/15/2023,,active,confirmed
+COND000943,PAT00520,ENC003629,I10,Essential hypertension,08/21/2020,,active,confirmed
+COND000944,PAT00520,ENC003629,J44.1,COPD with acute exacerbation,2021-03-13,,active,confirmed
+COND000945,PAT00522,ENC003643,I10,Essential hypertension,2019-06-14,,active,confirmed
+COND000946,PAT00522,ENC003643,E11.9,Type 2 diabetes mellitus,20190213,09/28/2021,resolved,confirmed
+COND000947,PAT00522,ENC003643,F32.9,"Major depressive disorder, single episode",12/27/2022,,active,confirmed
+COND000948,PAT00524,ENC003660,E66.9,"Obesity, unspecified",2023-07-04,,active,confirmed
+COND000949,PAT00524,ENC003660,I25.10,"Atherosclerotic heart disease, native coronary",2019-04-13,,active,confirmed
+COND000950,PAT00525,ENC003661,K21.0,Gastro-esophageal reflux disease,2021-04-25,,active,confirmed
+COND000951,PAT00526,ENC003664,I10,Essential hypertension,2022-04-06,,active,confirmed
+COND000952,PAT00526,ENC003664,E11.9,Type 2 diabetes mellitus,04/05/2019,08/22/2024,resolved,confirmed
+COND000953,PAT00526,ENC003664,E78.5,"Hyperlipidemia, unspecified",20210728,09/24/2023,resolved,confirmed
+COND000954,PAT00527,ENC003667,I25.10,"Atherosclerotic heart disease, native coronary",06/02/2021,,active,confirmed
+COND000955,PAT00527,ENC003667,M54.5,Low back pain,11/02/2020,,active,confirmed
+COND000956,PAT00528,ENC003680,I25.10,"Atherosclerotic heart disease, native coronary",04/25/2023,,active,confirmed
+COND000957,PAT00529,ENC003688,I10,Essential hypertension,20190426,2023-02-02,resolved,confirmed
+COND000958,PAT00529,ENC003688,E78.5,"Hyperlipidemia, unspecified",01/09/2023,,active,confirmed
+COND000959,PAT00529,ENC003688,I25.10,"Atherosclerotic heart disease, native coronary",2023-09-06,,active,confirmed
+COND000960,PAT00529,ENC003688,E03.9,"Hypothyroidism, unspecified",20220917,,active,confirmed
+COND000961,PAT00530,ENC003704,I10,Essential hypertension,2019-06-15,,active,confirmed
+COND000962,PAT00530,ENC003704,E11.9,Type 2 diabetes mellitus,03/25/2019,,active,confirmed
+COND000963,PAT00530,ENC003704,I25.10,"Atherosclerotic heart disease, native coronary",03/02/2023,,active,confirmed
+COND000964,PAT00531,ENC003710,E11.9,Type 2 diabetes mellitus,20230409,,active,confirmed
+COND000965,PAT00531,ENC003710,E66.9,"Obesity, unspecified",02/09/2021,,active,confirmed
+COND000966,PAT00531,ENC003710,F41.1,Generalized anxiety disorder,20221130,,active,confirmed
+COND000967,PAT00532,ENC003721,I10,Essential hypertension,06/28/2020,,active,confirmed
+COND000968,PAT00532,ENC003721,F32.9,"Major depressive disorder, single episode",02/25/2023,,active,confirmed
+COND000969,PAT00533,ENC003725,N18.3,"Chronic kidney disease, stage 3",20240221,,active,confirmed
+COND000970,PAT00533,ENC003725,M54.5,Low back pain,2020-02-02,20200928,resolved,confirmed
+COND000971,PAT00534,ENC003728,I10,Essential hypertension,2022-02-13,,active,confirmed
+COND000972,PAT00534,ENC003728,E78.5,"Hyperlipidemia, unspecified",2022-11-23,,active,confirmed
+COND000973,PAT00534,ENC003728,E66.9,"Obesity, unspecified",04/04/2020,,active,confirmed
+COND000974,PAT00534,ENC003728,F32.9,"Major depressive disorder, single episode",02/07/2019,,active,confirmed
+COND000975,PAT00534,ENC003728,F41.1,Generalized anxiety disorder,20220924,,active,confirmed
+COND000976,PAT00534,ENC003728,E03.9,"Hypothyroidism, unspecified",2019-09-22,,active,confirmed
+COND000977,PAT00534,ENC003728,K21.0,Gastro-esophageal reflux disease,2020-12-17,,active,confirmed
+COND000978,PAT00535,ENC003734,I10,Essential hypertension,2022-01-31,,active,confirmed
+COND000979,PAT00535,ENC003734,I48.91,Unspecified atrial fibrillation,05/23/2020,,active,confirmed
+COND000980,PAT00536,ENC003742,E78.5,"Hyperlipidemia, unspecified",2020-01-07,,active,confirmed
+COND000981,PAT00536,ENC003742,F41.1,Generalized anxiety disorder,20230301,,active,confirmed
+COND000982,PAT00536,ENC003742,M54.5,Low back pain,2022-04-25,,active,confirmed
+COND000983,PAT00538,ENC003755,E66.9,"Obesity, unspecified",2019-12-25,2023-08-23,resolved,confirmed
+COND000984,PAT00539,ENC003759,I10,Essential hypertension,2020-06-27,,active,confirmed
+COND000985,PAT00540,ENC003776,E11.9,Type 2 diabetes mellitus,01/04/2019,,active,confirmed
+COND000986,PAT00540,ENC003776,M54.5,Low back pain,2020-04-11,,active,confirmed
+COND000987,PAT00541,ENC003782,I10,Essential hypertension,2021-09-28,2024-06-26,resolved,confirmed
+COND000988,PAT00541,ENC003782,E11.9,Type 2 diabetes mellitus,2023-02-05,,active,confirmed
+COND000989,PAT00541,ENC003782,E78.5,"Hyperlipidemia, unspecified",2019-11-28,12/26/2022,resolved,confirmed
+COND000990,PAT00541,ENC003782,J45.909,"Unspecified asthma, uncomplicated",05/27/2023,,active,confirmed
+COND000991,PAT00541,ENC003782,M54.5,Low back pain,2020-11-05,,active,confirmed
+COND000992,PAT00541,ENC003782,K21.0,Gastro-esophageal reflux disease,05/21/2019,,active,confirmed
+COND000993,PAT00542,ENC003788,I10,Essential hypertension,2019-04-20,,active,confirmed
+COND000994,PAT00542,ENC003788,J44.1,COPD with acute exacerbation,10/16/2019,,active,confirmed
+COND000995,PAT00543,ENC003802,I10,Essential hypertension,20220418,20240615,resolved,confirmed
+COND000996,PAT00544,ENC003806,E11.9,Type 2 diabetes mellitus,2021-12-08,,active,confirmed
+COND000997,PAT00544,ENC003806,E78.5,"Hyperlipidemia, unspecified",2019-09-08,,active,confirmed
+COND000998,PAT00545,ENC003813,I10,Essential hypertension,02/02/2021,,active,confirmed
+COND000999,PAT00545,ENC003813,J45.909,"Unspecified asthma, uncomplicated",12/11/2021,,active,confirmed
+COND001000,PAT00545,ENC003813,F32.9,"Major depressive disorder, single episode",20190716,,active,confirmed
+COND001001,PAT00546,ENC003817,E66.9,"Obesity, unspecified",2023-03-07,,active,confirmed
+COND001002,PAT00547,ENC003819,E78.5,"Hyperlipidemia, unspecified",20210823,,active,confirmed
+COND001003,PAT00547,ENC003819,J45.909,"Unspecified asthma, uncomplicated",2024-02-29,,active,confirmed
+COND001004,PAT00548,ENC003825,I10,Essential hypertension,2021-05-08,,active,confirmed
+COND001005,PAT00548,ENC003825,F32.9,"Major depressive disorder, single episode",08/11/2020,,active,confirmed
+COND001006,PAT00548,ENC003825,F41.1,Generalized anxiety disorder,20190407,,active,confirmed
+COND001007,PAT00548,ENC003825,K21.0,Gastro-esophageal reflux disease,2022-11-23,,active,confirmed
+COND001008,PAT00549,ENC003832,E78.5,"Hyperlipidemia, unspecified",08/30/2022,,active,confirmed
+COND001009,PAT00549,ENC003832,M54.5,Low back pain,01/03/2023,,active,confirmed
+COND001010,PAT00550,ENC003835,E66.9,"Obesity, unspecified",2021-12-19,,active,confirmed
+COND001011,PAT00551,ENC003836,E78.5,"Hyperlipidemia, unspecified",20200408,05/12/2024,resolved,confirmed
+COND001012,PAT00555,ENC003876,E78.5,"Hyperlipidemia, unspecified",20190720,,active,confirmed
+COND001013,PAT00555,ENC003876,I48.91,Unspecified atrial fibrillation,20191203,20200301,resolved,confirmed
+COND001014,PAT00556,ENC003879,E11.9,Type 2 diabetes mellitus,20230211,2024-09-21,resolved,confirmed
+COND001015,PAT00556,ENC003879,E78.5,"Hyperlipidemia, unspecified",20231012,,active,confirmed
+COND001016,PAT00556,ENC003879,M54.5,Low back pain,20240531,,active,confirmed
+COND001017,PAT00557,ENC003885,I10,Essential hypertension,20200829,,active,confirmed
+COND001018,PAT00557,ENC003885,E78.5,"Hyperlipidemia, unspecified",07/12/2023,09/15/2024,resolved,confirmed
+COND001019,PAT00557,ENC003885,J45.909,"Unspecified asthma, uncomplicated",20200403,,active,confirmed
+COND001020,PAT00557,ENC003885,K21.0,Gastro-esophageal reflux disease,2023-07-24,,active,confirmed
+COND001021,PAT00558,ENC003886,I10,Essential hypertension,2024-01-17,,active,confirmed
+COND001022,PAT00558,ENC003886,N18.3,"Chronic kidney disease, stage 3",2022-12-05,,active,confirmed
+COND001023,PAT00559,ENC003894,I10,Essential hypertension,07/30/2021,,active,confirmed
+COND001024,PAT00559,ENC003894,E78.5,"Hyperlipidemia, unspecified",2020-11-12,,active,confirmed
+COND001025,PAT00559,ENC003894,J45.909,"Unspecified asthma, uncomplicated",06/07/2020,,active,confirmed
+COND001026,PAT00560,ENC003903,I10,Essential hypertension,2021-11-02,,active,confirmed
+COND001027,PAT00560,ENC003903,E78.5,"Hyperlipidemia, unspecified",2023-11-08,,active,confirmed
+COND001028,PAT00560,ENC003903,J45.909,"Unspecified asthma, uncomplicated",2020-04-01,,active,confirmed
+COND001029,PAT00560,ENC003903,F32.9,"Major depressive disorder, single episode",20220929,,active,confirmed
+COND001030,PAT00560,ENC003903,J44.1,COPD with acute exacerbation,09/05/2019,,active,confirmed
+COND001031,PAT00561,ENC003905,E11.9,Type 2 diabetes mellitus,01/08/2019,2020-08-17,resolved,confirmed
+COND001032,PAT00561,ENC003905,M54.5,Low back pain,03/18/2019,,active,confirmed
+COND001033,PAT00562,ENC003910,E11.9,Type 2 diabetes mellitus,2024-03-09,,active,confirmed
+COND001034,PAT00562,ENC003910,E78.5,"Hyperlipidemia, unspecified",20210204,,active,confirmed
+COND001035,PAT00562,ENC003910,M54.5,Low back pain,06/05/2022,,active,confirmed
+COND001036,PAT00563,ENC003911,E66.9,"Obesity, unspecified",11/12/2019,,active,confirmed
+COND001037,PAT00563,ENC003911,F32.9,"Major depressive disorder, single episode",07/27/2019,,active,confirmed
+COND001038,PAT00563,ENC003911,N18.3,"Chronic kidney disease, stage 3",20200928,,active,confirmed
+COND001039,PAT00563,ENC003911,M54.5,Low back pain,2020-05-27,,active,confirmed
+COND001040,PAT00564,ENC003917,M54.5,Low back pain,2019-06-17,,active,confirmed
+COND001041,PAT00565,ENC003924,I10,Essential hypertension,2020-08-24,2021-03-25,resolved,confirmed
+COND001042,PAT00565,ENC003924,E11.9,Type 2 diabetes mellitus,2023-01-10,,active,confirmed
+COND001043,PAT00565,ENC003924,E78.5,"Hyperlipidemia, unspecified",03/07/2023,2023-08-23,resolved,confirmed
+COND001044,PAT00566,ENC003937,E78.5,"Hyperlipidemia, unspecified",2023-01-04,,active,confirmed
+COND001045,PAT00568,ENC003949,I10,Essential hypertension,20200820,,active,confirmed
+COND001046,PAT00568,ENC003949,E66.9,"Obesity, unspecified",20200810,,active,confirmed
+COND001047,PAT00568,ENC003949,I25.10,"Atherosclerotic heart disease, native coronary",2023-10-10,,active,confirmed
+COND001048,PAT00568,ENC003949,K21.0,Gastro-esophageal reflux disease,11/10/2023,,active,confirmed
+COND001049,PAT00569,ENC003956,I10,Essential hypertension,2021-10-14,,active,confirmed
+COND001050,PAT00569,ENC003956,E78.5,"Hyperlipidemia, unspecified",2024-05-12,,active,confirmed
+COND001051,PAT00569,ENC003956,N18.3,"Chronic kidney disease, stage 3",10/18/2020,,active,confirmed
+COND001052,PAT00570,ENC003968,I10,Essential hypertension,2023-11-10,,active,confirmed
+COND001053,PAT00571,ENC003973,E66.9,"Obesity, unspecified",20240211,,active,confirmed
+COND001054,PAT00571,ENC003973,F32.9,"Major depressive disorder, single episode",07/13/2022,,active,confirmed
+COND001055,PAT00571,ENC003973,I48.91,Unspecified atrial fibrillation,2023-11-30,2024-01-13,resolved,confirmed
+COND001056,PAT00571,ENC003973,E03.9,"Hypothyroidism, unspecified",07/07/2022,,active,confirmed
+COND001057,PAT00571,ENC003973,M54.5,Low back pain,2021-01-06,,active,confirmed
+COND001058,PAT00572,ENC003978,I10,Essential hypertension,2021-05-16,,active,confirmed
+COND001059,PAT00572,ENC003978,E66.9,"Obesity, unspecified",2021-02-08,,active,confirmed
+COND001060,PAT00572,ENC003978,I48.91,Unspecified atrial fibrillation,2021-01-04,,active,confirmed
+COND001061,PAT00572,ENC003978,M54.5,Low back pain,2022-07-07,,active,confirmed
+COND001062,PAT00573,ENC003988,E66.9,"Obesity, unspecified",2024-05-28,,active,confirmed
+COND001063,PAT00575,ENC004002,I10,Essential hypertension,2019-07-01,,active,confirmed
+COND001064,PAT00575,ENC004002,E78.5,"Hyperlipidemia, unspecified",2021-12-26,01/28/2023,resolved,confirmed
+COND001065,PAT00575,ENC004002,J45.909,"Unspecified asthma, uncomplicated",2023-09-27,,active,confirmed
+COND001066,PAT00576,ENC004012,I10,Essential hypertension,2022-04-28,,active,confirmed
+COND001067,PAT00576,ENC004012,J45.909,"Unspecified asthma, uncomplicated",08/05/2023,,active,confirmed
+COND001068,PAT00576,ENC004012,E03.9,"Hypothyroidism, unspecified",2020-01-09,,active,confirmed
+COND001069,PAT00576,ENC004012,J44.1,COPD with acute exacerbation,2024-02-13,,active,confirmed
+COND001070,PAT00577,ENC004026,E11.9,Type 2 diabetes mellitus,08/15/2019,,active,confirmed
+COND001071,PAT00577,ENC004026,K21.0,Gastro-esophageal reflux disease,2019-11-23,,active,confirmed
+COND001072,PAT00578,ENC004033,I10,Essential hypertension,2020-04-09,,active,confirmed
+COND001073,PAT00578,ENC004033,F32.9,"Major depressive disorder, single episode",10/23/2021,2022-11-22,resolved,confirmed
+COND001074,PAT00579,ENC004042,F32.9,"Major depressive disorder, single episode",20210927,,active,confirmed
+COND001075,PAT00579,ENC004042,F41.1,Generalized anxiety disorder,2023-05-09,,active,confirmed
+COND001076,PAT00580,ENC004050,E66.9,"Obesity, unspecified",2023-08-30,,active,confirmed
+COND001077,PAT00580,ENC004050,J45.909,"Unspecified asthma, uncomplicated",20200528,,active,confirmed
+COND001078,PAT00580,ENC004050,F32.9,"Major depressive disorder, single episode",2019-09-29,,active,confirmed
+COND001079,PAT00580,ENC004050,F41.1,Generalized anxiety disorder,20240523,,active,confirmed
+COND001080,PAT00580,ENC004050,K21.0,Gastro-esophageal reflux disease,02/07/2023,,active,confirmed
+COND001081,PAT00581,ENC004055,I10,Essential hypertension,2021-09-18,,active,confirmed
+COND001082,PAT00581,ENC004055,E78.5,"Hyperlipidemia, unspecified",2024-01-18,,active,confirmed
+COND001083,PAT00581,ENC004055,F32.9,"Major depressive disorder, single episode",20230227,,active,confirmed
+COND001084,PAT00582,ENC004066,M54.5,Low back pain,2023-12-07,,active,confirmed
+COND001085,PAT00583,ENC004069,F41.1,Generalized anxiety disorder,2024-03-03,,active,confirmed
+COND001086,PAT00585,ENC004092,E78.5,"Hyperlipidemia, unspecified",2019-05-25,,active,confirmed
+COND001087,PAT00586,ENC004104,E66.9,"Obesity, unspecified",2022-09-07,,active,confirmed
+COND001088,PAT00587,ENC004114,E11.9,Type 2 diabetes mellitus,06/13/2019,,active,confirmed
+COND001089,PAT00587,ENC004114,E78.5,"Hyperlipidemia, unspecified",2023-08-04,,active,confirmed
+COND001090,PAT00588,ENC004117,M54.5,Low back pain,2020-11-24,,active,confirmed
+COND001091,PAT00589,ENC004120,E78.5,"Hyperlipidemia, unspecified",09/05/2023,,active,confirmed
+COND001092,PAT00591,ENC004124,I10,Essential hypertension,04/21/2024,2024-09-01,resolved,confirmed
+COND001093,PAT00591,ENC004124,I48.91,Unspecified atrial fibrillation,2021-11-28,,active,confirmed
+COND001094,PAT00592,ENC004128,I10,Essential hypertension,11/29/2023,,active,confirmed
+COND001095,PAT00592,ENC004128,M54.5,Low back pain,20231217,,active,confirmed
+COND001096,PAT00593,ENC004135,E78.5,"Hyperlipidemia, unspecified",07/05/2021,,active,confirmed
+COND001097,PAT00593,ENC004135,F41.1,Generalized anxiety disorder,2023-12-10,,active,confirmed
+COND001098,PAT00594,ENC004145,E11.9,Type 2 diabetes mellitus,20200217,,active,confirmed
+COND001099,PAT00594,ENC004145,E66.9,"Obesity, unspecified",11/22/2021,,active,confirmed
+COND001100,PAT00594,ENC004145,F32.9,"Major depressive disorder, single episode",20231030,,active,confirmed
+COND001101,PAT00594,ENC004145,N18.3,"Chronic kidney disease, stage 3",11/19/2021,,active,confirmed
+COND001102,PAT00594,ENC004145,E03.9,"Hypothyroidism, unspecified",2022-01-17,,active,confirmed
+COND001103,PAT00595,ENC004150,E78.5,"Hyperlipidemia, unspecified",11/13/2021,,active,confirmed
+COND001104,PAT00595,ENC004150,K21.0,Gastro-esophageal reflux disease,20200129,07/17/2024,resolved,confirmed
+COND001105,PAT00596,ENC004155,I10,Essential hypertension,01/13/2020,,active,confirmed
+COND001106,PAT00596,ENC004155,J44.1,COPD with acute exacerbation,20190806,,active,confirmed
+COND001107,PAT00597,ENC004160,I10,Essential hypertension,20200708,,active,confirmed
+COND001108,PAT00597,ENC004160,E11.9,Type 2 diabetes mellitus,20211129,,active,confirmed
+COND001109,PAT00597,ENC004160,E03.9,"Hypothyroidism, unspecified",20190106,,active,confirmed
+COND001110,PAT00598,ENC004165,E78.5,"Hyperlipidemia, unspecified",05/18/2023,,active,confirmed
+COND001111,PAT00598,ENC004165,I25.10,"Atherosclerotic heart disease, native coronary",2022-03-03,,active,confirmed
+COND001112,PAT00599,ENC004175,I25.10,"Atherosclerotic heart disease, native coronary",2021-07-24,,active,confirmed
+COND001113,PAT00599,ENC004175,M54.5,Low back pain,11/03/2021,,active,confirmed
+COND001114,PAT00599,ENC004175,K21.0,Gastro-esophageal reflux disease,2021-03-31,,active,confirmed
+COND001115,PAT00600,ENC004183,I10,Essential hypertension,20190909,,active,confirmed
+COND001116,PAT00600,ENC004183,E11.9,Type 2 diabetes mellitus,2024-04-15,,active,confirmed
+COND001117,PAT00600,ENC004183,E78.5,"Hyperlipidemia, unspecified",09/03/2020,2024-10-16,resolved,confirmed
+COND001118,PAT00600,ENC004183,J45.909,"Unspecified asthma, uncomplicated",20240202,,active,confirmed
+COND001119,PAT00600,ENC004183,I48.91,Unspecified atrial fibrillation,2020-07-05,,active,confirmed
+COND001120,PAT00600,ENC004183,N18.3,"Chronic kidney disease, stage 3",20221119,,active,confirmed
+COND001121,PAT00601,ENC004192,E78.5,"Hyperlipidemia, unspecified",2022-02-23,,active,confirmed
+COND001122,PAT00601,ENC004192,E66.9,"Obesity, unspecified",2019-05-22,,active,confirmed
+COND001123,PAT00601,ENC004192,K21.0,Gastro-esophageal reflux disease,2024-01-08,,active,confirmed
+COND001124,PAT00602,ENC004198,E78.5,"Hyperlipidemia, unspecified",04/20/2022,,active,confirmed
+COND001125,PAT00602,ENC004198,K21.0,Gastro-esophageal reflux disease,2023-05-10,,active,confirmed
+COND001126,PAT00603,ENC004199,F32.9,"Major depressive disorder, single episode",2020-11-07,,active,confirmed
+COND001127,PAT00603,ENC004199,F41.1,Generalized anxiety disorder,2023-11-05,,active,confirmed
+COND001128,PAT00604,ENC004204,I10,Essential hypertension,05/19/2024,,active,confirmed
+COND001129,PAT00605,ENC004211,I10,Essential hypertension,2021-08-03,2024-05-23,resolved,confirmed
+COND001130,PAT00605,ENC004211,F32.9,"Major depressive disorder, single episode",2021-04-14,,active,confirmed
+COND001131,PAT00605,ENC004211,E03.9,"Hypothyroidism, unspecified",07/25/2019,,active,confirmed
+COND001132,PAT00606,ENC004222,I10,Essential hypertension,2022-11-15,,active,confirmed
+COND001133,PAT00606,ENC004222,E11.9,Type 2 diabetes mellitus,20190727,11/27/2024,resolved,confirmed
+COND001134,PAT00606,ENC004222,E66.9,"Obesity, unspecified",2023-02-11,,active,confirmed
+COND001135,PAT00606,ENC004222,F41.1,Generalized anxiety disorder,2019-04-07,,active,confirmed
+COND001136,PAT00608,ENC004236,E78.5,"Hyperlipidemia, unspecified",2021-10-04,,active,confirmed
+COND001137,PAT00608,ENC004236,F32.9,"Major depressive disorder, single episode",2024-02-16,2024-07-31,resolved,confirmed
+COND001138,PAT00609,ENC004245,I10,Essential hypertension,2019-10-31,,active,confirmed
+COND001139,PAT00609,ENC004245,E11.9,Type 2 diabetes mellitus,2019-07-07,09/25/2019,resolved,confirmed
+COND001140,PAT00609,ENC004245,E78.5,"Hyperlipidemia, unspecified",04/18/2020,,active,confirmed
+COND001141,PAT00609,ENC004245,F41.1,Generalized anxiety disorder,20190428,,active,confirmed
+COND001142,PAT00610,ENC004251,I10,Essential hypertension,09/28/2022,,active,confirmed
+COND001143,PAT00610,ENC004251,E78.5,"Hyperlipidemia, unspecified",2019-09-19,,active,confirmed
+COND001144,PAT00611,ENC004267,I10,Essential hypertension,20220728,,active,confirmed
+COND001145,PAT00613,ENC004275,F32.9,"Major depressive disorder, single episode",20240221,,active,confirmed
+COND001146,PAT00613,ENC004275,I48.91,Unspecified atrial fibrillation,2019-12-07,,active,confirmed
+COND001147,PAT00614,ENC004289,F41.1,Generalized anxiety disorder,02/03/2019,,active,confirmed
+COND001148,PAT00615,ENC004292,I10,Essential hypertension,2021-01-19,2022-10-10,resolved,confirmed
+COND001149,PAT00615,ENC004292,E78.5,"Hyperlipidemia, unspecified",2024-01-31,,active,confirmed
+COND001150,PAT00615,ENC004292,F41.1,Generalized anxiety disorder,2021-07-28,,active,confirmed
+COND001151,PAT00615,ENC004292,I48.91,Unspecified atrial fibrillation,2019-04-12,,active,confirmed
+COND001152,PAT00616,ENC004306,I10,Essential hypertension,2024-05-24,,active,confirmed
+COND001153,PAT00616,ENC004306,E78.5,"Hyperlipidemia, unspecified",09/15/2019,,active,confirmed
+COND001154,PAT00616,ENC004306,E03.9,"Hypothyroidism, unspecified",2020-01-27,,active,confirmed
+COND001155,PAT00616,ENC004306,K21.0,Gastro-esophageal reflux disease,2020-11-20,,active,confirmed
+COND001156,PAT00617,ENC004316,F32.9,"Major depressive disorder, single episode",2022-11-23,,active,confirmed
+COND001157,PAT00618,ENC004323,I10,Essential hypertension,2022-01-27,2023-07-20,resolved,confirmed
+COND001158,PAT00619,ENC004326,E78.5,"Hyperlipidemia, unspecified",20240426,,active,confirmed
+COND001159,PAT00620,ENC004330,I10,Essential hypertension,02/23/2020,,active,confirmed
+COND001160,PAT00620,ENC004330,F32.9,"Major depressive disorder, single episode",20190829,,active,confirmed
+COND001161,PAT00621,ENC004335,I10,Essential hypertension,20220523,20230114,resolved,confirmed
+COND001162,PAT00621,ENC004335,E78.5,"Hyperlipidemia, unspecified",20200409,,active,confirmed
+COND001163,PAT00621,ENC004335,F32.9,"Major depressive disorder, single episode",2023-09-16,,active,confirmed
+COND001164,PAT00622,ENC004338,I10,Essential hypertension,2020-02-14,,active,confirmed
+COND001165,PAT00623,ENC004341,I10,Essential hypertension,2019-01-07,,active,confirmed
+COND001166,PAT00623,ENC004341,E78.5,"Hyperlipidemia, unspecified",05/17/2024,,active,confirmed
+COND001167,PAT00624,ENC004348,I10,Essential hypertension,2020-11-23,02/17/2022,resolved,confirmed
+COND001168,PAT00624,ENC004348,E11.9,Type 2 diabetes mellitus,20231109,04/15/2024,resolved,confirmed
+COND001169,PAT00625,ENC004351,I10,Essential hypertension,2022-03-28,,active,confirmed
+COND001170,PAT00625,ENC004351,E11.9,Type 2 diabetes mellitus,2022-10-01,20230124,resolved,confirmed
+COND001171,PAT00625,ENC004351,M54.5,Low back pain,06/16/2023,,active,confirmed
+COND001172,PAT00626,ENC004360,J45.909,"Unspecified asthma, uncomplicated",04/21/2019,,active,confirmed
+COND001173,PAT00627,ENC004369,E78.5,"Hyperlipidemia, unspecified",20231107,,active,confirmed
+COND001174,PAT00627,ENC004369,F32.9,"Major depressive disorder, single episode",2022-01-23,,active,confirmed
+COND001175,PAT00627,ENC004369,M54.5,Low back pain,2022-12-04,03/10/2024,resolved,confirmed
+COND001176,PAT00628,ENC004378,I10,Essential hypertension,2019-10-09,,active,confirmed
+COND001177,PAT00630,ENC004388,I10,Essential hypertension,2023-09-05,,active,confirmed
+COND001178,PAT00631,ENC004393,E11.9,Type 2 diabetes mellitus,20211026,,active,confirmed
+COND001179,PAT00631,ENC004393,E78.5,"Hyperlipidemia, unspecified",2023-05-03,02/18/2024,resolved,confirmed
+COND001180,PAT00631,ENC004393,F32.9,"Major depressive disorder, single episode",2022-04-26,,active,confirmed
+COND001181,PAT00632,ENC004406,J45.909,"Unspecified asthma, uncomplicated",20210109,,active,confirmed
+COND001182,PAT00633,ENC004419,I10,Essential hypertension,2024-02-13,,active,confirmed
+COND001183,PAT00633,ENC004419,E03.9,"Hypothyroidism, unspecified",2021-07-28,2022-07-28,resolved,confirmed
+COND001184,PAT00634,ENC004431,E78.5,"Hyperlipidemia, unspecified",20240512,20240806,resolved,confirmed
+COND001185,PAT00635,ENC004438,E78.5,"Hyperlipidemia, unspecified",2020-06-24,,active,confirmed
+COND001186,PAT00636,ENC004450,I10,Essential hypertension,20240321,,active,confirmed
+COND001187,PAT00636,ENC004450,J45.909,"Unspecified asthma, uncomplicated",01/17/2021,,active,confirmed
+COND001188,PAT00636,ENC004450,J44.1,COPD with acute exacerbation,08/25/2020,,active,confirmed
+COND001189,PAT00638,ENC004463,E78.5,"Hyperlipidemia, unspecified",2019-01-08,,active,confirmed
+COND001190,PAT00639,ENC004470,E11.9,Type 2 diabetes mellitus,2023-11-29,,active,confirmed
+COND001191,PAT00639,ENC004470,E03.9,"Hypothyroidism, unspecified",20210427,,active,confirmed
+COND001192,PAT00639,ENC004470,K21.0,Gastro-esophageal reflux disease,2021-03-01,,active,confirmed
+COND001193,PAT00640,ENC004477,I10,Essential hypertension,07/23/2021,,active,confirmed
+COND001194,PAT00640,ENC004477,E78.5,"Hyperlipidemia, unspecified",2020-04-08,,active,confirmed
+COND001195,PAT00641,ENC004492,I10,Essential hypertension,2023-12-03,,active,confirmed
+COND001196,PAT00641,ENC004492,F41.1,Generalized anxiety disorder,2020-04-27,,active,confirmed
+COND001197,PAT00641,ENC004492,M54.5,Low back pain,05/28/2024,,active,confirmed
+COND001198,PAT00641,ENC004492,K21.0,Gastro-esophageal reflux disease,20200701,,active,confirmed
+COND001199,PAT00642,ENC004498,I10,Essential hypertension,05/30/2024,,active,confirmed
+COND001200,PAT00642,ENC004498,E11.9,Type 2 diabetes mellitus,2019-12-22,,active,confirmed
+COND001201,PAT00642,ENC004498,E03.9,"Hypothyroidism, unspecified",10/09/2019,,active,confirmed
+COND001202,PAT00643,ENC004514,E11.9,Type 2 diabetes mellitus,20240308,20241226,resolved,confirmed
+COND001203,PAT00643,ENC004514,J45.909,"Unspecified asthma, uncomplicated",2021-06-07,,active,confirmed
+COND001204,PAT00644,ENC004517,M54.5,Low back pain,2023-11-26,,active,confirmed
+COND001205,PAT00645,ENC004528,E66.9,"Obesity, unspecified",2021-05-09,,active,confirmed
+COND001206,PAT00645,ENC004528,M54.5,Low back pain,20220624,20230215,resolved,confirmed
+COND001207,PAT00646,ENC004537,E78.5,"Hyperlipidemia, unspecified",20200125,,active,confirmed
+COND001208,PAT00647,ENC004546,I10,Essential hypertension,04/29/2021,,active,confirmed
+COND001209,PAT00648,ENC004553,N18.3,"Chronic kidney disease, stage 3",20220528,,active,confirmed
+COND001210,PAT00649,ENC004555,E11.9,Type 2 diabetes mellitus,07/18/2022,,active,confirmed
+COND001211,PAT00649,ENC004555,I48.91,Unspecified atrial fibrillation,2022-08-28,,active,confirmed
+COND001212,PAT00650,ENC004556,E11.9,Type 2 diabetes mellitus,2023-03-17,,active,confirmed
+COND001213,PAT00650,ENC004556,E66.9,"Obesity, unspecified",2023-05-26,,active,confirmed
+COND001214,PAT00651,ENC004568,E78.5,"Hyperlipidemia, unspecified",20190529,,active,confirmed
+COND001215,PAT00651,ENC004568,J44.1,COPD with acute exacerbation,2022-09-02,,active,confirmed
+COND001216,PAT00652,ENC004576,F41.1,Generalized anxiety disorder,2023-08-22,,active,confirmed
+COND001217,PAT00652,ENC004576,E03.9,"Hypothyroidism, unspecified",03/09/2022,,active,confirmed
+COND001218,PAT00652,ENC004576,M54.5,Low back pain,12/25/2020,,active,confirmed
+COND001219,PAT00653,ENC004580,I10,Essential hypertension,2020-11-30,,active,confirmed
+COND001220,PAT00653,ENC004580,F32.9,"Major depressive disorder, single episode",11/15/2021,,active,confirmed
+COND001221,PAT00654,ENC004596,I10,Essential hypertension,20210125,,active,confirmed
+COND001222,PAT00654,ENC004596,J45.909,"Unspecified asthma, uncomplicated",2023-03-28,,active,confirmed
+COND001223,PAT00655,ENC004601,I10,Essential hypertension,10/14/2022,,active,confirmed
+COND001224,PAT00655,ENC004601,F32.9,"Major depressive disorder, single episode",2019-12-15,,active,confirmed
+COND001225,PAT00656,ENC004615,I10,Essential hypertension,12/11/2020,,active,confirmed
+COND001226,PAT00656,ENC004615,E78.5,"Hyperlipidemia, unspecified",20190210,,active,confirmed
+COND001227,PAT00656,ENC004615,M54.5,Low back pain,2024-06-06,,active,confirmed
+COND001228,PAT00657,ENC004618,J45.909,"Unspecified asthma, uncomplicated",09/26/2022,,active,confirmed
+COND001229,PAT00658,ENC004627,N18.3,"Chronic kidney disease, stage 3",08/04/2023,,active,confirmed
+COND001230,PAT00659,ENC004635,E11.9,Type 2 diabetes mellitus,2022-01-31,2024-09-20,resolved,confirmed
+COND001231,PAT00661,ENC004648,F41.1,Generalized anxiety disorder,20190607,,active,confirmed
+COND001232,PAT00662,ENC004666,I10,Essential hypertension,2022-11-16,,active,confirmed
+COND001233,PAT00662,ENC004666,E66.9,"Obesity, unspecified",2020-10-01,,active,confirmed
+COND001234,PAT00663,ENC004670,F32.9,"Major depressive disorder, single episode",03/28/2020,,active,confirmed
+COND001235,PAT00663,ENC004670,M54.5,Low back pain,2023-07-04,,active,confirmed
+COND001236,PAT00664,ENC004676,F41.1,Generalized anxiety disorder,09/27/2019,,active,confirmed
+COND001237,PAT00664,ENC004676,J44.1,COPD with acute exacerbation,20230718,2023-11-01,resolved,confirmed
+COND001238,PAT00665,ENC004682,E66.9,"Obesity, unspecified",2021-02-15,,active,confirmed
+COND001239,PAT00665,ENC004682,K21.0,Gastro-esophageal reflux disease,2020-10-27,,active,confirmed
+COND001240,PAT00668,ENC004713,F32.9,"Major depressive disorder, single episode",03/24/2020,02/19/2022,resolved,confirmed
+COND001241,PAT00668,ENC004713,E03.9,"Hypothyroidism, unspecified",20190314,,active,confirmed
+COND001242,PAT00670,ENC004723,I10,Essential hypertension,2020-07-31,2023-01-24,resolved,confirmed
+COND001243,PAT00670,ENC004723,E11.9,Type 2 diabetes mellitus,20210609,,active,confirmed
+COND001244,PAT00671,ENC004738,E66.9,"Obesity, unspecified",06/07/2019,,active,confirmed
+COND001245,PAT00673,ENC004752,F32.9,"Major depressive disorder, single episode",10/30/2022,,active,confirmed
+COND001246,PAT00674,ENC004753,I48.91,Unspecified atrial fibrillation,2022-04-23,,active,confirmed
+COND001247,PAT00674,ENC004753,N18.3,"Chronic kidney disease, stage 3",2019-09-16,,active,confirmed
+COND001248,PAT00675,ENC004757,E78.5,"Hyperlipidemia, unspecified",20200429,,active,confirmed
+COND001249,PAT00676,ENC004761,I10,Essential hypertension,20211109,,active,confirmed
+COND001250,PAT00676,ENC004761,E11.9,Type 2 diabetes mellitus,07/06/2019,,active,confirmed
+COND001251,PAT00676,ENC004761,E66.9,"Obesity, unspecified",12/10/2023,,active,confirmed
+COND001252,PAT00676,ENC004761,K21.0,Gastro-esophageal reflux disease,09/11/2019,,active,confirmed
+COND001253,PAT00678,ENC004778,E11.9,Type 2 diabetes mellitus,08/29/2019,20220820,resolved,confirmed
+COND001254,PAT00678,ENC004778,J45.909,"Unspecified asthma, uncomplicated",2021-09-14,,active,confirmed
+COND001255,PAT00678,ENC004778,F41.1,Generalized anxiety disorder,2022-08-29,,active,confirmed
+COND001256,PAT00679,ENC004788,I10,Essential hypertension,20190206,,active,confirmed
+COND001257,PAT00680,ENC004802,E78.5,"Hyperlipidemia, unspecified",04/14/2024,,active,confirmed
+COND001258,PAT00680,ENC004802,E66.9,"Obesity, unspecified",20240627,,active,confirmed
+COND001259,PAT00680,ENC004802,I48.91,Unspecified atrial fibrillation,04/15/2021,,active,confirmed
+COND001260,PAT00681,ENC004805,I10,Essential hypertension,20220323,,active,confirmed
+COND001261,PAT00681,ENC004805,E78.5,"Hyperlipidemia, unspecified",20200713,09/05/2024,resolved,confirmed
+COND001262,PAT00682,ENC004808,I10,Essential hypertension,2022-04-08,,active,confirmed
+COND001263,PAT00683,ENC004817,E78.5,"Hyperlipidemia, unspecified",20190421,,active,confirmed
+COND001264,PAT00684,ENC004826,I10,Essential hypertension,2020-12-06,,active,confirmed
+COND001265,PAT00684,ENC004826,E78.5,"Hyperlipidemia, unspecified",20210828,,active,confirmed
+COND001266,PAT00684,ENC004826,F32.9,"Major depressive disorder, single episode",12/12/2022,,active,confirmed
+COND001267,PAT00685,ENC004832,I10,Essential hypertension,2021-09-16,20220611,resolved,confirmed
+COND001268,PAT00685,ENC004832,E78.5,"Hyperlipidemia, unspecified",2020-03-14,,active,confirmed
+COND001269,PAT00685,ENC004832,F32.9,"Major depressive disorder, single episode",2024-03-02,,active,confirmed
+COND001270,PAT00685,ENC004832,J44.1,COPD with acute exacerbation,2022-10-07,,active,confirmed
+COND001271,PAT00685,ENC004832,M54.5,Low back pain,02/14/2023,,active,confirmed
+COND001272,PAT00686,ENC004837,J45.909,"Unspecified asthma, uncomplicated",2019-08-12,,active,confirmed
+COND001273,PAT00687,ENC004843,E03.9,"Hypothyroidism, unspecified",2021-08-17,,active,confirmed
+COND001274,PAT00688,ENC004854,I10,Essential hypertension,2022-12-18,,active,confirmed
+COND001275,PAT00688,ENC004854,E66.9,"Obesity, unspecified",2024-06-18,,active,confirmed
+COND001276,PAT00688,ENC004854,M54.5,Low back pain,2022-11-02,,active,confirmed
+COND001277,PAT00689,ENC004867,E11.9,Type 2 diabetes mellitus,2024-06-28,,active,confirmed
+COND001278,PAT00689,ENC004867,E78.5,"Hyperlipidemia, unspecified",20230413,2023-09-17,resolved,confirmed
+COND001279,PAT00689,ENC004867,E03.9,"Hypothyroidism, unspecified",06/30/2021,,active,confirmed
+COND001280,PAT00690,ENC004868,E66.9,"Obesity, unspecified",2019-03-07,,active,confirmed
+COND001281,PAT00690,ENC004868,J45.909,"Unspecified asthma, uncomplicated",2022-11-28,20240610,resolved,confirmed
+COND001282,PAT00691,ENC004874,E66.9,"Obesity, unspecified",2021-10-27,,active,confirmed
+COND001283,PAT00691,ENC004874,J45.909,"Unspecified asthma, uncomplicated",12/29/2020,,active,confirmed
+COND001284,PAT00691,ENC004874,M54.5,Low back pain,2021-04-29,,active,confirmed
+COND001285,PAT00692,ENC004886,I10,Essential hypertension,04/22/2020,,active,confirmed
+COND001286,PAT00693,ENC004888,E11.9,Type 2 diabetes mellitus,06/24/2020,,active,confirmed
+COND001287,PAT00693,ENC004888,I25.10,"Atherosclerotic heart disease, native coronary",2019-06-01,07/24/2020,resolved,confirmed
+COND001288,PAT00694,ENC004890,I10,Essential hypertension,05/17/2020,,active,confirmed
+COND001289,PAT00694,ENC004890,E66.9,"Obesity, unspecified",2022-10-20,20241105,resolved,confirmed
+COND001290,PAT00694,ENC004890,M54.5,Low back pain,2020-05-11,2023-04-11,resolved,confirmed
+COND001291,PAT00695,ENC004902,I10,Essential hypertension,20211023,,active,confirmed
+COND001292,PAT00695,ENC004902,E78.5,"Hyperlipidemia, unspecified",01/08/2019,,active,confirmed
+COND001293,PAT00696,ENC004914,N18.3,"Chronic kidney disease, stage 3",20230513,,active,confirmed
+COND001294,PAT00697,ENC004926,K21.0,Gastro-esophageal reflux disease,20230331,,active,confirmed
+COND001295,PAT00698,ENC004933,I10,Essential hypertension,2021-11-04,,active,confirmed
+COND001296,PAT00699,ENC004939,M54.5,Low back pain,08/27/2023,,active,confirmed
+COND001297,PAT00700,ENC004951,I10,Essential hypertension,2019-01-16,10/18/2020,resolved,confirmed
+COND001298,PAT00700,ENC004951,E03.9,"Hypothyroidism, unspecified",09/09/2019,,active,confirmed
+COND001299,PAT00701,ENC004964,I10,Essential hypertension,20220204,,active,confirmed
+COND001300,PAT00702,ENC004965,E11.9,Type 2 diabetes mellitus,10/18/2023,,active,confirmed
+COND001301,PAT00702,ENC004965,F32.9,"Major depressive disorder, single episode",2024-02-16,,active,confirmed
+COND001302,PAT00702,ENC004965,E03.9,"Hypothyroidism, unspecified",20230520,,active,confirmed
+COND001303,PAT00702,ENC004965,K21.0,Gastro-esophageal reflux disease,2021-03-06,,active,confirmed
+COND001304,PAT00703,ENC004978,K21.0,Gastro-esophageal reflux disease,2022-12-20,,active,confirmed
+COND001305,PAT00704,ENC004984,I10,Essential hypertension,12/15/2023,,active,confirmed
+COND001306,PAT00704,ENC004984,E78.5,"Hyperlipidemia, unspecified",20190322,,active,confirmed
+COND001307,PAT00704,ENC004984,E66.9,"Obesity, unspecified",20210129,,active,confirmed
+COND001308,PAT00704,ENC004984,J45.909,"Unspecified asthma, uncomplicated",2019-09-06,,active,confirmed
+COND001309,PAT00704,ENC004984,F32.9,"Major depressive disorder, single episode",2023-03-23,,active,confirmed
+COND001310,PAT00704,ENC004984,F41.1,Generalized anxiety disorder,09/17/2023,2023-12-19,resolved,confirmed
+COND001311,PAT00704,ENC004984,K21.0,Gastro-esophageal reflux disease,2019-09-18,,active,confirmed
+COND001312,PAT00705,ENC004996,E66.9,"Obesity, unspecified",03/11/2022,,active,confirmed
+COND001313,PAT00705,ENC004996,M54.5,Low back pain,10/09/2019,20210511,resolved,confirmed
+COND001314,PAT00705,ENC004996,K21.0,Gastro-esophageal reflux disease,10/03/2023,10/20/2024,resolved,confirmed
+COND001315,PAT00706,ENC005003,J45.909,"Unspecified asthma, uncomplicated",06/04/2022,,active,confirmed
+COND001316,PAT00706,ENC005003,E03.9,"Hypothyroidism, unspecified",20200823,,active,confirmed
+COND001317,PAT00708,ENC005016,E11.9,Type 2 diabetes mellitus,2020-07-19,,active,confirmed
+COND001318,PAT00708,ENC005016,E78.5,"Hyperlipidemia, unspecified",20210609,,active,confirmed
+COND001319,PAT00708,ENC005016,E66.9,"Obesity, unspecified",20200821,20200922,resolved,confirmed
+COND001320,PAT00708,ENC005016,I48.91,Unspecified atrial fibrillation,2020-06-21,,active,confirmed
+COND001321,PAT00709,ENC005020,I10,Essential hypertension,10/10/2021,,active,confirmed
+COND001322,PAT00709,ENC005020,E11.9,Type 2 diabetes mellitus,20221113,,active,confirmed
+COND001323,PAT00709,ENC005020,E66.9,"Obesity, unspecified",2022-07-30,,active,confirmed
+COND001324,PAT00710,ENC005024,E11.9,Type 2 diabetes mellitus,20230802,,active,confirmed
+COND001325,PAT00710,ENC005024,J45.909,"Unspecified asthma, uncomplicated",2020-04-12,2023-08-05,resolved,confirmed
+COND001326,PAT00711,ENC005034,F32.9,"Major depressive disorder, single episode",20200110,,active,confirmed
+COND001327,PAT00711,ENC005034,M54.5,Low back pain,2019-01-29,2020-03-12,resolved,confirmed
+COND001328,PAT00712,ENC005035,E78.5,"Hyperlipidemia, unspecified",10/15/2020,,active,confirmed
+COND001329,PAT00712,ENC005035,E66.9,"Obesity, unspecified",2020-12-02,,active,confirmed
+COND001330,PAT00713,ENC005046,E11.9,Type 2 diabetes mellitus,2022-09-21,,active,confirmed
+COND001331,PAT00714,ENC005056,E78.5,"Hyperlipidemia, unspecified",2022-07-28,05/03/2024,resolved,confirmed
+COND001332,PAT00715,ENC005065,E78.5,"Hyperlipidemia, unspecified",20190417,,active,confirmed
+COND001333,PAT00715,ENC005065,F41.1,Generalized anxiety disorder,2023-07-28,,active,confirmed
+COND001334,PAT00715,ENC005065,E03.9,"Hypothyroidism, unspecified",11/29/2023,,active,confirmed
+COND001335,PAT00716,ENC005068,F32.9,"Major depressive disorder, single episode",2021-01-31,,active,confirmed
+COND001336,PAT00717,ENC005075,I10,Essential hypertension,20231230,,active,confirmed
+COND001337,PAT00717,ENC005075,E78.5,"Hyperlipidemia, unspecified",11/17/2021,,active,confirmed
+COND001338,PAT00718,ENC005081,I10,Essential hypertension,2020-07-23,,active,confirmed
+COND001339,PAT00718,ENC005081,E78.5,"Hyperlipidemia, unspecified",2024-05-31,,active,confirmed
+COND001340,PAT00718,ENC005081,M54.5,Low back pain,01/16/2023,,active,confirmed
+COND001341,PAT00719,ENC005090,I10,Essential hypertension,2019-07-29,,active,confirmed
+COND001342,PAT00720,ENC005099,E78.5,"Hyperlipidemia, unspecified",10/24/2022,,active,confirmed
+COND001343,PAT00720,ENC005099,F41.1,Generalized anxiety disorder,2020-12-14,,active,confirmed
+COND001344,PAT00721,ENC005107,I10,Essential hypertension,03/23/2024,,active,confirmed
+COND001345,PAT00721,ENC005107,E78.5,"Hyperlipidemia, unspecified",2022-06-21,,active,confirmed
+COND001346,PAT00722,ENC005115,I25.10,"Atherosclerotic heart disease, native coronary",2020-03-11,,active,confirmed
+COND001347,PAT00723,ENC005119,K21.0,Gastro-esophageal reflux disease,05/01/2021,,active,confirmed
+COND001348,PAT00725,ENC005142,E78.5,"Hyperlipidemia, unspecified",20200315,,active,confirmed
+COND001349,PAT00725,ENC005142,E66.9,"Obesity, unspecified",20201103,,active,confirmed
+COND001350,PAT00725,ENC005142,F32.9,"Major depressive disorder, single episode",10/09/2022,,active,confirmed
+COND001351,PAT00725,ENC005142,K21.0,Gastro-esophageal reflux disease,2023-09-29,,active,confirmed
+COND001352,PAT00726,ENC005147,E78.5,"Hyperlipidemia, unspecified",2021-12-07,,active,confirmed
+COND001353,PAT00726,ENC005147,M54.5,Low back pain,2023-05-17,,active,confirmed
+COND001354,PAT00727,ENC005152,E78.5,"Hyperlipidemia, unspecified",2021-07-24,,active,confirmed
+COND001355,PAT00728,ENC005156,E11.9,Type 2 diabetes mellitus,2023-06-02,,active,confirmed
+COND001356,PAT00729,ENC005169,I10,Essential hypertension,08/14/2019,,active,confirmed
+COND001357,PAT00730,ENC005173,E11.9,Type 2 diabetes mellitus,07/17/2019,,active,confirmed
+COND001358,PAT00730,ENC005173,E78.5,"Hyperlipidemia, unspecified",20220330,,active,confirmed
+COND001359,PAT00730,ENC005173,J44.1,COPD with acute exacerbation,2022-07-18,,active,confirmed
+COND001360,PAT00731,ENC005178,F32.9,"Major depressive disorder, single episode",05/19/2023,,active,confirmed
+COND001361,PAT00732,ENC005191,E78.5,"Hyperlipidemia, unspecified",2019-03-29,,active,confirmed
+COND001362,PAT00732,ENC005191,E03.9,"Hypothyroidism, unspecified",06/13/2020,2022-03-12,resolved,confirmed
+COND001363,PAT00733,ENC005197,E11.9,Type 2 diabetes mellitus,2023-06-26,02/16/2024,resolved,confirmed
+COND001364,PAT00733,ENC005197,E78.5,"Hyperlipidemia, unspecified",03/31/2024,,active,confirmed
+COND001365,PAT00733,ENC005197,F32.9,"Major depressive disorder, single episode",2023-05-27,,active,confirmed
+COND001366,PAT00733,ENC005197,I25.10,"Atherosclerotic heart disease, native coronary",20230927,,active,confirmed
+COND001367,PAT00734,ENC005204,I10,Essential hypertension,2023-01-16,,active,confirmed
+COND001368,PAT00734,ENC005204,E78.5,"Hyperlipidemia, unspecified",07/30/2021,11/13/2022,resolved,confirmed
+COND001369,PAT00734,ENC005204,E66.9,"Obesity, unspecified",2022-03-09,,active,confirmed
+COND001370,PAT00734,ENC005204,M54.5,Low back pain,20231027,,active,confirmed
+COND001371,PAT00735,ENC005212,I10,Essential hypertension,09/13/2019,,active,confirmed
+COND001372,PAT00735,ENC005212,E11.9,Type 2 diabetes mellitus,06/03/2019,,active,confirmed
+COND001373,PAT00735,ENC005212,E03.9,"Hypothyroidism, unspecified",2019-08-15,2024-11-03,resolved,confirmed
+COND001374,PAT00736,ENC005224,I10,Essential hypertension,08/01/2021,,active,confirmed
+COND001375,PAT00736,ENC005224,E11.9,Type 2 diabetes mellitus,2023-11-22,,active,confirmed
+COND001376,PAT00736,ENC005224,N18.3,"Chronic kidney disease, stage 3",2019-08-23,,active,confirmed
+COND001377,PAT00736,ENC005224,M54.5,Low back pain,10/05/2023,,active,confirmed
+COND001378,PAT00737,ENC005226,I10,Essential hypertension,2020-01-13,2021-06-14,resolved,confirmed
+COND001379,PAT00738,ENC005236,K21.0,Gastro-esophageal reflux disease,03/26/2021,,active,confirmed
+COND001380,PAT00739,ENC005242,E11.9,Type 2 diabetes mellitus,2024-05-20,,active,confirmed
+COND001381,PAT00739,ENC005242,K21.0,Gastro-esophageal reflux disease,20221206,,active,confirmed
+COND001382,PAT00740,ENC005253,I25.10,"Atherosclerotic heart disease, native coronary",20221127,,active,confirmed
+COND001383,PAT00740,ENC005253,J44.1,COPD with acute exacerbation,2023-12-29,,active,confirmed
+COND001384,PAT00741,ENC005259,E11.9,Type 2 diabetes mellitus,20190626,,active,confirmed
+COND001385,PAT00741,ENC005259,E78.5,"Hyperlipidemia, unspecified",02/28/2019,,active,confirmed
+COND001386,PAT00741,ENC005259,J45.909,"Unspecified asthma, uncomplicated",10/26/2019,,active,confirmed
+COND001387,PAT00741,ENC005259,M54.5,Low back pain,06/07/2019,,active,confirmed
+COND001388,PAT00742,ENC005263,I10,Essential hypertension,20191124,05/05/2020,resolved,confirmed
+COND001389,PAT00743,ENC005272,I10,Essential hypertension,03/01/2020,2020-05-23,resolved,confirmed
+COND001390,PAT00743,ENC005272,E11.9,Type 2 diabetes mellitus,2024-01-19,,active,confirmed
+COND001391,PAT00744,ENC005276,E78.5,"Hyperlipidemia, unspecified",02/16/2022,,active,confirmed
+COND001392,PAT00744,ENC005276,F41.1,Generalized anxiety disorder,20220405,,active,confirmed
+COND001393,PAT00744,ENC005276,I25.10,"Atherosclerotic heart disease, native coronary",05/09/2023,,active,confirmed
+COND001394,PAT00745,ENC005285,F32.9,"Major depressive disorder, single episode",01/05/2023,,active,confirmed
+COND001395,PAT00746,ENC005293,E78.5,"Hyperlipidemia, unspecified",03/01/2019,,active,confirmed
+COND001396,PAT00746,ENC005293,J45.909,"Unspecified asthma, uncomplicated",20211120,,active,confirmed
+COND001397,PAT00747,ENC005299,I10,Essential hypertension,20230414,,active,confirmed
+COND001398,PAT00747,ENC005299,J44.1,COPD with acute exacerbation,20230518,,active,confirmed
+COND001399,PAT00748,ENC005308,E11.9,Type 2 diabetes mellitus,07/14/2022,,active,confirmed
+COND001400,PAT00748,ENC005308,E78.5,"Hyperlipidemia, unspecified",2023-06-01,2023-12-23,resolved,confirmed
+COND001401,PAT00748,ENC005308,K21.0,Gastro-esophageal reflux disease,2021-12-03,,active,confirmed
+COND001402,PAT00749,ENC005314,J45.909,"Unspecified asthma, uncomplicated",2024-03-26,,active,confirmed
+COND001403,PAT00750,ENC005318,E11.9,Type 2 diabetes mellitus,20210401,,active,confirmed
+COND001404,PAT00750,ENC005318,E66.9,"Obesity, unspecified",20200720,,active,confirmed
+COND001405,PAT00750,ENC005318,J45.909,"Unspecified asthma, uncomplicated",20240406,,active,confirmed
+COND001406,PAT00751,ENC005326,F32.9,"Major depressive disorder, single episode",2022-07-31,,active,confirmed
+COND001407,PAT00752,ENC005329,I10,Essential hypertension,2022-12-26,12/19/2024,resolved,confirmed
+COND001408,PAT00752,ENC005329,E78.5,"Hyperlipidemia, unspecified",2019-11-21,,active,confirmed
+COND001409,PAT00752,ENC005329,E66.9,"Obesity, unspecified",20230825,,active,confirmed
+COND001410,PAT00752,ENC005329,F32.9,"Major depressive disorder, single episode",2019-10-22,,active,confirmed
+COND001411,PAT00752,ENC005329,F41.1,Generalized anxiety disorder,20220427,,active,confirmed
+COND001412,PAT00753,ENC005331,E11.9,Type 2 diabetes mellitus,20200712,,active,confirmed
+COND001413,PAT00753,ENC005331,F41.1,Generalized anxiety disorder,2021-05-22,09/07/2024,resolved,confirmed
+COND001414,PAT00753,ENC005331,E03.9,"Hypothyroidism, unspecified",01/24/2021,20220826,resolved,confirmed
+COND001415,PAT00754,ENC005338,I10,Essential hypertension,2020-10-08,,active,confirmed
+COND001416,PAT00754,ENC005338,E11.9,Type 2 diabetes mellitus,06/15/2023,,active,confirmed
+COND001417,PAT00754,ENC005338,F41.1,Generalized anxiety disorder,03/11/2023,,active,confirmed
+COND001418,PAT00755,ENC005344,E78.5,"Hyperlipidemia, unspecified",2021-11-16,,active,confirmed
+COND001419,PAT00756,ENC005348,I10,Essential hypertension,2024-03-23,,active,confirmed
+COND001420,PAT00756,ENC005348,E11.9,Type 2 diabetes mellitus,06/05/2022,,active,confirmed
+COND001421,PAT00756,ENC005348,E66.9,"Obesity, unspecified",2021-10-11,,active,confirmed
+COND001422,PAT00757,ENC005356,M54.5,Low back pain,2019-07-17,,active,confirmed
+COND001423,PAT00758,ENC005358,E11.9,Type 2 diabetes mellitus,2024-05-30,11/09/2024,resolved,confirmed
+COND001424,PAT00758,ENC005358,E78.5,"Hyperlipidemia, unspecified",06/03/2022,,active,confirmed
+COND001425,PAT00758,ENC005358,E66.9,"Obesity, unspecified",10/08/2020,,active,confirmed
+COND001426,PAT00759,ENC005364,I10,Essential hypertension,2022-10-14,,active,confirmed
+COND001427,PAT00759,ENC005364,E11.9,Type 2 diabetes mellitus,20220323,2022-09-30,resolved,confirmed
+COND001428,PAT00759,ENC005364,E66.9,"Obesity, unspecified",05/15/2019,,active,confirmed
+COND001429,PAT00760,ENC005369,E78.5,"Hyperlipidemia, unspecified",02/22/2024,,active,confirmed
+COND001430,PAT00760,ENC005369,F32.9,"Major depressive disorder, single episode",2020-01-24,,active,confirmed
+COND001431,PAT00760,ENC005369,F41.1,Generalized anxiety disorder,20230817,20241222,resolved,confirmed
+COND001432,PAT00761,ENC005382,E11.9,Type 2 diabetes mellitus,2020-12-02,,active,confirmed
+COND001433,PAT00761,ENC005382,E78.5,"Hyperlipidemia, unspecified",20200226,,active,confirmed
+COND001434,PAT00762,ENC005391,E78.5,"Hyperlipidemia, unspecified",2022-02-21,,active,confirmed
+COND001435,PAT00762,ENC005391,K21.0,Gastro-esophageal reflux disease,08/19/2022,,active,confirmed
+COND001436,PAT00763,ENC005395,F32.9,"Major depressive disorder, single episode",2024-05-05,2024-06-08,resolved,confirmed
+COND001437,PAT00763,ENC005395,N18.3,"Chronic kidney disease, stage 3",2022-09-04,,active,confirmed
+COND001438,PAT00764,ENC005401,E11.9,Type 2 diabetes mellitus,20220114,,active,confirmed
+COND001439,PAT00764,ENC005401,I25.10,"Atherosclerotic heart disease, native coronary",06/07/2023,,active,confirmed
+COND001440,PAT00765,ENC005405,E11.9,Type 2 diabetes mellitus,2023-11-12,,active,confirmed
+COND001441,PAT00765,ENC005405,F32.9,"Major depressive disorder, single episode",20210128,,active,confirmed
+COND001442,PAT00766,ENC005410,E78.5,"Hyperlipidemia, unspecified",2019-10-17,,active,confirmed
+COND001443,PAT00766,ENC005410,M54.5,Low back pain,09/03/2019,,active,confirmed
+COND001444,PAT00767,ENC005413,I10,Essential hypertension,2022-04-23,06/18/2024,resolved,confirmed
+COND001445,PAT00767,ENC005413,E78.5,"Hyperlipidemia, unspecified",2024-02-04,,active,confirmed
+COND001446,PAT00767,ENC005413,M54.5,Low back pain,2020-03-19,,active,confirmed
+COND001447,PAT00768,ENC005422,I10,Essential hypertension,2019-09-24,,active,confirmed
+COND001448,PAT00768,ENC005422,F41.1,Generalized anxiety disorder,2020-02-21,,active,confirmed
+COND001449,PAT00768,ENC005422,E03.9,"Hypothyroidism, unspecified",2024-03-12,,active,confirmed
+COND001450,PAT00769,ENC005428,I10,Essential hypertension,20200217,,active,confirmed
+COND001451,PAT00769,ENC005428,E11.9,Type 2 diabetes mellitus,09/03/2021,2022-08-22,resolved,confirmed
+COND001452,PAT00769,ENC005428,E66.9,"Obesity, unspecified",2022-10-13,2024-10-18,resolved,confirmed
+COND001453,PAT00769,ENC005428,J44.1,COPD with acute exacerbation,20200719,,active,confirmed
+COND001454,PAT00771,ENC005446,E78.5,"Hyperlipidemia, unspecified",20240222,,active,confirmed
+COND001455,PAT00771,ENC005446,J45.909,"Unspecified asthma, uncomplicated",20220822,,active,confirmed
+COND001456,PAT00772,ENC005450,E78.5,"Hyperlipidemia, unspecified",2022-05-16,,active,confirmed
+COND001457,PAT00772,ENC005450,I48.91,Unspecified atrial fibrillation,2021-06-10,,active,confirmed
+COND001458,PAT00773,ENC005460,E11.9,Type 2 diabetes mellitus,2023-09-10,,active,confirmed
+COND001459,PAT00773,ENC005460,J45.909,"Unspecified asthma, uncomplicated",11/08/2020,,active,confirmed
+COND001460,PAT00773,ENC005460,I48.91,Unspecified atrial fibrillation,2022-09-28,,active,confirmed
+COND001461,PAT00773,ENC005460,E03.9,"Hypothyroidism, unspecified",20190319,,active,confirmed
+COND001462,PAT00773,ENC005460,M54.5,Low back pain,2022-04-13,,active,confirmed
+COND001463,PAT00774,ENC005462,I10,Essential hypertension,11/07/2020,,active,confirmed
+COND001464,PAT00774,ENC005462,E11.9,Type 2 diabetes mellitus,2024-06-25,10/31/2024,resolved,confirmed
+COND001465,PAT00774,ENC005462,E78.5,"Hyperlipidemia, unspecified",2023-04-28,,active,confirmed
+COND001466,PAT00774,ENC005462,E66.9,"Obesity, unspecified",2024-04-01,,active,confirmed
+COND001467,PAT00774,ENC005462,F41.1,Generalized anxiety disorder,2021-09-16,,active,confirmed
+COND001468,PAT00775,ENC005467,F32.9,"Major depressive disorder, single episode",2020-09-04,,active,confirmed
+COND001469,PAT00775,ENC005467,K21.0,Gastro-esophageal reflux disease,2021-07-21,,active,confirmed
+COND001470,PAT00776,ENC005474,E66.9,"Obesity, unspecified",02/04/2022,,active,confirmed
+COND001471,PAT00777,ENC005480,M54.5,Low back pain,2023-02-08,,active,confirmed
+COND001472,PAT00778,ENC005496,I10,Essential hypertension,2020-08-21,,active,confirmed
+COND001473,PAT00778,ENC005496,F41.1,Generalized anxiety disorder,2022-07-08,,active,confirmed
+COND001474,PAT00779,ENC005506,E78.5,"Hyperlipidemia, unspecified",20201001,,active,confirmed
+COND001475,PAT00779,ENC005506,F41.1,Generalized anxiety disorder,06/02/2019,,active,confirmed
+COND001476,PAT00780,ENC005515,E78.5,"Hyperlipidemia, unspecified",2021-08-16,,active,confirmed
+COND001477,PAT00780,ENC005515,F41.1,Generalized anxiety disorder,20221115,,active,confirmed
+COND001478,PAT00780,ENC005515,E03.9,"Hypothyroidism, unspecified",20220801,2023-03-08,resolved,confirmed
+COND001479,PAT00780,ENC005515,J44.1,COPD with acute exacerbation,20200311,,active,confirmed
+COND001480,PAT00781,ENC005521,E11.9,Type 2 diabetes mellitus,2019-10-18,,active,confirmed
+COND001481,PAT00781,ENC005521,E03.9,"Hypothyroidism, unspecified",2021-06-26,,active,confirmed
+COND001482,PAT00782,ENC005532,E11.9,Type 2 diabetes mellitus,2024-02-25,,active,confirmed
+COND001483,PAT00782,ENC005532,F32.9,"Major depressive disorder, single episode",2023-07-04,,active,confirmed
+COND001484,PAT00782,ENC005532,I25.10,"Atherosclerotic heart disease, native coronary",20231202,,active,confirmed
+COND001485,PAT00782,ENC005532,I48.91,Unspecified atrial fibrillation,2022-12-04,,active,confirmed
+COND001486,PAT00782,ENC005532,M54.5,Low back pain,06/22/2024,,active,confirmed
+COND001487,PAT00783,ENC005540,E11.9,Type 2 diabetes mellitus,2021-12-03,,active,confirmed
+COND001488,PAT00783,ENC005540,E78.5,"Hyperlipidemia, unspecified",2022-03-05,2023-08-13,resolved,confirmed
+COND001489,PAT00783,ENC005540,E03.9,"Hypothyroidism, unspecified",2021-01-27,11/03/2021,resolved,confirmed
+COND001490,PAT00784,ENC005543,I10,Essential hypertension,2021-04-18,2024-07-20,resolved,confirmed
+COND001491,PAT00784,ENC005543,F32.9,"Major depressive disorder, single episode",20191123,,active,confirmed
+COND001492,PAT00784,ENC005543,M54.5,Low back pain,01/11/2020,,active,confirmed
+COND001493,PAT00785,ENC005550,F41.1,Generalized anxiety disorder,2021-09-18,,active,confirmed
+COND001494,PAT00787,ENC005562,I10,Essential hypertension,2024-02-09,,active,confirmed
+COND001495,PAT00787,ENC005562,F41.1,Generalized anxiety disorder,20190212,,active,confirmed
+COND001496,PAT00788,ENC005568,E11.9,Type 2 diabetes mellitus,20230116,,active,confirmed
+COND001497,PAT00788,ENC005568,I25.10,"Atherosclerotic heart disease, native coronary",2021-12-02,,active,confirmed
+COND001498,PAT00790,ENC005580,I10,Essential hypertension,2023-12-08,,active,confirmed
+COND001499,PAT00791,ENC005587,I10,Essential hypertension,20211228,,active,confirmed
+COND001500,PAT00791,ENC005587,E78.5,"Hyperlipidemia, unspecified",2023-07-16,,active,confirmed
+COND001501,PAT00791,ENC005587,E03.9,"Hypothyroidism, unspecified",04/15/2024,,active,confirmed
+COND001502,PAT00792,ENC005592,E11.9,Type 2 diabetes mellitus,10/15/2023,,active,confirmed
+COND001503,PAT00792,ENC005592,I25.10,"Atherosclerotic heart disease, native coronary",20230609,20230714,resolved,confirmed
+COND001504,PAT00792,ENC005592,N18.3,"Chronic kidney disease, stage 3",04/27/2023,,active,confirmed
+COND001505,PAT00792,ENC005592,J44.1,COPD with acute exacerbation,2023-12-15,,active,confirmed
+COND001506,PAT00792,ENC005592,K21.0,Gastro-esophageal reflux disease,20230705,,active,confirmed
+COND001507,PAT00793,ENC005603,I48.91,Unspecified atrial fibrillation,09/11/2022,2023-02-05,resolved,confirmed
+COND001508,PAT00793,ENC005603,K21.0,Gastro-esophageal reflux disease,2021-07-06,,active,confirmed
+COND001509,PAT00794,ENC005608,E66.9,"Obesity, unspecified",20230929,2024-02-20,resolved,confirmed
+COND001510,PAT00794,ENC005608,J45.909,"Unspecified asthma, uncomplicated",2022-10-14,,active,confirmed
+COND001511,PAT00794,ENC005608,M54.5,Low back pain,2020-02-23,20240807,resolved,confirmed
+COND001512,PAT00795,ENC005615,I10,Essential hypertension,2020-07-08,,active,confirmed
+COND001513,PAT00795,ENC005615,E66.9,"Obesity, unspecified",2023-08-09,,active,confirmed
+COND001514,PAT00795,ENC005615,F41.1,Generalized anxiety disorder,2020-06-09,,active,confirmed
+COND001515,PAT00795,ENC005615,E03.9,"Hypothyroidism, unspecified",20191021,20231128,resolved,confirmed
+COND001516,PAT00796,ENC005617,E11.9,Type 2 diabetes mellitus,09/12/2022,,active,confirmed
+COND001517,PAT00796,ENC005617,M54.5,Low back pain,2019-02-02,,active,confirmed
+COND001518,PAT00797,ENC005624,I10,Essential hypertension,12/02/2020,,active,confirmed
+COND001519,PAT00797,ENC005624,E03.9,"Hypothyroidism, unspecified",03/07/2024,,active,confirmed
+COND001520,PAT00797,ENC005624,K21.0,Gastro-esophageal reflux disease,2020-04-12,,active,confirmed
+COND001521,PAT00798,ENC005632,E11.9,Type 2 diabetes mellitus,11/11/2022,,active,confirmed
+COND001522,PAT00798,ENC005632,E66.9,"Obesity, unspecified",20210418,,active,confirmed
+COND001523,PAT00799,ENC005637,I10,Essential hypertension,2020-12-28,,active,confirmed
+COND001524,PAT00800,ENC005641,E78.5,"Hyperlipidemia, unspecified",05/06/2019,,active,confirmed

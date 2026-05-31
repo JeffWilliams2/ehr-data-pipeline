@@ -1,0 +1,1154 @@
+medication_id,patient_id,encounter_id,medication_code,medication_name,icd10_reason,reason_description,start_date,stop_date,status
+MED000001,PAT00002,ENC000004,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-12-13,2022-08-14,stopped
+MED000002,PAT00002,ENC000004,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,12/19/2022,10/13/2023,stopped
+MED000003,PAT00002,ENC000004,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2020-05-21,,active
+MED000004,PAT00003,ENC000016,314076,Lisinopril 10 MG,I10,Essential hypertension,05/13/2024,,active
+MED000005,PAT00004,ENC000019,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",10/21/2023,2025-10-05,stopped
+MED000006,PAT00004,ENC000019,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2019-10-06,,active
+MED000007,PAT00005,ENC000021,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2021-10-01,,active
+MED000008,PAT00005,ENC000021,849574,Naproxen 500 MG,M54.5,Low back pain,07/04/2020,,active
+MED000009,PAT00006,ENC000034,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2022-02-23,,active
+MED000010,PAT00007,ENC000039,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",20230517,,active
+MED000011,PAT00008,ENC000040,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-11-12,,active
+MED000012,PAT00008,ENC000040,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2020-08-22,20220216,stopped
+MED000013,PAT00008,ENC000040,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2022-10-20,,active
+MED000014,PAT00010,ENC000046,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2022-05-27,,active
+MED000015,PAT00011,ENC000063,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",06/19/2020,,active
+MED000016,PAT00012,ENC000073,314076,Lisinopril 10 MG,I10,Essential hypertension,20230729,,active
+MED000017,PAT00013,ENC000081,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-02-28,,active
+MED000018,PAT00013,ENC000081,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,11/24/2021,,active
+MED000019,PAT00014,ENC000086,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2019-10-12,,active
+MED000020,PAT00015,ENC000100,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2019-11-02,,active
+MED000021,PAT00015,ENC000100,197806,Ibuprofen 400 MG,M54.5,Low back pain,2021-04-23,,active
+MED000022,PAT00016,ENC000106,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,02/14/2021,,active
+MED000023,PAT00016,ENC000106,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2023-11-14,,active
+MED000024,PAT00016,ENC000106,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",2021-03-05,,active
+MED000025,PAT00017,ENC000114,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",07/20/2020,,active
+MED000026,PAT00017,ENC000114,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,05/04/2022,2023-11-12,stopped
+MED000027,PAT00018,ENC000118,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-08-25,,active
+MED000028,PAT00018,ENC000118,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",11/22/2023,,active
+MED000029,PAT00018,ENC000118,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-11-15,,active
+MED000030,PAT00018,ENC000118,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",20190321,20200703,stopped
+MED000031,PAT00019,ENC000123,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2022-05-24,,active
+MED000032,PAT00022,ENC000140,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,2020-12-21,05/04/2021,stopped
+MED000033,PAT00023,ENC000150,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2023-03-09,,active
+MED000034,PAT00023,ENC000150,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,02/21/2019,02/18/2021,stopped
+MED000035,PAT00023,ENC000150,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",12/21/2021,,active
+MED000036,PAT00025,ENC000159,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",04/25/2023,,active
+MED000037,PAT00026,ENC000163,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2021-11-17,,active
+MED000038,PAT00026,ENC000163,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,09/30/2023,,active
+MED000039,PAT00027,ENC000170,329526,Amlodipine 5 MG,I10,Essential hypertension,02/04/2024,,active
+MED000040,PAT00027,ENC000170,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",01/11/2023,,active
+MED000041,PAT00027,ENC000170,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-11-19,,active
+MED000042,PAT00027,ENC000170,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2023-05-03,,active
+MED000043,PAT00028,ENC000172,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-01-19,2024-05-25,stopped
+MED000044,PAT00029,ENC000178,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-10-15,,active
+MED000045,PAT00029,ENC000178,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,20200604,20210823,stopped
+MED000046,PAT00030,ENC000183,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2021-08-17,,active
+MED000047,PAT00030,ENC000183,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2021-05-07,,active
+MED000048,PAT00030,ENC000183,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2022-05-02,20230804,stopped
+MED000049,PAT00031,ENC000190,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20220723,,active
+MED000050,PAT00033,ENC000205,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-09-24,,active
+MED000051,PAT00033,ENC000205,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2023-07-04,,active
+MED000052,PAT00034,ENC000207,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,11/28/2023,,active
+MED000053,PAT00034,ENC000207,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2019-11-21,,active
+MED000054,PAT00035,ENC000219,314076,Lisinopril 10 MG,I10,Essential hypertension,20230111,,active
+MED000055,PAT00035,ENC000219,849574,Naproxen 500 MG,M54.5,Low back pain,2020-06-13,2022-01-16,stopped
+MED000056,PAT00036,ENC000232,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,09/08/2019,,active
+MED000057,PAT00038,ENC000245,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2019-11-19,,active
+MED000058,PAT00038,ENC000245,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2023-06-13,2024-12-10,stopped
+MED000059,PAT00040,ENC000251,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",02/17/2020,,active
+MED000060,PAT00042,ENC000266,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-08-07,,active
+MED000061,PAT00043,ENC000274,314076,Lisinopril 10 MG,I10,Essential hypertension,05/23/2024,,active
+MED000062,PAT00044,ENC000278,314076,Lisinopril 10 MG,I10,Essential hypertension,20190115,,active
+MED000063,PAT00044,ENC000278,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,02/19/2024,,active
+MED000064,PAT00044,ENC000278,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2020-05-21,,active
+MED000065,PAT00045,ENC000298,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",03/01/2020,,active
+MED000066,PAT00045,ENC000298,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2023-12-31,,active
+MED000067,PAT00046,ENC000306,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2022-08-16,,active
+MED000068,PAT00046,ENC000306,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2019-03-18,,active
+MED000069,PAT00047,ENC000310,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-03-31,,active
+MED000070,PAT00047,ENC000310,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20200531,,active
+MED000071,PAT00048,ENC000316,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-03-31,,active
+MED000072,PAT00048,ENC000316,849574,Naproxen 500 MG,M54.5,Low back pain,20220121,,active
+MED000073,PAT00050,ENC000323,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2019-08-22,,active
+MED000074,PAT00050,ENC000323,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-09-09,,active
+MED000075,PAT00051,ENC000330,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,10/12/2022,,active
+MED000076,PAT00052,ENC000335,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-01-03,,active
+MED000077,PAT00052,ENC000335,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2022-08-15,,active
+MED000078,PAT00053,ENC000342,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20210710,,active
+MED000079,PAT00054,ENC000350,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2020-10-27,,active
+MED000080,PAT00054,ENC000350,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2020-12-22,10/18/2021,stopped
+MED000081,PAT00056,ENC000366,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2021-03-08,,active
+MED000082,PAT00059,ENC000384,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",09/25/2022,,active
+MED000083,PAT00062,ENC000416,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2023-09-04,,active
+MED000084,PAT00062,ENC000416,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2024-04-13,,active
+MED000085,PAT00062,ENC000416,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",11/22/2021,,active
+MED000086,PAT00063,ENC000423,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",20200723,,active
+MED000087,PAT00063,ENC000423,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",12/26/2023,,active
+MED000088,PAT00065,ENC000439,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2020-11-17,,active
+MED000089,PAT00065,ENC000439,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2019-09-30,,active
+MED000090,PAT00065,ENC000439,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-06-28,,active
+MED000091,PAT00066,ENC000440,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2024-04-30,20260303,stopped
+MED000092,PAT00066,ENC000440,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",06/21/2022,,active
+MED000093,PAT00067,ENC000448,329526,Amlodipine 5 MG,I10,Essential hypertension,10/07/2021,,active
+MED000094,PAT00067,ENC000448,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2020-03-26,,active
+MED000095,PAT00068,ENC000457,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-09-18,06/09/2020,stopped
+MED000096,PAT00068,ENC000457,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2020-08-16,2022-06-08,stopped
+MED000097,PAT00070,ENC000470,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20190515,,active
+MED000098,PAT00070,ENC000470,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2022-12-28,,active
+MED000099,PAT00071,ENC000476,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-10-01,,active
+MED000100,PAT00071,ENC000476,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2021-02-01,12/21/2022,stopped
+MED000101,PAT00073,ENC000499,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",10/08/2022,20230216,stopped
+MED000102,PAT00075,ENC000508,329526,Amlodipine 5 MG,I10,Essential hypertension,2024-05-04,,active
+MED000103,PAT00076,ENC000514,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",12/06/2023,,active
+MED000104,PAT00078,ENC000524,314076,Lisinopril 10 MG,I10,Essential hypertension,02/11/2019,,active
+MED000105,PAT00078,ENC000524,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",06/27/2021,,active
+MED000106,PAT00080,ENC000543,329526,Amlodipine 5 MG,I10,Essential hypertension,20201013,,active
+MED000107,PAT00080,ENC000543,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2022-08-02,20230126,stopped
+MED000108,PAT00080,ENC000543,197806,Ibuprofen 400 MG,M54.5,Low back pain,03/09/2023,,active
+MED000109,PAT00081,ENC000544,314076,Lisinopril 10 MG,I10,Essential hypertension,2023-12-18,,active
+MED000110,PAT00081,ENC000544,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,11/18/2023,2025-02-20,stopped
+MED000111,PAT00081,ENC000544,197806,Ibuprofen 400 MG,M54.5,Low back pain,2020-01-08,,active
+MED000112,PAT00082,ENC000552,329526,Amlodipine 5 MG,I10,Essential hypertension,01/17/2023,09/22/2023,stopped
+MED000113,PAT00082,ENC000552,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",20231230,,active
+MED000114,PAT00083,ENC000554,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2019-08-02,,active
+MED000115,PAT00083,ENC000554,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2020-12-01,20211211,stopped
+MED000116,PAT00085,ENC000569,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2021-03-24,,active
+MED000117,PAT00087,ENC000585,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-02-26,,active
+MED000118,PAT00087,ENC000585,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2019-09-21,,active
+MED000119,PAT00087,ENC000585,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2024-06-08,,active
+MED000120,PAT00089,ENC000591,849574,Naproxen 500 MG,M54.5,Low back pain,2022-11-11,,active
+MED000121,PAT00090,ENC000598,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,20211111,,active
+MED000122,PAT00091,ENC000606,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-06-17,,active
+MED000123,PAT00092,ENC000614,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",09/19/2022,,active
+MED000124,PAT00095,ENC000634,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-10-20,12/06/2020,stopped
+MED000125,PAT00095,ENC000634,849574,Naproxen 500 MG,M54.5,Low back pain,2024-04-16,,active
+MED000126,PAT00096,ENC000647,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20240205,03/30/2025,stopped
+MED000127,PAT00098,ENC000663,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",05/11/2020,,active
+MED000128,PAT00099,ENC000670,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2019-10-25,,active
+MED000129,PAT00100,ENC000674,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20210402,2022-04-25,stopped
+MED000130,PAT00100,ENC000674,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20210810,2022-08-16,stopped
+MED000131,PAT00100,ENC000674,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",07/03/2022,,active
+MED000132,PAT00101,ENC000678,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-11-06,03/24/2022,stopped
+MED000133,PAT00102,ENC000693,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-03-10,,active
+MED000134,PAT00104,ENC000709,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,01/12/2021,,active
+MED000135,PAT00104,ENC000709,197806,Ibuprofen 400 MG,M54.5,Low back pain,2021-04-15,,active
+MED000136,PAT00105,ENC000719,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-12-22,,active
+MED000137,PAT00105,ENC000719,197806,Ibuprofen 400 MG,M54.5,Low back pain,20200925,,active
+MED000138,PAT00106,ENC000724,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-06-25,,active
+MED000139,PAT00106,ENC000724,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2021-07-11,,active
+MED000140,PAT00106,ENC000724,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20220204,09/20/2023,stopped
+MED000141,PAT00106,ENC000724,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2019-02-09,,active
+MED000142,PAT00106,ENC000724,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2021-06-11,11/26/2022,stopped
+MED000143,PAT00106,ENC000724,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2019-10-17,,active
+MED000144,PAT00107,ENC000730,329526,Amlodipine 5 MG,I10,Essential hypertension,07/22/2023,,active
+MED000145,PAT00107,ENC000730,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20190225,,active
+MED000146,PAT00108,ENC000734,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-03-30,,active
+MED000147,PAT00108,ENC000734,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2020-08-10,2021-05-23,stopped
+MED000148,PAT00110,ENC000751,197806,Ibuprofen 400 MG,M54.5,Low back pain,02/10/2021,,active
+MED000149,PAT00111,ENC000758,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2021-03-23,,active
+MED000150,PAT00111,ENC000758,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,08/29/2023,20250414,stopped
+MED000151,PAT00112,ENC000762,849574,Naproxen 500 MG,M54.5,Low back pain,2020-01-28,,active
+MED000152,PAT00113,ENC000768,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2021-08-05,12/21/2021,stopped
+MED000153,PAT00115,ENC000783,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-06-22,,active
+MED000154,PAT00116,ENC000786,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2019-04-23,2019-10-24,stopped
+MED000155,PAT00117,ENC000798,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",07/11/2019,,active
+MED000156,PAT00118,ENC000803,849574,Naproxen 500 MG,M54.5,Low back pain,20220511,,active
+MED000157,PAT00119,ENC000810,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-01-15,2019-08-19,stopped
+MED000158,PAT00121,ENC000830,329526,Amlodipine 5 MG,I10,Essential hypertension,02/23/2021,,active
+MED000159,PAT00121,ENC000830,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2022-09-03,,active
+MED000160,PAT00122,ENC000837,314076,Lisinopril 10 MG,I10,Essential hypertension,02/23/2020,,active
+MED000161,PAT00123,ENC000846,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2022-12-07,20240226,stopped
+MED000162,PAT00123,ENC000846,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2019-12-29,,active
+MED000163,PAT00125,ENC000857,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-11-03,,active
+MED000164,PAT00125,ENC000857,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-08-14,12/09/2019,stopped
+MED000165,PAT00125,ENC000857,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",05/25/2024,,active
+MED000166,PAT00125,ENC000857,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2023-09-06,,active
+MED000167,PAT00126,ENC000863,314076,Lisinopril 10 MG,I10,Essential hypertension,20221114,20240109,stopped
+MED000168,PAT00126,ENC000863,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-08-11,2024-12-15,stopped
+MED000169,PAT00126,ENC000863,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2024-04-12,,active
+MED000170,PAT00126,ENC000863,849574,Naproxen 500 MG,M54.5,Low back pain,20200704,,active
+MED000171,PAT00126,ENC000863,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,08/19/2019,2021-08-01,stopped
+MED000172,PAT00127,ENC000867,314076,Lisinopril 10 MG,I10,Essential hypertension,05/18/2024,,active
+MED000173,PAT00127,ENC000867,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2023-11-26,20251009,stopped
+MED000174,PAT00128,ENC000879,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-12-10,,active
+MED000175,PAT00128,ENC000879,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2021-08-22,,active
+MED000176,PAT00128,ENC000879,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2022-05-08,,active
+MED000177,PAT00128,ENC000879,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20201007,,active
+MED000178,PAT00128,ENC000879,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2021-01-12,,active
+MED000179,PAT00128,ENC000879,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2019-06-27,,active
+MED000180,PAT00129,ENC000888,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",20220427,,active
+MED000181,PAT00130,ENC000898,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20230617,,active
+MED000182,PAT00132,ENC000903,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2019-09-26,08/05/2020,stopped
+MED000183,PAT00133,ENC000905,329526,Amlodipine 5 MG,I10,Essential hypertension,10/13/2023,,active
+MED000184,PAT00134,ENC000910,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,11/26/2021,,active
+MED000185,PAT00134,ENC000910,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2019-09-27,2021-09-12,stopped
+MED000186,PAT00137,ENC000929,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20201210,,active
+MED000187,PAT00137,ENC000929,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",20230606,,active
+MED000188,PAT00138,ENC000932,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20190803,2021-05-09,stopped
+MED000189,PAT00138,ENC000932,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",04/12/2019,2021-04-02,stopped
+MED000190,PAT00139,ENC000933,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2022-02-12,,active
+MED000191,PAT00140,ENC000937,329526,Amlodipine 5 MG,I10,Essential hypertension,2022-08-25,,active
+MED000192,PAT00140,ENC000937,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2023-09-08,,active
+MED000193,PAT00141,ENC000941,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",12/14/2023,,active
+MED000194,PAT00142,ENC000950,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2024-06-15,,active
+MED000195,PAT00143,ENC000956,329526,Amlodipine 5 MG,I10,Essential hypertension,2022-06-17,2023-11-02,stopped
+MED000196,PAT00144,ENC000967,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",20240109,,active
+MED000197,PAT00144,ENC000967,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2019-10-31,,active
+MED000198,PAT00144,ENC000967,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-10-11,,active
+MED000199,PAT00145,ENC000969,314076,Lisinopril 10 MG,I10,Essential hypertension,20240315,,active
+MED000200,PAT00146,ENC000988,849574,Naproxen 500 MG,M54.5,Low back pain,12/04/2020,,active
+MED000201,PAT00147,ENC000989,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,03/03/2024,,active
+MED000202,PAT00148,ENC001003,314076,Lisinopril 10 MG,I10,Essential hypertension,12/06/2019,,active
+MED000203,PAT00148,ENC001003,197806,Ibuprofen 400 MG,M54.5,Low back pain,20200725,2021-03-09,stopped
+MED000204,PAT00149,ENC001013,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-09-19,2020-04-23,stopped
+MED000205,PAT00150,ENC001023,849574,Naproxen 500 MG,M54.5,Low back pain,2019-02-24,,active
+MED000206,PAT00151,ENC001031,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,10/15/2022,,active
+MED000207,PAT00153,ENC001046,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-06-19,,active
+MED000208,PAT00153,ENC001046,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",20201209,,active
+MED000209,PAT00154,ENC001049,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2021-01-31,,active
+MED000210,PAT00155,ENC001054,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-07-26,,active
+MED000211,PAT00157,ENC001078,329526,Amlodipine 5 MG,I10,Essential hypertension,12/19/2019,,active
+MED000212,PAT00157,ENC001078,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,10/17/2019,,active
+MED000213,PAT00158,ENC001087,314076,Lisinopril 10 MG,I10,Essential hypertension,05/07/2020,,active
+MED000214,PAT00158,ENC001087,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",08/03/2020,,active
+MED000215,PAT00159,ENC001096,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-08-11,,active
+MED000216,PAT00160,ENC001104,329526,Amlodipine 5 MG,I10,Essential hypertension,20240406,,active
+MED000217,PAT00161,ENC001115,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",05/13/2022,,active
+MED000218,PAT00161,ENC001115,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",06/03/2023,2024-06-26,stopped
+MED000219,PAT00161,ENC001115,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,2022-08-11,,active
+MED000220,PAT00163,ENC001129,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2024-03-31,,active
+MED000221,PAT00164,ENC001132,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2020-11-21,,active
+MED000222,PAT00164,ENC001132,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2022-03-12,,active
+MED000223,PAT00165,ENC001137,314076,Lisinopril 10 MG,I10,Essential hypertension,20190412,,active
+MED000224,PAT00165,ENC001137,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,05/06/2020,,active
+MED000225,PAT00165,ENC001137,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,20191112,,active
+MED000226,PAT00166,ENC001150,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,09/13/2019,,active
+MED000227,PAT00167,ENC001158,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20210313,,active
+MED000228,PAT00167,ENC001158,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,20210411,,active
+MED000229,PAT00168,ENC001160,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2023-09-29,,active
+MED000230,PAT00169,ENC001174,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-08-17,,active
+MED000231,PAT00169,ENC001174,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20221221,2023-08-06,stopped
+MED000232,PAT00169,ENC001174,849574,Naproxen 500 MG,M54.5,Low back pain,08/05/2020,,active
+MED000233,PAT00170,ENC001176,329526,Amlodipine 5 MG,I10,Essential hypertension,09/19/2023,,active
+MED000234,PAT00170,ENC001176,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",12/15/2021,,active
+MED000235,PAT00171,ENC001186,1599538,Apixaban 5 MG,I48.91,Unspecified atrial fibrillation,2024-01-27,2024-12-29,stopped
+MED000236,PAT00171,ENC001186,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2020-05-21,04/06/2022,stopped
+MED000237,PAT00172,ENC001195,329526,Amlodipine 5 MG,I10,Essential hypertension,2023-01-17,,active
+MED000238,PAT00173,ENC001199,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2020-01-26,,active
+MED000239,PAT00173,ENC001199,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2024-02-03,20251211,stopped
+MED000240,PAT00174,ENC001214,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",08/14/2020,,active
+MED000241,PAT00174,ENC001214,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2019-08-31,,active
+MED000242,PAT00175,ENC001217,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-07-21,2019-12-01,stopped
+MED000243,PAT00176,ENC001224,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20240620,,active
+MED000244,PAT00176,ENC001224,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,07/18/2022,,active
+MED000245,PAT00178,ENC001251,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2019-03-01,,active
+MED000246,PAT00180,ENC001267,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",09/27/2020,,active
+MED000247,PAT00182,ENC001279,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",07/11/2022,,active
+MED000248,PAT00183,ENC001287,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",07/16/2023,,active
+MED000249,PAT00184,ENC001301,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-10-28,,active
+MED000250,PAT00184,ENC001301,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",12/12/2021,,active
+MED000251,PAT00186,ENC001323,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2021-11-22,,active
+MED000252,PAT00186,ENC001323,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,2020-06-09,,active
+MED000253,PAT00187,ENC001329,329526,Amlodipine 5 MG,I10,Essential hypertension,2023-11-16,,active
+MED000254,PAT00188,ENC001332,329526,Amlodipine 5 MG,I10,Essential hypertension,09/22/2020,,active
+MED000255,PAT00188,ENC001332,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,01/04/2021,,active
+MED000256,PAT00189,ENC001339,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2021-12-10,02/25/2023,stopped
+MED000257,PAT00192,ENC001363,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2020-04-18,,active
+MED000258,PAT00193,ENC001366,314076,Lisinopril 10 MG,I10,Essential hypertension,03/04/2024,,active
+MED000259,PAT00193,ENC001366,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2019-08-07,,active
+MED000260,PAT00193,ENC001366,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,20210315,,active
+MED000261,PAT00195,ENC001376,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20190515,,active
+MED000262,PAT00195,ENC001376,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2024-02-22,,active
+MED000263,PAT00196,ENC001389,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20231122,,active
+MED000264,PAT00197,ENC001396,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2023-02-05,06/24/2024,stopped
+MED000265,PAT00197,ENC001396,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2023-07-09,,active
+MED000266,PAT00198,ENC001411,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",20240210,,active
+MED000267,PAT00198,ENC001411,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2019-09-04,,active
+MED000268,PAT00199,ENC001413,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",04/13/2020,,active
+MED000269,PAT00199,ENC001413,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",20240427,,active
+MED000270,PAT00204,ENC001444,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",05/18/2019,,active
+MED000271,PAT00205,ENC001450,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2022-11-08,09/22/2024,stopped
+MED000272,PAT00206,ENC001457,329526,Amlodipine 5 MG,I10,Essential hypertension,20230117,09/16/2023,stopped
+MED000273,PAT00206,ENC001457,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,04/25/2020,,active
+MED000274,PAT00207,ENC001470,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2019-02-12,,active
+MED000275,PAT00208,ENC001473,329526,Amlodipine 5 MG,I10,Essential hypertension,10/06/2020,,active
+MED000276,PAT00209,ENC001478,314076,Lisinopril 10 MG,I10,Essential hypertension,2023-08-13,,active
+MED000277,PAT00209,ENC001478,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20200315,20210823,stopped
+MED000278,PAT00209,ENC001478,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-07-02,,active
+MED000279,PAT00209,ENC001478,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2023-01-26,,active
+MED000280,PAT00210,ENC001484,329526,Amlodipine 5 MG,I10,Essential hypertension,12/22/2023,,active
+MED000281,PAT00210,ENC001484,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20230618,,active
+MED000282,PAT00211,ENC001486,849574,Naproxen 500 MG,M54.5,Low back pain,20240219,2025-09-28,stopped
+MED000283,PAT00212,ENC001495,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-01-21,,active
+MED000284,PAT00212,ENC001495,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2020-09-11,,active
+MED000285,PAT00212,ENC001495,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20210505,,active
+MED000286,PAT00213,ENC001509,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",02/13/2023,,active
+MED000287,PAT00213,ENC001509,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20240320,2024-09-13,stopped
+MED000288,PAT00213,ENC001509,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2019-10-16,,active
+MED000289,PAT00214,ENC001516,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-02-27,,active
+MED000290,PAT00214,ENC001516,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2023-05-03,,active
+MED000291,PAT00214,ENC001516,197806,Ibuprofen 400 MG,M54.5,Low back pain,05/24/2020,,active
+MED000292,PAT00215,ENC001524,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20190513,2021-01-21,stopped
+MED000293,PAT00216,ENC001527,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2021-05-19,12/31/2021,stopped
+MED000294,PAT00216,ENC001527,197806,Ibuprofen 400 MG,M54.5,Low back pain,10/06/2022,,active
+MED000295,PAT00217,ENC001535,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2022-01-18,,active
+MED000296,PAT00217,ENC001535,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,05/02/2021,,active
+MED000297,PAT00218,ENC001542,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2020-04-24,,active
+MED000298,PAT00219,ENC001556,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-11-26,,active
+MED000299,PAT00220,ENC001562,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20231102,,active
+MED000300,PAT00220,ENC001562,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,20200119,,active
+MED000301,PAT00220,ENC001562,197806,Ibuprofen 400 MG,M54.5,Low back pain,2020-05-08,2021-01-27,stopped
+MED000302,PAT00222,ENC001568,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,02/22/2023,,active
+MED000303,PAT00223,ENC001583,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20231130,,active
+MED000304,PAT00224,ENC001585,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",20231009,2024-08-28,stopped
+MED000305,PAT00224,ENC001585,849574,Naproxen 500 MG,M54.5,Low back pain,10/01/2021,,active
+MED000306,PAT00225,ENC001602,329526,Amlodipine 5 MG,I10,Essential hypertension,2023-02-28,,active
+MED000307,PAT00227,ENC001609,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2024-04-09,,active
+MED000308,PAT00229,ENC001629,849574,Naproxen 500 MG,M54.5,Low back pain,12/12/2020,,active
+MED000309,PAT00231,ENC001646,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-09-23,05/12/2021,stopped
+MED000310,PAT00231,ENC001646,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",06/22/2024,,active
+MED000311,PAT00231,ENC001646,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",10/26/2020,,active
+MED000312,PAT00231,ENC001646,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2022-11-25,,active
+MED000313,PAT00233,ENC001667,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-01-29,,active
+MED000314,PAT00233,ENC001667,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",04/22/2024,2025-10-22,stopped
+MED000315,PAT00233,ENC001667,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2021-04-19,,active
+MED000316,PAT00234,ENC001672,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2022-04-11,,active
+MED000317,PAT00234,ENC001672,849574,Naproxen 500 MG,M54.5,Low back pain,12/01/2022,20240310,stopped
+MED000318,PAT00235,ENC001677,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",20210923,,active
+MED000319,PAT00238,ENC001687,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,02/21/2020,2021-05-22,stopped
+MED000320,PAT00238,ENC001687,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",12/19/2022,,active
+MED000321,PAT00238,ENC001687,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,20231029,,active
+MED000322,PAT00240,ENC001697,197806,Ibuprofen 400 MG,M54.5,Low back pain,01/28/2019,,active
+MED000323,PAT00240,ENC001697,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,02/29/2024,,active
+MED000324,PAT00241,ENC001706,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-10-05,,active
+MED000325,PAT00241,ENC001706,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,06/20/2023,,active
+MED000326,PAT00242,ENC001720,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2022-09-17,,active
+MED000327,PAT00242,ENC001720,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2023-02-08,,active
+MED000328,PAT00243,ENC001722,314076,Lisinopril 10 MG,I10,Essential hypertension,20220222,2022-10-06,stopped
+MED000329,PAT00244,ENC001726,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20211115,,active
+MED000330,PAT00245,ENC001733,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-04-07,,active
+MED000331,PAT00245,ENC001733,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,02/11/2023,,active
+MED000332,PAT00246,ENC001740,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-01-18,,active
+MED000333,PAT00246,ENC001740,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2024-01-24,,active
+MED000334,PAT00247,ENC001747,314076,Lisinopril 10 MG,I10,Essential hypertension,2023-02-17,2024-10-06,stopped
+MED000335,PAT00247,ENC001747,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",05/31/2020,,active
+MED000336,PAT00248,ENC001754,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2020-03-28,,active
+MED000337,PAT00248,ENC001754,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",12/16/2019,,active
+MED000338,PAT00249,ENC001757,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2021-12-16,,active
+MED000339,PAT00249,ENC001757,849574,Naproxen 500 MG,M54.5,Low back pain,2019-09-20,,active
+MED000340,PAT00250,ENC001762,329526,Amlodipine 5 MG,I10,Essential hypertension,06/14/2019,2020-03-19,stopped
+MED000341,PAT00252,ENC001781,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-01-11,,active
+MED000342,PAT00252,ENC001781,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",06/05/2023,,active
+MED000343,PAT00253,ENC001784,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,11/30/2021,,active
+MED000344,PAT00253,ENC001784,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-01-01,2020-06-05,stopped
+MED000345,PAT00253,ENC001784,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2020-05-08,,active
+MED000346,PAT00254,ENC001797,329526,Amlodipine 5 MG,I10,Essential hypertension,09/14/2023,,active
+MED000347,PAT00254,ENC001797,197806,Ibuprofen 400 MG,M54.5,Low back pain,09/15/2022,,active
+MED000348,PAT00255,ENC001801,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20210715,,active
+MED000349,PAT00255,ENC001801,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",20220313,,active
+MED000350,PAT00255,ENC001801,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,03/25/2021,,active
+MED000351,PAT00256,ENC001821,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2023-08-17,,active
+MED000352,PAT00256,ENC001821,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2019-02-18,,active
+MED000353,PAT00257,ENC001823,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2020-09-05,,active
+MED000354,PAT00258,ENC001828,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",06/03/2022,2023-03-01,stopped
+MED000355,PAT00258,ENC001828,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,2019-04-24,,active
+MED000356,PAT00259,ENC001834,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2020-05-20,,active
+MED000357,PAT00259,ENC001834,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",04/22/2022,,active
+MED000358,PAT00260,ENC001842,329526,Amlodipine 5 MG,I10,Essential hypertension,2023-05-03,,active
+MED000359,PAT00260,ENC001842,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,03/01/2019,,active
+MED000360,PAT00260,ENC001842,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-03-13,,active
+MED000361,PAT00261,ENC001843,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-10-27,09/12/2021,stopped
+MED000362,PAT00261,ENC001843,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2020-04-19,,active
+MED000363,PAT00262,ENC001849,329526,Amlodipine 5 MG,I10,Essential hypertension,01/01/2021,,active
+MED000364,PAT00263,ENC001850,329526,Amlodipine 5 MG,I10,Essential hypertension,01/15/2022,05/16/2023,stopped
+MED000365,PAT00263,ENC001850,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",12/07/2021,,active
+MED000366,PAT00264,ENC001854,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-11-27,,active
+MED000367,PAT00264,ENC001854,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",11/30/2020,,active
+MED000368,PAT00265,ENC001864,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2020-12-16,05/20/2021,stopped
+MED000369,PAT00266,ENC001866,1599538,Apixaban 5 MG,I48.91,Unspecified atrial fibrillation,2022-02-03,,active
+MED000370,PAT00267,ENC001868,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-05-28,,active
+MED000371,PAT00267,ENC001868,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2021-06-03,,active
+MED000372,PAT00268,ENC001878,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,04/02/2023,,active
+MED000373,PAT00268,ENC001878,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2024-07-14,,active
+MED000374,PAT00270,ENC001890,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2020-01-13,,active
+MED000375,PAT00271,ENC001897,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",09/19/2021,,active
+MED000376,PAT00271,ENC001897,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",20201221,,active
+MED000377,PAT00272,ENC001913,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,01/05/2021,,active
+MED000378,PAT00272,ENC001913,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2024-06-04,,active
+MED000379,PAT00272,ENC001913,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,20210421,,active
+MED000380,PAT00273,ENC001918,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20201211,06/30/2021,stopped
+MED000381,PAT00273,ENC001918,849574,Naproxen 500 MG,M54.5,Low back pain,2022-03-12,,active
+MED000382,PAT00276,ENC001933,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-01-24,2019-11-23,stopped
+MED000383,PAT00276,ENC001933,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2020-10-24,,active
+MED000384,PAT00276,ENC001933,849574,Naproxen 500 MG,M54.5,Low back pain,2020-09-18,,active
+MED000385,PAT00278,ENC001952,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",20230609,,active
+MED000386,PAT00278,ENC001952,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2019-09-10,,active
+MED000387,PAT00281,ENC001972,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-07-18,20210808,stopped
+MED000388,PAT00281,ENC001972,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",01/11/2022,,active
+MED000389,PAT00282,ENC001988,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",04/20/2019,09/01/2019,stopped
+MED000390,PAT00282,ENC001988,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",05/01/2024,,active
+MED000391,PAT00282,ENC001988,849574,Naproxen 500 MG,M54.5,Low back pain,2023-07-07,2024-01-08,stopped
+MED000392,PAT00285,ENC002003,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,05/13/2022,,active
+MED000393,PAT00285,ENC002003,197806,Ibuprofen 400 MG,M54.5,Low back pain,20240530,,active
+MED000394,PAT00286,ENC002009,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2023-02-25,10/15/2024,stopped
+MED000395,PAT00286,ENC002009,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20230224,,active
+MED000396,PAT00287,ENC002015,314076,Lisinopril 10 MG,I10,Essential hypertension,2023-11-26,,active
+MED000397,PAT00287,ENC002015,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",12/07/2020,,active
+MED000398,PAT00288,ENC002029,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-09-03,,active
+MED000399,PAT00288,ENC002029,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,09/22/2020,,active
+MED000400,PAT00288,ENC002029,197806,Ibuprofen 400 MG,M54.5,Low back pain,12/25/2020,,active
+MED000401,PAT00290,ENC002041,329526,Amlodipine 5 MG,I10,Essential hypertension,20240610,2025-04-16,stopped
+MED000402,PAT00291,ENC002043,329526,Amlodipine 5 MG,I10,Essential hypertension,04/15/2020,,active
+MED000403,PAT00291,ENC002043,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-07-30,,active
+MED000404,PAT00292,ENC002047,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20240115,,active
+MED000405,PAT00293,ENC002064,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",11/01/2020,,active
+MED000406,PAT00293,ENC002064,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2023-09-07,10/01/2024,stopped
+MED000407,PAT00294,ENC002068,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-04-06,,active
+MED000408,PAT00295,ENC002080,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,11/11/2019,11/25/2020,stopped
+MED000409,PAT00295,ENC002080,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2021-03-10,,active
+MED000410,PAT00297,ENC002095,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-09-03,,active
+MED000411,PAT00299,ENC002120,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,06/18/2024,,active
+MED000412,PAT00299,ENC002120,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",20220522,,active
+MED000413,PAT00299,ENC002120,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2020-10-13,,active
+MED000414,PAT00300,ENC002128,329526,Amlodipine 5 MG,I10,Essential hypertension,06/17/2023,,active
+MED000415,PAT00301,ENC002134,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-04-01,,active
+MED000416,PAT00301,ENC002134,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2020-11-14,,active
+MED000417,PAT00302,ENC002142,329526,Amlodipine 5 MG,I10,Essential hypertension,2022-11-11,,active
+MED000418,PAT00302,ENC002142,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2023-05-09,,active
+MED000419,PAT00303,ENC002144,197806,Ibuprofen 400 MG,M54.5,Low back pain,11/30/2023,,active
+MED000420,PAT00304,ENC002157,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-06-24,20220227,stopped
+MED000421,PAT00304,ENC002157,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",06/08/2019,,active
+MED000422,PAT00305,ENC002165,314076,Lisinopril 10 MG,I10,Essential hypertension,2023-06-18,,active
+MED000423,PAT00306,ENC002169,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-10-13,,active
+MED000424,PAT00306,ENC002169,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2020-02-27,,active
+MED000425,PAT00307,ENC002181,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",11/24/2020,,active
+MED000426,PAT00307,ENC002181,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2021-05-08,07/22/2022,stopped
+MED000427,PAT00307,ENC002181,197806,Ibuprofen 400 MG,M54.5,Low back pain,10/26/2023,,active
+MED000428,PAT00309,ENC002195,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,05/05/2020,2022-04-26,stopped
+MED000429,PAT00311,ENC002214,329526,Amlodipine 5 MG,I10,Essential hypertension,20190325,,active
+MED000430,PAT00311,ENC002214,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2022-09-13,,active
+MED000431,PAT00312,ENC002223,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2022-03-10,,active
+MED000432,PAT00314,ENC002245,329526,Amlodipine 5 MG,I10,Essential hypertension,2022-09-10,,active
+MED000433,PAT00314,ENC002245,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2019-12-06,,active
+MED000434,PAT00315,ENC002247,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",01/01/2024,,active
+MED000435,PAT00316,ENC002256,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-03-08,,active
+MED000436,PAT00317,ENC002262,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2021-03-31,,active
+MED000437,PAT00318,ENC002276,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,20220812,2023-01-24,stopped
+MED000438,PAT00318,ENC002276,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,07/02/2024,,active
+MED000439,PAT00318,ENC002276,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,08/25/2022,,active
+MED000440,PAT00319,ENC002280,314076,Lisinopril 10 MG,I10,Essential hypertension,20240420,,active
+MED000441,PAT00319,ENC002280,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,07/03/2020,20220509,stopped
+MED000442,PAT00319,ENC002280,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",2021-01-17,,active
+MED000443,PAT00320,ENC002281,314076,Lisinopril 10 MG,I10,Essential hypertension,08/14/2019,,active
+MED000444,PAT00320,ENC002281,849574,Naproxen 500 MG,M54.5,Low back pain,2019-08-23,2020-04-17,stopped
+MED000445,PAT00323,ENC002310,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,04/21/2021,,active
+MED000446,PAT00324,ENC002320,197806,Ibuprofen 400 MG,M54.5,Low back pain,2019-06-27,03/08/2020,stopped
+MED000447,PAT00325,ENC002327,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2019-07-06,2020-03-21,stopped
+MED000448,PAT00325,ENC002327,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,07/30/2021,20220612,stopped
+MED000449,PAT00326,ENC002331,329526,Amlodipine 5 MG,I10,Essential hypertension,10/03/2019,,active
+MED000450,PAT00326,ENC002331,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-05-21,,active
+MED000451,PAT00326,ENC002331,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",10/31/2023,2025-03-25,stopped
+MED000452,PAT00326,ENC002331,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2021-10-20,,active
+MED000453,PAT00327,ENC002342,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-12-30,,active
+MED000454,PAT00328,ENC002347,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",12/21/2023,,active
+MED000455,PAT00329,ENC002363,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,10/22/2019,,active
+MED000456,PAT00330,ENC002370,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-12-01,,active
+MED000457,PAT00331,ENC002377,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",11/03/2022,,active
+MED000458,PAT00331,ENC002377,849574,Naproxen 500 MG,M54.5,Low back pain,07/06/2020,,active
+MED000459,PAT00332,ENC002386,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20240516,,active
+MED000460,PAT00334,ENC002406,314076,Lisinopril 10 MG,I10,Essential hypertension,20211027,,active
+MED000461,PAT00334,ENC002406,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2022-04-23,,active
+MED000462,PAT00334,ENC002406,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",11/14/2021,05/16/2022,stopped
+MED000463,PAT00335,ENC002414,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",03/01/2019,,active
+MED000464,PAT00336,ENC002421,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2021-10-06,,active
+MED000465,PAT00336,ENC002421,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2020-03-20,,active
+MED000466,PAT00338,ENC002426,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-04-22,,active
+MED000467,PAT00338,ENC002426,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",20200524,,active
+MED000468,PAT00339,ENC002433,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-06-07,,active
+MED000469,PAT00339,ENC002433,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",03/07/2023,,active
+MED000470,PAT00339,ENC002433,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,03/24/2022,20230224,stopped
+MED000471,PAT00340,ENC002436,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,06/15/2019,,active
+MED000472,PAT00340,ENC002436,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",08/25/2019,,active
+MED000473,PAT00341,ENC002446,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",12/23/2022,,active
+MED000474,PAT00341,ENC002446,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2019-02-14,,active
+MED000475,PAT00342,ENC002452,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",03/21/2020,20220315,stopped
+MED000476,PAT00342,ENC002452,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2023-09-23,,active
+MED000477,PAT00344,ENC002471,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2022-04-30,2022-12-12,stopped
+MED000478,PAT00348,ENC002507,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20201205,,active
+MED000479,PAT00348,ENC002507,197806,Ibuprofen 400 MG,M54.5,Low back pain,03/03/2021,10/09/2021,stopped
+MED000480,PAT00350,ENC002519,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,20221208,08/15/2024,stopped
+MED000481,PAT00351,ENC002521,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,20190130,,active
+MED000482,PAT00353,ENC002541,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-09-10,,active
+MED000483,PAT00356,ENC002558,197806,Ibuprofen 400 MG,M54.5,Low back pain,2024-05-27,,active
+MED000484,PAT00358,ENC002571,314076,Lisinopril 10 MG,I10,Essential hypertension,2024-01-15,,active
+MED000485,PAT00358,ENC002571,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20200708,,active
+MED000486,PAT00359,ENC002575,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-07-30,,active
+MED000487,PAT00361,ENC002590,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2023-12-14,09/07/2024,stopped
+MED000488,PAT00362,ENC002595,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2024-06-14,2026-03-21,stopped
+MED000489,PAT00363,ENC002604,197806,Ibuprofen 400 MG,M54.5,Low back pain,2021-07-03,,active
+MED000490,PAT00364,ENC002610,329526,Amlodipine 5 MG,I10,Essential hypertension,20210603,,active
+MED000491,PAT00364,ENC002610,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2020-03-04,,active
+MED000492,PAT00364,ENC002610,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,04/07/2021,,active
+MED000493,PAT00365,ENC002615,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-06-22,,active
+MED000494,PAT00365,ENC002615,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",08/29/2023,,active
+MED000495,PAT00365,ENC002615,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",20220815,,active
+MED000496,PAT00366,ENC002623,329526,Amlodipine 5 MG,I10,Essential hypertension,10/08/2021,,active
+MED000497,PAT00367,ENC002630,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2022-10-16,2023-12-08,stopped
+MED000498,PAT00368,ENC002631,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",01/04/2023,,active
+MED000499,PAT00368,ENC002631,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,02/11/2022,,active
+MED000500,PAT00369,ENC002645,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20220804,,active
+MED000501,PAT00371,ENC002654,314076,Lisinopril 10 MG,I10,Essential hypertension,20210128,,active
+MED000502,PAT00371,ENC002654,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-07-23,,active
+MED000503,PAT00372,ENC002662,314076,Lisinopril 10 MG,I10,Essential hypertension,05/10/2020,,active
+MED000504,PAT00372,ENC002662,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",01/04/2023,,active
+MED000505,PAT00374,ENC002672,314076,Lisinopril 10 MG,I10,Essential hypertension,06/16/2020,,active
+MED000506,PAT00374,ENC002672,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",03/22/2022,,active
+MED000507,PAT00374,ENC002672,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",02/24/2019,,active
+MED000508,PAT00374,ENC002672,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,02/23/2022,,active
+MED000509,PAT00375,ENC002676,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2019-06-25,,active
+MED000510,PAT00376,ENC002682,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2022-04-30,,active
+MED000511,PAT00378,ENC002690,329526,Amlodipine 5 MG,I10,Essential hypertension,20221109,,active
+MED000512,PAT00378,ENC002690,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",09/30/2021,,active
+MED000513,PAT00379,ENC002697,314076,Lisinopril 10 MG,I10,Essential hypertension,20240504,,active
+MED000514,PAT00379,ENC002697,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,20230729,,active
+MED000515,PAT00380,ENC002707,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-10-20,,active
+MED000516,PAT00380,ENC002707,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2024-03-08,,active
+MED000517,PAT00381,ENC002712,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",20190326,,active
+MED000518,PAT00381,ENC002712,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2023-09-14,,active
+MED000519,PAT00382,ENC002713,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2024-05-13,,active
+MED000520,PAT00383,ENC002718,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2020-12-22,,active
+MED000521,PAT00383,ENC002718,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,20190120,,active
+MED000522,PAT00384,ENC002725,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2023-12-01,,active
+MED000523,PAT00385,ENC002728,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20231201,,active
+MED000524,PAT00386,ENC002732,329526,Amlodipine 5 MG,I10,Essential hypertension,20210604,,active
+MED000525,PAT00387,ENC002741,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2020-10-20,,active
+MED000526,PAT00387,ENC002741,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20190403,2020-11-29,stopped
+MED000527,PAT00387,ENC002741,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",01/21/2022,,active
+MED000528,PAT00387,ENC002741,849574,Naproxen 500 MG,M54.5,Low back pain,02/03/2023,2024-04-29,stopped
+MED000529,PAT00389,ENC002752,314076,Lisinopril 10 MG,I10,Essential hypertension,2024-06-20,,active
+MED000530,PAT00389,ENC002752,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2020-03-16,,active
+MED000531,PAT00390,ENC002758,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-02-24,,active
+MED000532,PAT00393,ENC002773,314076,Lisinopril 10 MG,I10,Essential hypertension,20200520,,active
+MED000533,PAT00394,ENC002782,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,20190216,,active
+MED000534,PAT00394,ENC002782,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-01-07,20240602,stopped
+MED000535,PAT00394,ENC002782,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",20211010,,active
+MED000536,PAT00394,ENC002782,197806,Ibuprofen 400 MG,M54.5,Low back pain,20210203,,active
+MED000537,PAT00394,ENC002782,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,06/09/2019,,active
+MED000538,PAT00395,ENC002791,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2022-08-09,2023-12-09,stopped
+MED000539,PAT00396,ENC002805,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,07/05/2020,,active
+MED000540,PAT00396,ENC002805,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2023-02-19,,active
+MED000541,PAT00396,ENC002805,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-08-04,,active
+MED000542,PAT00397,ENC002807,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-01-10,2020-05-02,stopped
+MED000543,PAT00398,ENC002816,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-04-28,,active
+MED000544,PAT00398,ENC002816,849574,Naproxen 500 MG,M54.5,Low back pain,05/25/2019,2019-09-17,stopped
+MED000545,PAT00399,ENC002823,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20240322,,active
+MED000546,PAT00399,ENC002823,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,2020-12-06,,active
+MED000547,PAT00400,ENC002834,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2023-12-14,,active
+MED000548,PAT00401,ENC002844,314076,Lisinopril 10 MG,I10,Essential hypertension,08/29/2021,,active
+MED000549,PAT00402,ENC002846,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-07-17,,active
+MED000550,PAT00403,ENC002852,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,20230908,,active
+MED000551,PAT00403,ENC002852,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",20221011,2023-07-24,stopped
+MED000552,PAT00404,ENC002862,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-03-17,07/02/2021,stopped
+MED000553,PAT00405,ENC002866,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",06/20/2024,,active
+MED000554,PAT00406,ENC002880,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",01/10/2020,,active
+MED000555,PAT00406,ENC002880,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,09/21/2020,,active
+MED000556,PAT00407,ENC002887,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",09/22/2023,,active
+MED000557,PAT00409,ENC002897,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,10/23/2023,,active
+MED000558,PAT00410,ENC002903,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-06-17,,active
+MED000559,PAT00410,ENC002903,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2022-06-01,,active
+MED000560,PAT00410,ENC002903,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2022-10-20,,active
+MED000561,PAT00410,ENC002903,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2023-11-21,,active
+MED000562,PAT00411,ENC002907,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",05/18/2022,,active
+MED000563,PAT00412,ENC002908,329526,Amlodipine 5 MG,I10,Essential hypertension,11/20/2020,,active
+MED000564,PAT00412,ENC002908,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2022-03-09,,active
+MED000565,PAT00414,ENC002933,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-08-17,,active
+MED000566,PAT00417,ENC002952,849574,Naproxen 500 MG,M54.5,Low back pain,2019-10-05,,active
+MED000567,PAT00417,ENC002952,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,12/15/2019,,active
+MED000568,PAT00418,ENC002961,314076,Lisinopril 10 MG,I10,Essential hypertension,10/03/2023,,active
+MED000569,PAT00418,ENC002961,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2019-08-28,2020-04-27,stopped
+MED000570,PAT00418,ENC002961,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2022-03-10,2023-05-29,stopped
+MED000571,PAT00419,ENC002971,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,03/15/2020,,active
+MED000572,PAT00420,ENC002975,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2023-01-15,,active
+MED000573,PAT00421,ENC002978,329526,Amlodipine 5 MG,I10,Essential hypertension,20200107,,active
+MED000574,PAT00422,ENC002980,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",10/19/2020,,active
+MED000575,PAT00422,ENC002980,197806,Ibuprofen 400 MG,M54.5,Low back pain,07/07/2023,,active
+MED000576,PAT00423,ENC002988,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",06/09/2021,,active
+MED000577,PAT00426,ENC003010,314076,Lisinopril 10 MG,I10,Essential hypertension,2023-02-26,2024-12-09,stopped
+MED000578,PAT00426,ENC003010,1599538,Apixaban 5 MG,I48.91,Unspecified atrial fibrillation,09/21/2023,,active
+MED000579,PAT00427,ENC003020,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",08/04/2020,10/05/2021,stopped
+MED000580,PAT00428,ENC003027,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-03-14,,active
+MED000581,PAT00429,ENC003030,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20200107,,active
+MED000582,PAT00429,ENC003030,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",20200424,,active
+MED000583,PAT00430,ENC003041,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20230128,,active
+MED000584,PAT00430,ENC003041,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2024-06-14,,active
+MED000585,PAT00431,ENC003051,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-02-11,,active
+MED000586,PAT00431,ENC003051,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2020-02-15,,active
+MED000587,PAT00431,ENC003051,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2021-11-01,,active
+MED000588,PAT00433,ENC003061,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,2019-12-02,,active
+MED000589,PAT00434,ENC003071,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",03/18/2019,08/08/2020,stopped
+MED000590,PAT00435,ENC003072,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20200828,,active
+MED000591,PAT00435,ENC003072,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2022-10-10,,active
+MED000592,PAT00436,ENC003088,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2022-01-29,,active
+MED000593,PAT00437,ENC003095,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20191226,,active
+MED000594,PAT00437,ENC003095,849574,Naproxen 500 MG,M54.5,Low back pain,2023-02-02,,active
+MED000595,PAT00438,ENC003098,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2019-03-28,,active
+MED000596,PAT00438,ENC003098,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2020-09-12,,active
+MED000597,PAT00439,ENC003102,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-07-05,,active
+MED000598,PAT00439,ENC003102,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20190420,,active
+MED000599,PAT00440,ENC003111,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-04-29,,active
+MED000600,PAT00440,ENC003111,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20191230,,active
+MED000601,PAT00440,ENC003111,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",10/26/2019,,active
+MED000602,PAT00442,ENC003120,314076,Lisinopril 10 MG,I10,Essential hypertension,2023-07-26,06/18/2025,stopped
+MED000603,PAT00442,ENC003120,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",09/29/2020,,active
+MED000604,PAT00442,ENC003120,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",20230808,,active
+MED000605,PAT00442,ENC003120,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2019-09-12,,active
+MED000606,PAT00443,ENC003125,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-12-14,,active
+MED000607,PAT00443,ENC003125,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",03/27/2023,,active
+MED000608,PAT00444,ENC003132,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,2022-01-01,,active
+MED000609,PAT00445,ENC003135,197806,Ibuprofen 400 MG,M54.5,Low back pain,12/18/2019,2020-07-11,stopped
+MED000610,PAT00446,ENC003140,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2019-03-06,,active
+MED000611,PAT00447,ENC003153,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-07-18,,active
+MED000612,PAT00448,ENC003157,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,10/16/2019,,active
+MED000613,PAT00452,ENC003202,314076,Lisinopril 10 MG,I10,Essential hypertension,2023-03-03,,active
+MED000614,PAT00452,ENC003202,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-08-22,,active
+MED000615,PAT00453,ENC003208,314076,Lisinopril 10 MG,I10,Essential hypertension,20220610,,active
+MED000616,PAT00453,ENC003208,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2022-06-06,,active
+MED000617,PAT00454,ENC003212,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,2021-11-25,,active
+MED000618,PAT00455,ENC003216,329526,Amlodipine 5 MG,I10,Essential hypertension,2023-12-24,,active
+MED000619,PAT00455,ENC003216,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2020-04-14,2020-08-20,stopped
+MED000620,PAT00456,ENC003223,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2024-05-26,,active
+MED000621,PAT00456,ENC003223,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",06/06/2022,,active
+MED000622,PAT00457,ENC003225,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20200506,2021-05-29,stopped
+MED000623,PAT00457,ENC003225,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2019-08-02,,active
+MED000624,PAT00458,ENC003232,314076,Lisinopril 10 MG,I10,Essential hypertension,08/03/2022,07/19/2023,stopped
+MED000625,PAT00460,ENC003245,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-07-21,,active
+MED000626,PAT00460,ENC003245,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,12/14/2023,,active
+MED000627,PAT00460,ENC003245,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2022-02-17,,active
+MED000628,PAT00460,ENC003245,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2020-06-17,2022-02-13,stopped
+MED000629,PAT00461,ENC003247,314076,Lisinopril 10 MG,I10,Essential hypertension,20240704,2025-04-06,stopped
+MED000630,PAT00461,ENC003247,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,2021-06-07,2022-02-04,stopped
+MED000631,PAT00463,ENC003252,849574,Naproxen 500 MG,M54.5,Low back pain,02/11/2019,,active
+MED000632,PAT00465,ENC003266,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2021-12-25,07/21/2023,stopped
+MED000633,PAT00467,ENC003271,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2020-08-03,2021-07-17,stopped
+MED000634,PAT00467,ENC003271,849574,Naproxen 500 MG,M54.5,Low back pain,2021-04-01,,active
+MED000635,PAT00468,ENC003274,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2021-08-21,20221111,stopped
+MED000636,PAT00471,ENC003290,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2021-07-09,05/12/2022,stopped
+MED000637,PAT00472,ENC003294,329526,Amlodipine 5 MG,I10,Essential hypertension,20230721,,active
+MED000638,PAT00472,ENC003294,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2023-07-06,,active
+MED000639,PAT00473,ENC003304,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20240114,20250722,stopped
+MED000640,PAT00474,ENC003310,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-12-04,,active
+MED000641,PAT00474,ENC003310,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20210530,,active
+MED000642,PAT00474,ENC003310,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20240105,2024-10-11,stopped
+MED000643,PAT00475,ENC003313,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2024-02-12,07/09/2025,stopped
+MED000644,PAT00475,ENC003313,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2022-03-30,,active
+MED000645,PAT00476,ENC003320,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,10/31/2022,,active
+MED000646,PAT00477,ENC003325,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2023-03-30,06/29/2024,stopped
+MED000647,PAT00477,ENC003325,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,06/03/2021,,active
+MED000648,PAT00478,ENC003332,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",20200114,11/03/2020,stopped
+MED000649,PAT00479,ENC003343,329526,Amlodipine 5 MG,I10,Essential hypertension,2022-05-27,,active
+MED000650,PAT00479,ENC003343,1599538,Apixaban 5 MG,I48.91,Unspecified atrial fibrillation,01/09/2021,2022-07-21,stopped
+MED000651,PAT00480,ENC003352,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2022-11-24,,active
+MED000652,PAT00481,ENC003355,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2019-07-28,2021-02-14,stopped
+MED000653,PAT00482,ENC003365,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2022-09-16,,active
+MED000654,PAT00483,ENC003371,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",05/11/2022,,active
+MED000655,PAT00484,ENC003373,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2022-11-22,2023-12-27,stopped
+MED000656,PAT00485,ENC003380,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20211202,,active
+MED000657,PAT00486,ENC003391,849574,Naproxen 500 MG,M54.5,Low back pain,2020-04-22,,active
+MED000658,PAT00487,ENC003401,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",07/14/2022,,active
+MED000659,PAT00488,ENC003409,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,05/02/2023,,active
+MED000660,PAT00489,ENC003415,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2023-05-09,2025-03-12,stopped
+MED000661,PAT00490,ENC003421,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-11-02,,active
+MED000662,PAT00490,ENC003421,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-04-16,,active
+MED000663,PAT00490,ENC003421,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2022-10-09,,active
+MED000664,PAT00490,ENC003421,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2019-12-17,,active
+MED000665,PAT00492,ENC003442,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2021-12-28,,active
+MED000666,PAT00493,ENC003445,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-10-30,,active
+MED000667,PAT00493,ENC003445,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2020-07-11,,active
+MED000668,PAT00493,ENC003445,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,2019-12-19,,active
+MED000669,PAT00494,ENC003454,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,20220324,,active
+MED000670,PAT00495,ENC003457,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",2019-03-26,,active
+MED000671,PAT00496,ENC003462,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,03/14/2022,,active
+MED000672,PAT00496,ENC003462,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",01/04/2019,20191105,stopped
+MED000673,PAT00496,ENC003462,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",05/22/2024,,active
+MED000674,PAT00496,ENC003462,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,06/14/2024,,active
+MED000675,PAT00496,ENC003462,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",10/30/2019,2021-08-03,stopped
+MED000676,PAT00497,ENC003475,314076,Lisinopril 10 MG,I10,Essential hypertension,02/05/2021,,active
+MED000677,PAT00498,ENC003477,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",10/29/2022,,active
+MED000678,PAT00499,ENC003480,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-09-14,,active
+MED000679,PAT00499,ENC003480,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2020-01-28,,active
+MED000680,PAT00502,ENC003498,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20211117,,active
+MED000681,PAT00502,ENC003498,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2021-12-17,,active
+MED000682,PAT00502,ENC003498,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2023-04-06,20240418,stopped
+MED000683,PAT00502,ENC003498,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2022-07-15,,active
+MED000684,PAT00503,ENC003508,314076,Lisinopril 10 MG,I10,Essential hypertension,11/18/2022,2024-02-03,stopped
+MED000685,PAT00503,ENC003508,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20200710,,active
+MED000686,PAT00503,ENC003508,197806,Ibuprofen 400 MG,M54.5,Low back pain,10/06/2021,,active
+MED000687,PAT00504,ENC003514,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,20210324,,active
+MED000688,PAT00506,ENC003531,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20230428,2024-11-01,stopped
+MED000689,PAT00506,ENC003531,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",02/17/2023,,active
+MED000690,PAT00506,ENC003531,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2021-04-17,10/03/2022,stopped
+MED000691,PAT00508,ENC003546,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",08/25/2021,,active
+MED000692,PAT00510,ENC003568,329526,Amlodipine 5 MG,I10,Essential hypertension,2022-12-25,,active
+MED000693,PAT00511,ENC003574,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2020-07-02,,active
+MED000694,PAT00512,ENC003578,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2024-04-23,20260201,stopped
+MED000695,PAT00512,ENC003578,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",02/01/2021,,active
+MED000696,PAT00512,ENC003578,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",08/04/2023,,active
+MED000697,PAT00513,ENC003581,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,20220501,,active
+MED000698,PAT00513,ENC003581,197806,Ibuprofen 400 MG,M54.5,Low back pain,08/03/2020,,active
+MED000699,PAT00514,ENC003586,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",02/22/2022,,active
+MED000700,PAT00514,ENC003586,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2021-12-28,,active
+MED000701,PAT00515,ENC003589,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-08-20,,active
+MED000702,PAT00515,ENC003589,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20230807,,active
+MED000703,PAT00517,ENC003599,314076,Lisinopril 10 MG,I10,Essential hypertension,20220501,,active
+MED000704,PAT00517,ENC003599,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2023-04-28,,active
+MED000705,PAT00517,ENC003599,197806,Ibuprofen 400 MG,M54.5,Low back pain,04/27/2021,,active
+MED000706,PAT00518,ENC003607,849574,Naproxen 500 MG,M54.5,Low back pain,2023-10-31,,active
+MED000707,PAT00519,ENC003611,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",08/16/2023,,active
+MED000708,PAT00520,ENC003629,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-08-22,,active
+MED000709,PAT00520,ENC003629,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,2021-03-18,,active
+MED000710,PAT00522,ENC003643,329526,Amlodipine 5 MG,I10,Essential hypertension,20190618,,active
+MED000711,PAT00522,ENC003643,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-02-24,,active
+MED000712,PAT00522,ENC003643,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20221231,,active
+MED000713,PAT00524,ENC003660,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",07/13/2023,2024-03-04,stopped
+MED000714,PAT00524,ENC003660,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",04/19/2019,08/12/2019,stopped
+MED000715,PAT00525,ENC003661,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2021-05-06,,active
+MED000716,PAT00526,ENC003664,314076,Lisinopril 10 MG,I10,Essential hypertension,04/07/2022,,active
+MED000717,PAT00526,ENC003664,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,04/07/2019,,active
+MED000718,PAT00526,ENC003664,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",07/30/2021,,active
+MED000719,PAT00527,ENC003667,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",06/11/2021,,active
+MED000720,PAT00527,ENC003667,197806,Ibuprofen 400 MG,M54.5,Low back pain,11/04/2020,,active
+MED000721,PAT00528,ENC003680,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2023-05-07,,active
+MED000722,PAT00529,ENC003688,314076,Lisinopril 10 MG,I10,Essential hypertension,20190502,,active
+MED000723,PAT00529,ENC003688,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20230109,,active
+MED000724,PAT00529,ENC003688,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",20230911,,active
+MED000725,PAT00529,ENC003688,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",09/17/2022,2023-08-03,stopped
+MED000726,PAT00530,ENC003704,329526,Amlodipine 5 MG,I10,Essential hypertension,06/22/2019,,active
+MED000727,PAT00530,ENC003704,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-04-06,,active
+MED000728,PAT00530,ENC003704,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2023-03-15,09/30/2024,stopped
+MED000729,PAT00531,ENC003710,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2023-04-14,,active
+MED000730,PAT00531,ENC003710,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2021-02-11,,active
+MED000731,PAT00531,ENC003710,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2022-12-12,2023-08-14,stopped
+MED000732,PAT00532,ENC003721,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-07-07,,active
+MED000733,PAT00532,ENC003721,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2023-03-08,,active
+MED000734,PAT00533,ENC003725,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2024-02-28,,active
+MED000735,PAT00533,ENC003725,197806,Ibuprofen 400 MG,M54.5,Low back pain,02/05/2020,,active
+MED000736,PAT00534,ENC003728,314076,Lisinopril 10 MG,I10,Essential hypertension,20220220,,active
+MED000737,PAT00534,ENC003728,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-04-17,,active
+MED000738,PAT00534,ENC003728,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20190219,,active
+MED000739,PAT00534,ENC003728,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2022-09-24,,active
+MED000740,PAT00534,ENC003728,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",10/04/2019,,active
+MED000741,PAT00535,ENC003734,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-02-01,,active
+MED000742,PAT00535,ENC003734,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,2020-06-01,,active
+MED000743,PAT00536,ENC003742,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2020-01-13,10/26/2021,stopped
+MED000744,PAT00536,ENC003742,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20230315,,active
+MED000745,PAT00536,ENC003742,849574,Naproxen 500 MG,M54.5,Low back pain,2022-05-07,,active
+MED000746,PAT00538,ENC003755,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",01/04/2020,,active
+MED000747,PAT00539,ENC003759,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-07-01,,active
+MED000748,PAT00540,ENC003776,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,01/07/2019,,active
+MED000749,PAT00540,ENC003776,849574,Naproxen 500 MG,M54.5,Low back pain,2020-04-12,,active
+MED000750,PAT00541,ENC003782,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-02-17,,active
+MED000751,PAT00541,ENC003782,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-12-11,,active
+MED000752,PAT00541,ENC003782,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",20230610,,active
+MED000753,PAT00541,ENC003782,849574,Naproxen 500 MG,M54.5,Low back pain,2020-11-11,01/17/2022,stopped
+MED000754,PAT00541,ENC003782,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2019-06-02,07/06/2020,stopped
+MED000755,PAT00543,ENC003802,314076,Lisinopril 10 MG,I10,Essential hypertension,04/20/2022,,active
+MED000756,PAT00544,ENC003806,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,12/15/2021,,active
+MED000757,PAT00545,ENC003813,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-02-06,,active
+MED000758,PAT00547,ENC003819,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",20210830,,active
+MED000759,PAT00548,ENC003825,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-05-11,,active
+MED000760,PAT00548,ENC003825,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2020-08-12,,active
+MED000761,PAT00548,ENC003825,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,11/30/2022,,active
+MED000762,PAT00549,ENC003832,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2022-09-06,,active
+MED000763,PAT00549,ENC003832,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-01-08,2024-04-15,stopped
+MED000764,PAT00550,ENC003835,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2022-01-01,,active
+MED000765,PAT00551,ENC003836,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2020-04-21,,active
+MED000766,PAT00555,ENC003876,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2019-07-20,,active
+MED000767,PAT00556,ENC003879,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-02-19,,active
+MED000768,PAT00556,ENC003879,197806,Ibuprofen 400 MG,M54.5,Low back pain,2024-06-06,2025-11-06,stopped
+MED000769,PAT00557,ENC003885,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-08-30,,active
+MED000770,PAT00557,ENC003885,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20230725,,active
+MED000771,PAT00557,ENC003885,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,07/30/2023,,active
+MED000772,PAT00558,ENC003886,329526,Amlodipine 5 MG,I10,Essential hypertension,2024-01-18,,active
+MED000773,PAT00558,ENC003886,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2022-12-17,2024-11-19,stopped
+MED000774,PAT00559,ENC003894,314076,Lisinopril 10 MG,I10,Essential hypertension,08/10/2021,,active
+MED000775,PAT00559,ENC003894,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",06/19/2020,,active
+MED000776,PAT00560,ENC003903,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-11-05,,active
+MED000777,PAT00560,ENC003903,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",11/19/2023,,active
+MED000778,PAT00560,ENC003903,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20221002,2024-08-18,stopped
+MED000779,PAT00560,ENC003903,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,09/11/2019,,active
+MED000780,PAT00561,ENC003905,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,01/19/2019,,active
+MED000781,PAT00561,ENC003905,849574,Naproxen 500 MG,M54.5,Low back pain,20190324,,active
+MED000782,PAT00562,ENC003910,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,03/20/2024,,active
+MED000783,PAT00562,ENC003910,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",20210206,2022-06-01,stopped
+MED000784,PAT00562,ENC003910,849574,Naproxen 500 MG,M54.5,Low back pain,20220613,,active
+MED000785,PAT00563,ENC003911,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",11/25/2019,,active
+MED000786,PAT00563,ENC003911,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",20201008,2021-10-24,stopped
+MED000787,PAT00563,ENC003911,849574,Naproxen 500 MG,M54.5,Low back pain,06/10/2020,,active
+MED000788,PAT00565,ENC003924,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-08-29,,active
+MED000789,PAT00565,ENC003924,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,01/20/2023,,active
+MED000790,PAT00566,ENC003937,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2023-01-06,,active
+MED000791,PAT00568,ENC003949,314076,Lisinopril 10 MG,I10,Essential hypertension,09/03/2020,,active
+MED000792,PAT00568,ENC003949,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-08-16,,active
+MED000793,PAT00568,ENC003949,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2023-10-10,,active
+MED000794,PAT00568,ENC003949,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,2023-11-23,,active
+MED000795,PAT00569,ENC003956,314076,Lisinopril 10 MG,I10,Essential hypertension,20211023,,active
+MED000796,PAT00569,ENC003956,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2024-05-22,,active
+MED000797,PAT00571,ENC003973,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",07/19/2022,,active
+MED000798,PAT00571,ENC003973,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,20231201,,active
+MED000799,PAT00571,ENC003973,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2022-07-08,03/29/2023,stopped
+MED000800,PAT00571,ENC003973,197806,Ibuprofen 400 MG,M54.5,Low back pain,20210108,2021-12-11,stopped
+MED000801,PAT00572,ENC003978,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-05-25,,active
+MED000802,PAT00572,ENC003978,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2021-02-18,,active
+MED000803,PAT00572,ENC003978,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,01/13/2021,,active
+MED000804,PAT00573,ENC003988,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2024-05-31,,active
+MED000805,PAT00575,ENC004002,329526,Amlodipine 5 MG,I10,Essential hypertension,07/03/2019,,active
+MED000806,PAT00575,ENC004002,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",20220109,,active
+MED000807,PAT00575,ENC004002,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2023-10-01,2025-01-27,stopped
+MED000808,PAT00576,ENC004012,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-04-30,20220825,stopped
+MED000809,PAT00576,ENC004012,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",08/15/2023,,active
+MED000810,PAT00576,ENC004012,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",20200109,,active
+MED000811,PAT00576,ENC004012,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2024-02-14,,active
+MED000812,PAT00577,ENC004026,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2019-11-24,10/16/2021,stopped
+MED000813,PAT00578,ENC004033,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-04-14,,active
+MED000814,PAT00578,ENC004033,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",10/28/2021,,active
+MED000815,PAT00579,ENC004042,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",09/29/2021,,active
+MED000816,PAT00579,ENC004042,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20230511,,active
+MED000817,PAT00580,ENC004050,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-09-06,,active
+MED000818,PAT00580,ENC004050,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",10/06/2019,,active
+MED000819,PAT00580,ENC004050,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2024-06-06,,active
+MED000820,PAT00580,ENC004050,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,02/11/2023,,active
+MED000821,PAT00581,ENC004055,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-09-28,,active
+MED000822,PAT00581,ENC004055,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2024-01-31,,active
+MED000823,PAT00582,ENC004066,849574,Naproxen 500 MG,M54.5,Low back pain,2023-12-07,,active
+MED000824,PAT00585,ENC004092,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",06/04/2019,,active
+MED000825,PAT00586,ENC004104,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20220912,,active
+MED000826,PAT00587,ENC004114,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20230816,20250304,stopped
+MED000827,PAT00588,ENC004117,197806,Ibuprofen 400 MG,M54.5,Low back pain,2020-12-04,,active
+MED000828,PAT00589,ENC004120,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2023-09-11,,active
+MED000829,PAT00591,ENC004124,314076,Lisinopril 10 MG,I10,Essential hypertension,20240423,2025-12-08,stopped
+MED000830,PAT00591,ENC004124,1599538,Apixaban 5 MG,I48.91,Unspecified atrial fibrillation,20211130,,active
+MED000831,PAT00592,ENC004128,329526,Amlodipine 5 MG,I10,Essential hypertension,20231206,02/14/2025,stopped
+MED000832,PAT00592,ENC004128,849574,Naproxen 500 MG,M54.5,Low back pain,2023-12-25,,active
+MED000833,PAT00593,ENC004135,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2023-12-20,,active
+MED000834,PAT00594,ENC004145,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,02/28/2020,,active
+MED000835,PAT00594,ENC004145,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",11/28/2021,,active
+MED000836,PAT00594,ENC004145,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",20211130,,active
+MED000837,PAT00594,ENC004145,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2022-01-20,,active
+MED000838,PAT00595,ENC004150,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",11/18/2021,,active
+MED000839,PAT00595,ENC004150,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,20200212,,active
+MED000840,PAT00596,ENC004155,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-01-19,,active
+MED000841,PAT00596,ENC004155,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,20190811,,active
+MED000842,PAT00598,ENC004165,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",05/28/2023,,active
+MED000843,PAT00599,ENC004175,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2021-07-24,,active
+MED000844,PAT00599,ENC004175,849574,Naproxen 500 MG,M54.5,Low back pain,11/03/2021,2023-08-26,stopped
+MED000845,PAT00599,ENC004175,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2021-04-02,,active
+MED000846,PAT00600,ENC004183,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-09-22,07/30/2021,stopped
+MED000847,PAT00600,ENC004183,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2024-04-28,,active
+MED000848,PAT00600,ENC004183,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2020-09-06,,active
+MED000849,PAT00600,ENC004183,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",02/06/2024,2025-04-04,stopped
+MED000850,PAT00600,ENC004183,1599538,Apixaban 5 MG,I48.91,Unspecified atrial fibrillation,2020-07-14,,active
+MED000851,PAT00600,ENC004183,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2022-11-20,,active
+MED000852,PAT00601,ENC004192,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",03/01/2022,,active
+MED000853,PAT00601,ENC004192,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",06/03/2019,,active
+MED000854,PAT00601,ENC004192,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,01/18/2024,,active
+MED000855,PAT00602,ENC004198,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",20220421,,active
+MED000856,PAT00603,ENC004199,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2020-11-09,,active
+MED000857,PAT00603,ENC004199,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2023-11-15,,active
+MED000858,PAT00605,ENC004211,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-08-13,,active
+MED000859,PAT00605,ENC004211,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",07/29/2019,12/24/2020,stopped
+MED000860,PAT00606,ENC004222,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-11-29,,active
+MED000861,PAT00606,ENC004222,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-08-05,,active
+MED000862,PAT00606,ENC004222,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-02-21,2024-08-09,stopped
+MED000863,PAT00609,ENC004245,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-11-06,,active
+MED000864,PAT00609,ENC004245,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2019-07-11,,active
+MED000865,PAT00609,ENC004245,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20200502,,active
+MED000866,PAT00609,ENC004245,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2019-05-02,,active
+MED000867,PAT00610,ENC004251,329526,Amlodipine 5 MG,I10,Essential hypertension,2022-10-02,,active
+MED000868,PAT00610,ENC004251,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-09-29,,active
+MED000869,PAT00611,ENC004267,329526,Amlodipine 5 MG,I10,Essential hypertension,08/06/2022,,active
+MED000870,PAT00613,ENC004275,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2024-02-26,,active
+MED000871,PAT00614,ENC004289,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,20190213,,active
+MED000872,PAT00615,ENC004292,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-01-20,,active
+MED000873,PAT00615,ENC004292,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2021-08-08,,active
+MED000874,PAT00616,ENC004306,314076,Lisinopril 10 MG,I10,Essential hypertension,20240607,,active
+MED000875,PAT00616,ENC004306,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2020-11-20,,active
+MED000876,PAT00617,ENC004316,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20221124,,active
+MED000877,PAT00618,ENC004323,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-02-06,,active
+MED000878,PAT00619,ENC004326,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20240501,,active
+MED000879,PAT00620,ENC004330,329526,Amlodipine 5 MG,I10,Essential hypertension,02/27/2020,,active
+MED000880,PAT00621,ENC004335,329526,Amlodipine 5 MG,I10,Essential hypertension,06/04/2022,,active
+MED000881,PAT00621,ENC004335,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20200410,,active
+MED000882,PAT00621,ENC004335,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2023-09-28,,active
+MED000883,PAT00622,ENC004338,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-02-26,2022-01-31,stopped
+MED000884,PAT00623,ENC004341,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-01-19,,active
+MED000885,PAT00623,ENC004341,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2024-05-26,,active
+MED000886,PAT00624,ENC004348,314076,Lisinopril 10 MG,I10,Essential hypertension,12/05/2020,,active
+MED000887,PAT00625,ENC004351,329526,Amlodipine 5 MG,I10,Essential hypertension,04/06/2022,,active
+MED000888,PAT00625,ENC004351,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,10/09/2022,,active
+MED000889,PAT00625,ENC004351,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-06-20,,active
+MED000890,PAT00626,ENC004360,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",04/23/2019,,active
+MED000891,PAT00627,ENC004369,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2023-11-10,2024-11-19,stopped
+MED000892,PAT00627,ENC004369,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2022-01-24,,active
+MED000893,PAT00630,ENC004388,329526,Amlodipine 5 MG,I10,Essential hypertension,09/19/2023,,active
+MED000894,PAT00631,ENC004393,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2023-05-08,,active
+MED000895,PAT00631,ENC004393,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2022-05-01,04/29/2024,stopped
+MED000896,PAT00634,ENC004431,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20240521,,active
+MED000897,PAT00635,ENC004438,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2020-06-28,,active
+MED000898,PAT00636,ENC004450,329526,Amlodipine 5 MG,I10,Essential hypertension,2024-03-28,,active
+MED000899,PAT00636,ENC004450,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",20210122,,active
+MED000900,PAT00636,ENC004450,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,20200829,2022-08-17,stopped
+MED000901,PAT00638,ENC004463,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-01-22,,active
+MED000902,PAT00639,ENC004470,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2023-12-03,,active
+MED000903,PAT00639,ENC004470,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2021-04-29,,active
+MED000904,PAT00640,ENC004477,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-08-01,,active
+MED000905,PAT00640,ENC004477,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2020-04-20,,active
+MED000906,PAT00641,ENC004492,329526,Amlodipine 5 MG,I10,Essential hypertension,12/16/2023,,active
+MED000907,PAT00641,ENC004492,849574,Naproxen 500 MG,M54.5,Low back pain,06/06/2024,2025-05-25,stopped
+MED000908,PAT00641,ENC004492,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2020-07-06,,active
+MED000909,PAT00642,ENC004498,314076,Lisinopril 10 MG,I10,Essential hypertension,2024-06-07,,active
+MED000910,PAT00642,ENC004498,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,20191222,20210520,stopped
+MED000911,PAT00642,ENC004498,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2019-10-12,,active
+MED000912,PAT00643,ENC004514,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",06/07/2021,,active
+MED000913,PAT00644,ENC004517,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-12-10,,active
+MED000914,PAT00645,ENC004528,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20210515,2023-02-20,stopped
+MED000915,PAT00645,ENC004528,197806,Ibuprofen 400 MG,M54.5,Low back pain,07/05/2022,,active
+MED000916,PAT00646,ENC004537,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2020-01-28,11/29/2021,stopped
+MED000917,PAT00647,ENC004546,329526,Amlodipine 5 MG,I10,Essential hypertension,05/03/2021,2022-12-18,stopped
+MED000918,PAT00648,ENC004553,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",2022-06-11,,active
+MED000919,PAT00649,ENC004555,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20220722,,active
+MED000920,PAT00650,ENC004556,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,03/20/2023,2024-09-26,stopped
+MED000921,PAT00650,ENC004556,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",06/05/2023,,active
+MED000922,PAT00651,ENC004568,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",06/01/2019,,active
+MED000923,PAT00651,ENC004568,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,09/04/2022,,active
+MED000924,PAT00652,ENC004576,197806,Ibuprofen 400 MG,M54.5,Low back pain,2021-01-05,,active
+MED000925,PAT00653,ENC004580,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-12-03,2022-01-01,stopped
+MED000926,PAT00653,ENC004580,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20211123,,active
+MED000927,PAT00654,ENC004596,314076,Lisinopril 10 MG,I10,Essential hypertension,2021-02-05,,active
+MED000928,PAT00654,ENC004596,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2023-03-30,,active
+MED000929,PAT00655,ENC004601,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-10-16,20240704,stopped
+MED000930,PAT00656,ENC004615,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-12-19,2022-09-28,stopped
+MED000931,PAT00656,ENC004615,849574,Naproxen 500 MG,M54.5,Low back pain,06/13/2024,,active
+MED000932,PAT00657,ENC004618,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",09/29/2022,,active
+MED000933,PAT00659,ENC004635,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2022-02-05,,active
+MED000934,PAT00661,ENC004648,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2019-06-17,,active
+MED000935,PAT00662,ENC004666,314076,Lisinopril 10 MG,I10,Essential hypertension,11/28/2022,,active
+MED000936,PAT00662,ENC004666,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",10/10/2020,,active
+MED000937,PAT00663,ENC004670,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2020-04-07,,active
+MED000938,PAT00663,ENC004670,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-07-18,,active
+MED000939,PAT00664,ENC004676,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2023-08-01,,active
+MED000940,PAT00665,ENC004682,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2020-11-03,,active
+MED000941,PAT00668,ENC004713,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",03/26/2020,,active
+MED000942,PAT00668,ENC004713,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",03/27/2019,,active
+MED000943,PAT00670,ENC004723,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20210620,,active
+MED000944,PAT00671,ENC004738,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",06/17/2019,,active
+MED000945,PAT00674,ENC004753,1599538,Apixaban 5 MG,I48.91,Unspecified atrial fibrillation,2022-04-29,10/10/2022,stopped
+MED000946,PAT00674,ENC004753,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",09/27/2019,06/29/2020,stopped
+MED000947,PAT00675,ENC004757,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2020-05-02,2022-03-27,stopped
+MED000948,PAT00676,ENC004761,329526,Amlodipine 5 MG,I10,Essential hypertension,2021-11-22,,active
+MED000949,PAT00676,ENC004761,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2019-07-16,20210410,stopped
+MED000950,PAT00676,ENC004761,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-12-10,10/12/2024,stopped
+MED000951,PAT00676,ENC004761,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,09/21/2019,,active
+MED000952,PAT00678,ENC004778,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",09/16/2021,,active
+MED000953,PAT00680,ENC004802,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",04/25/2024,,active
+MED000954,PAT00680,ENC004802,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",06/27/2024,,active
+MED000955,PAT00680,ENC004802,1599538,Apixaban 5 MG,I48.91,Unspecified atrial fibrillation,2021-04-17,,active
+MED000956,PAT00681,ENC004805,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2020-07-21,,active
+MED000957,PAT00683,ENC004817,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",04/25/2019,,active
+MED000958,PAT00684,ENC004826,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",12/24/2022,,active
+MED000959,PAT00685,ENC004832,329526,Amlodipine 5 MG,I10,Essential hypertension,09/26/2021,2023-03-31,stopped
+MED000960,PAT00685,ENC004832,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",03/16/2020,,active
+MED000961,PAT00685,ENC004832,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,2022-10-14,2023-11-16,stopped
+MED000962,PAT00685,ENC004832,197806,Ibuprofen 400 MG,M54.5,Low back pain,2023-02-21,,active
+MED000963,PAT00686,ENC004837,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2019-08-19,,active
+MED000964,PAT00688,ENC004854,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20240625,,active
+MED000965,PAT00688,ENC004854,849574,Naproxen 500 MG,M54.5,Low back pain,11/11/2022,,active
+MED000966,PAT00689,ENC004867,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2023-04-20,,active
+MED000967,PAT00689,ENC004867,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",07/08/2021,,active
+MED000968,PAT00690,ENC004868,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-03-21,2020-06-08,stopped
+MED000969,PAT00690,ENC004868,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2022-11-29,,active
+MED000970,PAT00691,ENC004874,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2021-11-08,,active
+MED000971,PAT00691,ENC004874,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",12/30/2020,2022-01-17,stopped
+MED000972,PAT00691,ENC004874,849574,Naproxen 500 MG,M54.5,Low back pain,04/29/2021,,active
+MED000973,PAT00692,ENC004886,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-05-03,,active
+MED000974,PAT00693,ENC004888,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,20200629,,active
+MED000975,PAT00694,ENC004890,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20221026,,active
+MED000976,PAT00694,ENC004890,197806,Ibuprofen 400 MG,M54.5,Low back pain,2020-05-19,,active
+MED000977,PAT00695,ENC004902,314076,Lisinopril 10 MG,I10,Essential hypertension,10/29/2021,,active
+MED000978,PAT00695,ENC004902,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2019-01-16,,active
+MED000979,PAT00696,ENC004914,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2023-05-27,,active
+MED000980,PAT00699,ENC004939,197806,Ibuprofen 400 MG,M54.5,Low back pain,20230830,,active
+MED000981,PAT00700,ENC004951,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-01-21,,active
+MED000982,PAT00700,ENC004951,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",09/19/2019,,active
+MED000983,PAT00701,ENC004964,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-02-15,,active
+MED000984,PAT00702,ENC004965,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",20240224,2025-06-30,stopped
+MED000985,PAT00702,ENC004965,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2023-05-26,2024-11-02,stopped
+MED000986,PAT00702,ENC004965,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2021-03-20,,active
+MED000987,PAT00704,ENC004984,314076,Lisinopril 10 MG,I10,Essential hypertension,12/19/2023,,active
+MED000988,PAT00704,ENC004984,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-03-31,,active
+MED000989,PAT00704,ENC004984,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20210131,,active
+MED000990,PAT00704,ENC004984,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2019-09-15,,active
+MED000991,PAT00704,ENC004984,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2023-03-26,,active
+MED000992,PAT00704,ENC004984,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,20230926,,active
+MED000993,PAT00704,ENC004984,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2019-09-24,,active
+MED000994,PAT00705,ENC004996,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",20220318,,active
+MED000995,PAT00705,ENC004996,197806,Ibuprofen 400 MG,M54.5,Low back pain,10/22/2019,,active
+MED000996,PAT00706,ENC005003,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",06/08/2022,,active
+MED000997,PAT00706,ENC005003,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2020-09-02,,active
+MED000998,PAT00708,ENC005016,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2020-07-27,,active
+MED000999,PAT00708,ENC005016,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20210623,20221204,stopped
+MED001000,PAT00708,ENC005016,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",08/22/2020,05/26/2022,stopped
+MED001001,PAT00708,ENC005016,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,2020-07-05,,active
+MED001002,PAT00709,ENC005020,314076,Lisinopril 10 MG,I10,Essential hypertension,10/14/2021,,active
+MED001003,PAT00710,ENC005024,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2023-08-06,,active
+MED001004,PAT00710,ENC005024,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",2020-04-21,,active
+MED001005,PAT00711,ENC005034,849574,Naproxen 500 MG,M54.5,Low back pain,02/03/2019,,active
+MED001006,PAT00712,ENC005035,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",10/22/2020,,active
+MED001007,PAT00712,ENC005035,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-12-11,20210901,stopped
+MED001008,PAT00714,ENC005056,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2022-08-01,,active
+MED001009,PAT00715,ENC005065,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2019-04-30,,active
+MED001010,PAT00716,ENC005068,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2021-02-09,,active
+MED001011,PAT00717,ENC005075,329526,Amlodipine 5 MG,I10,Essential hypertension,2024-01-13,20250226,stopped
+MED001012,PAT00718,ENC005081,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2024-06-06,2025-08-05,stopped
+MED001013,PAT00718,ENC005081,849574,Naproxen 500 MG,M54.5,Low back pain,2023-01-25,,active
+MED001014,PAT00719,ENC005090,329526,Amlodipine 5 MG,I10,Essential hypertension,2019-08-03,,active
+MED001015,PAT00720,ENC005099,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",10/26/2022,,active
+MED001016,PAT00720,ENC005099,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,12/26/2020,,active
+MED001017,PAT00721,ENC005107,314076,Lisinopril 10 MG,I10,Essential hypertension,20240402,04/16/2025,stopped
+MED001018,PAT00721,ENC005107,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",06/24/2022,,active
+MED001019,PAT00722,ENC005115,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",03/16/2020,,active
+MED001020,PAT00723,ENC005119,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,05/09/2021,,active
+MED001021,PAT00725,ENC005142,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-11-16,,active
+MED001022,PAT00725,ENC005142,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",20221014,2024-01-01,stopped
+MED001023,PAT00725,ENC005142,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,10/07/2023,07/14/2025,stopped
+MED001024,PAT00726,ENC005147,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2021-12-13,,active
+MED001025,PAT00726,ENC005147,849574,Naproxen 500 MG,M54.5,Low back pain,2023-05-24,,active
+MED001026,PAT00728,ENC005156,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-06-02,,active
+MED001027,PAT00729,ENC005169,314076,Lisinopril 10 MG,I10,Essential hypertension,20190822,2019-12-14,stopped
+MED001028,PAT00730,ENC005173,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",04/06/2022,,active
+MED001029,PAT00730,ENC005173,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,2022-07-27,,active
+MED001030,PAT00731,ENC005178,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2023-05-29,,active
+MED001031,PAT00732,ENC005191,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",04/10/2019,,active
+MED001032,PAT00732,ENC005191,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",2020-06-19,,active
+MED001033,PAT00733,ENC005197,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2024-04-02,20250120,stopped
+MED001034,PAT00733,ENC005197,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2023-10-05,,active
+MED001035,PAT00734,ENC005204,314076,Lisinopril 10 MG,I10,Essential hypertension,20230116,20240409,stopped
+MED001036,PAT00734,ENC005204,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20210810,,active
+MED001037,PAT00734,ENC005204,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2022-03-19,,active
+MED001038,PAT00734,ENC005204,849574,Naproxen 500 MG,M54.5,Low back pain,2023-10-29,,active
+MED001039,PAT00735,ENC005212,314076,Lisinopril 10 MG,I10,Essential hypertension,2019-09-23,09/05/2021,stopped
+MED001040,PAT00735,ENC005212,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",08/25/2019,,active
+MED001041,PAT00736,ENC005224,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-11-25,,active
+MED001042,PAT00736,ENC005224,314076,Lisinopril 10 MG,N18.3,"Chronic kidney disease, stage 3",20190825,04/09/2021,stopped
+MED001043,PAT00737,ENC005226,329526,Amlodipine 5 MG,I10,Essential hypertension,2020-01-23,,active
+MED001044,PAT00738,ENC005236,402014,Omeprazole 20 MG,K21.0,Gastro-esophageal reflux disease,03/26/2021,,active
+MED001045,PAT00739,ENC005242,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,12/20/2022,,active
+MED001046,PAT00740,ENC005253,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",2022-12-03,,active
+MED001047,PAT00740,ENC005253,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,01/12/2024,2024-10-23,stopped
+MED001048,PAT00741,ENC005259,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,06/29/2019,,active
+MED001049,PAT00741,ENC005259,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20190303,2020-07-13,stopped
+MED001050,PAT00741,ENC005259,849574,Naproxen 500 MG,M54.5,Low back pain,2019-06-07,,active
+MED001051,PAT00743,ENC005272,329526,Amlodipine 5 MG,I10,Essential hypertension,03/02/2020,,active
+MED001052,PAT00744,ENC005276,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20220413,,active
+MED001053,PAT00744,ENC005276,866514,Metoprolol 25 MG,I25.10,"Atherosclerotic heart disease, native coronary",05/19/2023,,active
+MED001054,PAT00746,ENC005293,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-03-06,,active
+MED001055,PAT00747,ENC005299,314076,Lisinopril 10 MG,I10,Essential hypertension,20230426,,active
+MED001056,PAT00748,ENC005308,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,07/28/2022,20240718,stopped
+MED001057,PAT00748,ENC005308,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2023-06-01,2025-05-09,stopped
+MED001058,PAT00748,ENC005308,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2021-12-08,2022-05-18,stopped
+MED001059,PAT00750,ENC005318,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,04/01/2021,,active
+MED001060,PAT00750,ENC005318,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",07/27/2020,,active
+MED001061,PAT00750,ENC005318,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",2024-04-10,,active
+MED001062,PAT00751,ENC005326,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",2022-08-12,,active
+MED001063,PAT00752,ENC005329,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-12-29,11/25/2024,stopped
+MED001064,PAT00752,ENC005329,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2019-11-22,,active
+MED001065,PAT00752,ENC005329,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,05/09/2022,2022-10-08,stopped
+MED001066,PAT00753,ENC005331,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,07/18/2020,11/14/2020,stopped
+MED001067,PAT00753,ENC005331,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,06/04/2021,,active
+MED001068,PAT00754,ENC005338,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2023-06-15,2024-03-07,stopped
+MED001069,PAT00755,ENC005344,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2021-11-16,,active
+MED001070,PAT00756,ENC005348,314076,Lisinopril 10 MG,I10,Essential hypertension,2024-03-27,,active
+MED001071,PAT00756,ENC005348,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2022-06-18,,active
+MED001072,PAT00756,ENC005348,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2021-10-13,,active
+MED001073,PAT00758,ENC005358,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,20240605,,active
+MED001074,PAT00758,ENC005358,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2022-06-05,,active
+MED001075,PAT00758,ENC005358,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2020-10-15,,active
+MED001076,PAT00759,ENC005364,314076,Lisinopril 10 MG,I10,Essential hypertension,20221023,2023-06-19,stopped
+MED001077,PAT00759,ENC005364,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2022-04-01,,active
+MED001078,PAT00759,ENC005364,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2019-05-28,,active
+MED001079,PAT00760,ENC005369,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2024-03-04,,active
+MED001080,PAT00760,ENC005369,312938,Sertraline 50 MG,F32.9,"Major depressive disorder, single episode",02/04/2020,,active
+MED001081,PAT00760,ENC005369,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2023-08-31,,active
+MED001082,PAT00761,ENC005382,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,12/14/2020,,active
+MED001083,PAT00761,ENC005382,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",03/03/2020,,active
+MED001084,PAT00762,ENC005391,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2022-08-21,2023-01-10,stopped
+MED001085,PAT00763,ENC005395,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2022-09-15,20231225,stopped
+MED001086,PAT00764,ENC005401,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,20220127,09/12/2022,stopped
+MED001087,PAT00765,ENC005405,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,11/23/2023,,active
+MED001088,PAT00765,ENC005405,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",01/30/2021,,active
+MED001089,PAT00766,ENC005410,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2019-10-17,03/25/2020,stopped
+MED001090,PAT00767,ENC005413,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-04-26,,active
+MED001091,PAT00767,ENC005413,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",02/17/2024,2025-02-17,stopped
+MED001092,PAT00768,ENC005422,329526,Amlodipine 5 MG,I10,Essential hypertension,09/30/2019,2021-05-14,stopped
+MED001093,PAT00768,ENC005422,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,20200226,,active
+MED001094,PAT00768,ENC005422,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",03/19/2024,,active
+MED001095,PAT00769,ENC005428,314076,Lisinopril 10 MG,I10,Essential hypertension,02/24/2020,2021-05-20,stopped
+MED001096,PAT00769,ENC005428,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,2021-09-09,2022-07-25,stopped
+MED001097,PAT00769,ENC005428,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",10/17/2022,,active
+MED001098,PAT00769,ENC005428,896241,Tiotropium 18 MCG,J44.1,COPD with acute exacerbation,07/23/2020,2020-12-24,stopped
+MED001099,PAT00771,ENC005446,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",20220822,,active
+MED001100,PAT00772,ENC005450,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2022-05-16,,active
+MED001101,PAT00773,ENC005460,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,09/12/2023,,active
+MED001102,PAT00773,ENC005460,745679,Albuterol 90 MCG,J45.909,"Unspecified asthma, uncomplicated",11/08/2020,,active
+MED001103,PAT00773,ENC005460,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,10/02/2022,,active
+MED001104,PAT00773,ENC005460,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",2019-03-29,,active
+MED001105,PAT00774,ENC005462,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,20240627,,active
+MED001106,PAT00774,ENC005462,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2024-04-04,,active
+MED001107,PAT00774,ENC005462,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2021-09-27,2023-09-26,stopped
+MED001108,PAT00775,ENC005467,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2021-07-29,,active
+MED001109,PAT00776,ENC005474,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",02/11/2022,,active
+MED001110,PAT00777,ENC005480,849574,Naproxen 500 MG,M54.5,Low back pain,20230217,,active
+MED001111,PAT00778,ENC005496,329526,Amlodipine 5 MG,I10,Essential hypertension,08/29/2020,,active
+MED001112,PAT00778,ENC005496,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,20220717,,active
+MED001113,PAT00779,ENC005506,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",20201013,,active
+MED001114,PAT00779,ENC005506,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2019-06-13,,active
+MED001115,PAT00780,ENC005515,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",2021-08-30,,active
+MED001116,PAT00780,ENC005515,905369,Buspirone 10 MG,F41.1,Generalized anxiety disorder,2022-11-19,,active
+MED001117,PAT00780,ENC005515,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",20220812,,active
+MED001118,PAT00780,ENC005515,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2020-03-14,,active
+MED001119,PAT00781,ENC005521,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2019-10-24,,active
+MED001120,PAT00781,ENC005521,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",20210707,,active
+MED001121,PAT00782,ENC005532,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,2024-03-09,,active
+MED001122,PAT00782,ENC005532,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",2023-07-15,,active
+MED001123,PAT00782,ENC005532,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",12/12/2023,,active
+MED001124,PAT00782,ENC005532,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,2022-12-15,05/28/2023,stopped
+MED001125,PAT00782,ENC005532,197806,Ibuprofen 400 MG,M54.5,Low back pain,2024-07-04,,active
+MED001126,PAT00783,ENC005540,861007,Metformin 1000 MG,E11.9,Type 2 diabetes mellitus,12/15/2021,,active
+MED001127,PAT00783,ENC005540,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",03/08/2022,,active
+MED001128,PAT00784,ENC005543,596926,Escitalopram 10 MG,F32.9,"Major depressive disorder, single episode",12/03/2019,,active
+MED001129,PAT00788,ENC005568,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,01/21/2023,,active
+MED001130,PAT00788,ENC005568,243670,Aspirin 81 MG,I25.10,"Atherosclerotic heart disease, native coronary",2021-12-13,,active
+MED001131,PAT00790,ENC005580,314076,Lisinopril 10 MG,I10,Essential hypertension,20231216,,active
+MED001132,PAT00791,ENC005587,314076,Lisinopril 10 MG,I10,Essential hypertension,2022-01-04,04/15/2022,stopped
+MED001133,PAT00791,ENC005587,859751,Rosuvastatin 10 MG,E78.5,"Hyperlipidemia, unspecified",2023-07-25,,active
+MED001134,PAT00792,ENC005592,860975,Metformin 500 MG,E11.9,Type 2 diabetes mellitus,10/22/2023,,active
+MED001135,PAT00792,ENC005592,310429,Furosemide 20 MG,N18.3,"Chronic kidney disease, stage 3",2023-04-29,2024-05-12,stopped
+MED001136,PAT00792,ENC005592,745679,Albuterol 90 MCG,J44.1,COPD with acute exacerbation,2023-12-27,,active
+MED001137,PAT00792,ENC005592,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,2023-07-05,20240317,stopped
+MED001138,PAT00793,ENC005603,855332,Warfarin 5 MG,I48.91,Unspecified atrial fibrillation,20220912,2024-04-07,stopped
+MED001139,PAT00793,ENC005603,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,07/20/2021,01/16/2023,stopped
+MED001140,PAT00794,ENC005608,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-09-30,,active
+MED001141,PAT00794,ENC005608,746763,Fluticasone 110 MCG,J45.909,"Unspecified asthma, uncomplicated",10/15/2022,,active
+MED001142,PAT00794,ENC005608,197806,Ibuprofen 400 MG,M54.5,Low back pain,20200228,,active
+MED001143,PAT00795,ENC005615,314076,Lisinopril 10 MG,I10,Essential hypertension,2020-07-13,,active
+MED001144,PAT00795,ENC005615,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",2023-08-13,,active
+MED001145,PAT00795,ENC005615,312938,Sertraline 50 MG,F41.1,Generalized anxiety disorder,2020-06-13,,active
+MED001146,PAT00795,ENC005615,966572,Levothyroxine 100 MCG,E03.9,"Hypothyroidism, unspecified",11/04/2019,,active
+MED001147,PAT00796,ENC005617,849574,Naproxen 500 MG,M54.5,Low back pain,2019-02-15,,active
+MED001148,PAT00797,ENC005624,314076,Lisinopril 10 MG,I10,Essential hypertension,20201210,,active
+MED001149,PAT00797,ENC005624,966571,Levothyroxine 50 MCG,E03.9,"Hypothyroidism, unspecified",20240320,,active
+MED001150,PAT00797,ENC005624,857005,Pantoprazole 40 MG,K21.0,Gastro-esophageal reflux disease,20200424,,active
+MED001151,PAT00798,ENC005632,314153,Phentermine 37.5 MG,E66.9,"Obesity, unspecified",04/29/2021,2022-12-10,stopped
+MED001152,PAT00799,ENC005637,329526,Amlodipine 5 MG,I10,Essential hypertension,20210101,,active
+MED001153,PAT00800,ENC005641,617310,Atorvastatin 20 MG,E78.5,"Hyperlipidemia, unspecified",05/20/2019,,active

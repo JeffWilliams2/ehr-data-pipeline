@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: silver_patients
+    description: Cleaned patient demographics — dates parsed, age computed, age bands added.
+    columns:
+      - name: patient_id
+        tests: [unique, not_null]
+      - name: date_of_birth
+        tests: [not_null]
+      - name: age_years
+        tests: [not_null]
+      - name: gender
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Male', 'Female', 'Unknown']
+
+  - name: silver_encounters
+    description: Cleaned encounters — dates parsed, LOS computed, class labels standardized.
+    columns:
+      - name: encounter_id
+        tests: [unique, not_null]
+      - name: patient_id
+        tests: [not_null]
+      - name: start_date
+        tests: [not_null]
+
+  - name: silver_conditions
+    description: Cleaned conditions — dates parsed, ICD-10 chapters derived, duration computed.
+    columns:
+      - name: condition_id
+        tests: [unique, not_null]
+      - name: patient_id
+        tests: [not_null]
+      - name: icd10_code
+        tests: [not_null]
+      - name: clinical_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['active', 'resolved']
+
+  - name: silver_medications
+    description: Cleaned medications — dates parsed, drug class derived, days-on-med computed.
+    columns:
+      - name: medication_id
+        tests: [unique, not_null]
+      - name: patient_id
+        tests: [not_null]
+      - name: status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['active', 'stopped']

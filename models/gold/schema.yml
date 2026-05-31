@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: gold_patient_summary
+    description: One row per patient — demographics, condition burden, encounter utilization, medication load, and risk tier.
+    columns:
+      - name: patient_id
+        tests: [unique, not_null]
+      - name: risk_tier
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Low', 'Medium', 'High']
+
+  - name: gold_condition_prevalence
+    description: Population-level condition prevalence — one row per ICD-10 code with counts, rates, and resolution stats.
+    columns:
+      - name: icd10_code
+        tests: [unique, not_null]
+      - name: prevalence_pct
+        tests: [not_null]
+
+  - name: gold_encounter_metrics
+    description: Encounter volume and LOS metrics sliced by year/month, encounter class, insurance, age band, and gender.
+
+  - name: gold_medication_adherence
+    description: Medication adherence metrics — active rates and days-on-medication by drug, condition, insurance, and demographics.

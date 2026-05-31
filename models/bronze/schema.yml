@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: bronze_patients
+    description: Raw patient demographics from EHR seed — no transformations applied.
+    columns:
+      - name: patient_id
+        tests: [unique, not_null]
+      - name: date_of_birth
+        description: Mixed-format date string (ISO / US / compact).
+
+  - name: bronze_encounters
+    description: Raw encounter records from EHR seed.
+    columns:
+      - name: encounter_id
+        tests: [unique, not_null]
+      - name: patient_id
+        tests: [not_null]
+
+  - name: bronze_conditions
+    description: Raw ICD-10 condition records from EHR seed.
+    columns:
+      - name: condition_id
+        tests: [unique, not_null]
+      - name: patient_id
+        tests: [not_null]
+
+  - name: bronze_medications
+    description: Raw medication order records from EHR seed.
+    columns:
+      - name: medication_id
+        tests: [unique, not_null]
+      - name: patient_id
+        tests: [not_null]

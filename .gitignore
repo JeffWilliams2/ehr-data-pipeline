@@ -1,0 +1,9 @@
+target/
+dbt_packages/
+logs/
+# warehouse.duckdb is committed intentionally (3.8 MB synthetic data, no PHI)
+*.duckdb.wal
+__pycache__/
+.DS_Store
+dbt_internal_packages/
+.user.yml
